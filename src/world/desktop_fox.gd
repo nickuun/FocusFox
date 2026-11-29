@@ -2,8 +2,11 @@ extends Node
 class_name DesktopFox
 
 const FOX_SCENE: PackedScene = preload("res://src/planetoid/planetoid.tscn")
-const BALL_TEXTURE: Texture2D = preload("res://assets/extras/balls/basic-ball.png")
-const BALL_SPRITE_PX := 11.0
+# The break-time toy: a ball of yarn (assets/extras/balls/src/yarn-ball.aseprite). The PNG is
+# padded so the round part sits dead centre, with the loose strand trailing off to the right;
+# BALL_SPRITE_PX is that round part's diameter, which is all the physics sees.
+const BALL_TEXTURE: Texture2D = preload("res://assets/extras/balls/yarn-ball.png")
+const BALL_SPRITE_PX := 22.0
 
 @export var fox_window_size := Vector2i(320, 320)
 @export var fox_window_padding := Vector2i(128, 128)
@@ -32,7 +35,7 @@ const BALL_SPRITE_PX := 11.0
 @export var thrown_chase_seconds := 4.0
 @export var thrown_chase_speed_multiplier := 1.55
 @export var thrown_chase_lead_seconds := 0.22
-@export var ball_relative_scale := 3.5
+@export var ball_relative_scale := 2.0  # whole multiples keep its pixels even
 @export var ball_window_padding := 56
 @export var ball_gravity := 2600.0
 @export var ball_bounce := 0.62
@@ -607,7 +610,9 @@ func _ensure_ball_window() -> void:
 func _spawn_ball() -> void:
 	_ensure_ball_window()
 	_ball_px = BALL_SPRITE_PX * _fox_pixel_scale() * ball_relative_scale
-	var win := int(ceil(_ball_px)) + ball_window_padding
+	# Sized for the whole texture, not just the round part, so the strand isn't clipped.
+	var drawn_px := float(BALL_TEXTURE.get_width()) * _fox_pixel_scale() * ball_relative_scale
+	var win := int(ceil(maxf(_ball_px, drawn_px))) + ball_window_padding
 	_ball_window.size = Vector2i(win, win)
 	_ball_sprite.scale = Vector2.ONE * (_fox_pixel_scale() * ball_relative_scale)
 	_ball_sprite.position = Vector2(_ball_window.size) * 0.5
