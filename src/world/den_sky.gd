@@ -8,6 +8,10 @@ extends Node2D
 ## star or comet after dark. It also tints the room to match, so a night sky doesn't sit
 ## in a sunlit room.
 ##
+## And the light that comes in: a patch of sun through the window that slides across the
+## floor as the day goes on (moonlight, faintly, at night), and DenGlow.darkness, which
+## switches the lamps on and stokes the fires.
+##
 ## How it shows: every wall has its window glass cut out (room_import.py, template
 ## "glass"), and this is drawn behind the wall, first in Room. The wall covers everything
 ## but the glass, so nothing here needs clipping: leaves can fly from well outside the
@@ -71,6 +75,16 @@ const KEYS := [
 		"far": Color("8fabb2"), "near": Color("5f8b6b"), "stars": 0.0},
 ]
 
+## The foot of the window, where its light lands on the floor, in Room coordinates.
+## The side wall's floor line runs (0, 433) to (184, 350); this is under the panes.
+const PATCH_FROM := Vector2(112.0, 395.0)
+## Which way the patch points across the floor, morning to evening (degrees, screen
+## space, 0 is straight right, positive is down towards you).
+const PATCH_ANGLE := Vector2(4.0, 26.0)
+## How far it reaches: a long streak with the sun low, a short one with it high.
+const PATCH_LENGTH := Vector2(215.0, 90.0)
+const PATCH_WIDTH := 54.0
+
 ## Clouds drift this many sky pixels a second.
 const WIND := 2.2
 
@@ -101,6 +115,7 @@ var hour_override := -1.0
 var tint_targets: Array[CanvasItem] = []
 
 var _rect: ColorRect
+var _patch: PointLight2D
 var _mat: ShaderMaterial
 var _fx: Node2D
 var _cloud_offset := 0.0
@@ -126,11 +141,21 @@ func _ready() -> void:
 	_rect.size = SKY_RECT.size
 	_rect.material = _mat
 	_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	# The room's lights mustn't light the sky.
+	_rect.light_mask = 0
 	add_child(_rect)
 	_fx = Node2D.new()
 	_fx.position = SKY_RECT.position
+	_fx.light_mask = 0
 	_fx.draw.connect(_draw_fx)
 	add_child(_fx)
+	_patch = PointLight2D.new()
+	_patch.texture = _patch_texture()
+	_patch.blend_mode = Light2D.BLEND_MODE_ADD
+	_patch.range_z_min = RenderingServer.CANVAS_ITEM_Z_MIN
+	_patch.range_z_max = -10
+	add_child(_patch)
+	DenGlow.match_canvas_layer(_patch)
 	_cloud_offset = randf() * 1000.0
 	_leaf_wait = randf_range(3.0, 12.0)
 	_star_wait = randf_range(5.0, 20.0)
@@ -199,16 +224,65 @@ func _update_sky() -> void:
 	_mat.set_shader_parameter("moon_alpha", clampf(-_elevation * 6.0, 0.0, 1.0))
 	_mat.set_shader_parameter("moon_phase", moon_phase())
 	_mat.set_shader_parameter("star_alpha", k.stars)
-	_mat.set_shader_parameter("cloud_cover", _cloud_cover(hour))
+	var cover := _cloud_cover(hour)
+	_mat.set_shader_parameter("cloud_cover", cover)
 	_mat.set_shader_parameter("cloud_offset", _cloud_offset)
 	_mat.set_shader_parameter("cloud_light", k.cloud)
 	_mat.set_shader_parameter("cloud_shade", k.shade)
 	_mat.set_shader_parameter("hill_far", k.far)
 	_mat.set_shader_parameter("hill_near", k.near)
 	_light = k.tint
+	DenGlow.darkness = clampf((0.12 - _elevation) / 0.42, 0.0, 1.0)
+	_update_patch(hour, cover)
 	for item in tint_targets:
 		if is_instance_valid(item):
 			item.modulate = Color(k.tint.r, k.tint.g, k.tint.b, item.modulate.a)
+
+
+## The window's light on the floor. Sun by day, dimmed by cloud; a faint blue moon
+## patch at night, as bright as the moon is full.
+func _update_patch(hour: float, cover: float) -> void:
+	var day_f := clampf((hour - SUNRISE) / (SUNSET - SUNRISE), 0.0, 1.0)
+	var sun_e := maxf(_elevation, 0.0)
+	var energy := 0.0
+	var colour := Color.WHITE
+	if _elevation > 0.0:
+		energy = smoothstep(0.02, 0.2, _elevation) * (1.0 - 0.7 * cover) * 0.42
+		colour = Color(1.0, 0.72, 0.46).lerp(Color(1.0, 0.95, 0.84), clampf(_elevation / 0.4, 0.0, 1.0))
+	else:
+		var full := (1.0 - cos(TAU * moon_phase())) * 0.5
+		energy = clampf(-_elevation * 6.0, 0.0, 1.0) * full * (1.0 - 0.6 * cover) * 0.16
+		colour = Color(0.62, 0.72, 1.0)
+		# The moon crosses the same way the sun does; its patch follows it.
+		day_f = fmod(hour - SUNSET + 24.0, 24.0) / (24.0 - (SUNSET - SUNRISE))
+		sun_e = -_elevation
+	_patch.enabled = energy > 0.005
+	if not _patch.enabled:
+		return
+	var angle := deg_to_rad(lerpf(PATCH_ANGLE.x, PATCH_ANGLE.y, day_f))
+	var length := lerpf(PATCH_LENGTH.x, PATCH_LENGTH.y, smoothstep(0.0, 1.0, sun_e))
+	var dir := Vector2.from_angle(angle)
+	_patch.position = PATCH_FROM + dir * (length * 0.5 + 6.0)
+	_patch.rotation = angle
+	_patch.skew = -0.25
+	_patch.scale = Vector2(length / 128.0, PATCH_WIDTH / 64.0)
+	_patch.energy = energy
+	_patch.color = colour
+
+
+## The window's two panes as light: soft-edged, side by side along the beam. Made once.
+static func _patch_texture() -> ImageTexture:
+	var img := Image.create(128, 64, false, Image.FORMAT_RGBA8)
+	var panes := [Rect2(6, 10, 52, 44), Rect2(68, 10, 54, 44)]
+	for y in 64:
+		for x in 128:
+			var a := 0.0
+			for r: Rect2 in panes:
+				var dx := minf(x - r.position.x, r.end.x - x)
+				var dy := minf(y - r.position.y, r.end.y - y)
+				a = maxf(a, smoothstep(0.0, 6.0, minf(dx, dy)))
+			img.set_pixel(x, y, Color(1, 1, 1, a))
+	return ImageTexture.create_from_image(img)
 
 
 ## Along the window's arc: f 0 is rising, 0.5 overhead, 1 setting.

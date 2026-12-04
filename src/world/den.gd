@@ -673,6 +673,8 @@ func _create_item(item: Dictionary, reveal: bool) -> void:
 	area.add_child(col)
 	spr.add_child(area)
 	add_child(spr)  # entering the tree runs the prop's _ready
+	# Lamps and fires light the room once it's dark. See den_glow.gd.
+	DenGlow.attach(id, spr)
 
 	_items[id] = spr
 	_interacting[id] = false
