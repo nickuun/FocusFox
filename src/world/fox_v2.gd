@@ -80,19 +80,20 @@ const CLIPS := {
 		"frames": 25, "fps": 12.0, "art_scale": 1.0,
 		"playback": Playback.PINGPONG, "anchor": Vector2(98.0, 191.0),
 	},
-	# NOTE: this one does not close — the last frame to the first is a 1.54x jump against
-	# the average step, so a plain loop visibly hitches once a cycle. Ping-pong would hide
-	# it, but a run played backwards is wrong, so it loops and the hitch stands until the
-	# cycle is redrawn. Not wired to anything for that reason.
+	# The run, played while the fox chases a ball you threw (desktop_fox.gd). As delivered
+	# it didn't close: the body's bob jumped 6px from frame 20 back to frame 1, where every
+	# other step is 3-5. Frame 21 (added 2026-12-04) is the in-between: frame 20's upper
+	# body dropped 2px over frame 1's legs and chest. The wrap is now 0.92x the mean step,
+	# about walk's 0.89x. Its extents sit inside the other frames', so the anchor holds.
 	"run": {
-		"frames": 20, "fps": 18.0, "art_scale": 1.0,
+		"frames": 21, "fps": 18.0, "art_scale": 1.0,
 		"playback": Playback.LOOP, "anchor": Vector2(123.0, 191.0),
 	},
 	# The standing idle (delivered 2026-11-21), the pose the desktop pet holds most of the
 	# time: the tail lifts, curls up and settles, head and feet still. Its ends meet (the
 	# wrap is about 1.35x the mean step, inside the range of its own steps), so it plays as
 	# a straight loop with no rest. It replaced the first drawn idle (head tilt, blink,
-	# tail), whose head tilt is being redone on this body in assets/.../v2/head_tilt.
+	# tail), whose head tilt now lives on as the head_tilt special below.
 	#
 	# "specials": now and then, at the loop point, one of these plays once instead of the
 	# next loop and hands back to frame 1. "special_every" is how many loops to wait
@@ -102,7 +103,7 @@ const CLIPS := {
 	"idle_02": {
 		"frames": 27, "fps": 12.0, "art_scale": 1.0,
 		"playback": Playback.LOOP, "anchor": Vector2(107.0, 184.0),
-		"specials": ["special_01"],
+		"specials": ["special_01", "head_tilt"],
 		"special_every": Vector2i(4, 10),
 	},
 	# Special_Idle_01 (delivered 2026-11-22): a blink, a tail flick and curl, an ear wiggle
@@ -119,6 +120,15 @@ const CLIPS := {
 	"special_01": {
 		"frames": 71, "fps": 12.0, "art_scale": 1.0,
 		"playback": Playback.ONESHOT, "anchor": Vector2(109.0, 187.0),
+	},
+	# The glance: the head turns towards the camera, blinks and turns back — the drawn
+	# fox's answer to the classic fox's idle_look, played as one of idle_02's specials.
+	# The first idle's head-tilt frames on idle_02 frame 1's body, on idle_02's own canvas,
+	# so the anchor is idle_02's exactly. Frame 1 IS idle_02 frame 1, so the cut in is
+	# seamless; the cut back out is 1627px of change, inside idle_02's own steps (mean 1730).
+	"head_tilt": {
+		"frames": 23, "fps": 12.0, "art_scale": 1.0,
+		"playback": Playback.ONESHOT, "anchor": Vector2(107.0, 184.0),
 	},
 
 	# --- Cut out of the delivered "Fox Play 02" ------------------------------------

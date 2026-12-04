@@ -76,15 +76,17 @@
     },
     {
       "name": "run",
-      "_note": "Same two-thirds tier as sit, same x1.5. Its cycle does not close -- that is an animation fix, not a size one, and is the reason it is not wired to anything.",
+      "_note": "Same two-thirds tier as sit, same x1.5. As delivered its cycle did not close (the body's bob jumped 6px from frame 20 back to frame 1). Frame 21 was added 2026-12-04 as the in-between: frame 20's upper body dropped 2px over frame 1's legs and chest, seam checked by hand in Aseprite. Wrap is now 0.92x the mean step. Wired: the desktop fox runs when chasing a ball you threw.",
       "src": "Fox Running 01-20260907T173744Z-1-001/Fox Running 01/Version 1",
       "scale": 1.5,
       "out": "assets/fox/animations/v2/run",
       "pack_group": "resized",
       "cleanup": [
         "Scaled up 1.5x, same as sit. The size is fine now.",
-        "THE CYCLE DOESN'T CLOSE: going from the last frame back to the first is about a 1.5x bigger jump than the steps between the other frames, so it visibly hitches once per cycle. This is the one real animation fix in the set -- it's the last few frames needing to lead back into frame 1. Until then the game can't use this clip."
-      ]
+        "The cycle now closes: we added a frame 21 between your last frame and the first (your frame 20's body dropped 2px over frame 1's legs), so the bob no longer jumps. Worth a look at game size, and redraw it if you'd like it to be all yours."
+      ],
+      "hand_finished": true,
+      "_hand_finished_note": "Frame 021 is drawn, not imported: --regenerate would rebuild 001-020 from the delivery and delete it. Regenerate only if the artist redelivers a closed cycle."
     },
     {
       "name": "idle_02",
@@ -115,7 +117,9 @@
       "stabilise": true,
       "loops": false,
       "planted": true,
-      "palette_map": {"#2f2f2e": "#3b3b39"},
+      "palette_map": {
+        "#2f2f2e": "#3b3b39"
+      },
       "hand_finished": true,
       "_hand_finished_note": "Handed to the artist 2026-11-23 to clean up at game size. --regenerate would overwrite her work.",
       "pack_group": "shrunk",
@@ -127,16 +131,15 @@
     },
     {
       "name": "head_tilt",
-      "_note": "STARTER, not finished art (made 2026-11-21). The head tilt and blink from the retired first idle (Idle V2), pasted onto idle_02 frame 1's body and tail, so the tail holds still and the clip starts and ends on the standing pose. Each Idle V2 game frame was placed at idle_02's anchor, the head above a cut along the chin (row 101, rising to row 88 across the back of the neck at x 80-100) taken from it and everything else from idle_02 frame 1, and #2f2f2e recoloured to #3b3b39 to match her new outline grey. The artist works on these game-size frames directly. There is no source to regenerate from (her Idle V2 originals are in source/ for reference), so the import only ever checks it, --regenerate included. Not wired into the game yet: it is meant as the drawn fox's occasional glance, planetoid's idle_look.",
+      "_note": "The glance (finished 2026-12-04 from the 2026-11-21 starter). The first idle's (Idle V2) head tilt and blink on idle_02 frame 1's body: the artist's cleaned frame 1 (8bb13bd) below the neck cut, the old head above it, dropped 1px, which halves its mismatch with idle_02's head. Frame 1 is idle_02 frame 1 exactly, so the cut in is seamless; 90 orange specks and breaks along the neck seam were repainted in Aseprite. No source to regenerate from (her Idle V2 originals are in source/ for reference), so the import only ever checks it. Wired as one of idle_02's specials in fox_v2.gd.",
       "out": "assets/fox/animations/v2/head_tilt",
       "planted": true,
       "hand_finished": true,
-      "pack_group": "starter",
+      "pack_group": "shrunk",
       "cleanup": [
-        "A starting point for the head tilt: your head tilt and blink from the first idle, put onto the new idle's body, with the tail held still. Recoloured to your new outline grey.",
-        "THE NECK SEAM: the head was pasted on along the chin, so under the chin there's a stray orange pixel or two and the chin outline breaks in some frames. A few minutes with the pencil.",
-        "The ear tips: in the new idle you kept a little of the old darker grey (#2f2f2e) at the very tips of the ears; these use the lighter grey throughout. Match whichever you prefer.",
-        "Frame 1 and the last frame should look exactly like the new idle's frame 1, since this plays in from and back out to it. Frame 1 is close but not exact (it's the old head)."
+        "Your head tilt and blink from the first idle, now on the tail-swish idle's body (your cleaned frame 1) and playing in the game now and then, like the ear wiggle.",
+        "Frame 1 is the tail-swish idle's frame 1 exactly. From frame 2 it's your old head, nudged down a pixel to sit where the new head does; the switch is about one ordinary frame's worth of change, but a redraw on the new head would make it seamless.",
+        "The neck seam is cleaned up (stray orange under the chin, breaks in the chin outline). The ear tips use the lighter outline grey throughout, like the ear-wiggle special."
       ]
     },
     {

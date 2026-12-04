@@ -323,7 +323,22 @@ func _begin_chase() -> void:
 		return
 	_play_state = "trot"
 	_chase_reached_timer = 0.0
-	_fox.call("set_loop_anim", "trot")
+	_chase_anim = ""
+	_update_chase_anim()
+
+
+## The chase's gait. A ball you threw is chased faster (thrown_chase_speed_multiplier),
+## so the fox runs for it; her own ball play stays a trot. Re-checked every chase frame,
+## since the throw window can run out mid-chase, and only switched on a change so the
+## clip isn't restarted 60 times a second.
+var _chase_anim := ""
+
+
+func _update_chase_anim() -> void:
+	var gait := "run" if _player_throw_chase_timer > 0.0 else "trot"
+	if gait != _chase_anim and is_instance_valid(_fox):
+		_chase_anim = gait
+		_fox.call("set_loop_anim", gait)
 
 
 func _update_ball_play(delta: float) -> bool:
@@ -335,6 +350,7 @@ func _update_ball_play(delta: float) -> bool:
 			if not _ball_active:
 				_play_state = "none"
 				return false
+			_update_chase_anim()
 			var ball_dx_before := _ball_screen_position.x - _fox_screen_position.x
 			var chase_x := _ball_chase_target_x()
 			var chase_dx_before := chase_x - _fox_screen_position.x

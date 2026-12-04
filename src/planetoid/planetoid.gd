@@ -20,10 +20,14 @@ extends RigidBody2D
 ##
 ## --- What the drawn set can't do ---------------------------------------------
 ##
-## It has no equivalent of `idle_look`, the occasional glance the classic fox does while
-## standing. DRAWN_CLIP maps it to nothing and the ambient timer doesn't run, so the
-## drawn fox simply doesn't glance. Everything else the game asks for — idle, trot,
-## pounce, sleep — it has.
+## Its glance isn't `idle_look`. The classic fox's glance is a timer here that can cut in
+## at any frame of its 5-frame idle; the drawn idle is a 2-second tail swing, and a
+## glance cut in mid-swing would jump. So the drawn fox glances from inside FoxV2, as one
+## of idle_02's specials, played at the loop point. DRAWN_CLIP maps idle_look to nothing
+## and the ambient timer doesn't run for the drawn style.
+##
+## It also has one state the classic sheet lacks: "run", for chasing a thrown ball.
+## CLASSIC_STAND_IN plays the trot for it on the classic fox.
 
 const FOX_SPRITE_SHEET: Texture2D = preload("res://assets/fox/Fox Sprite Sheet.png")
 const PALETTE_SHADER: Shader = preload("res://src/planetoid/fox_palette.gdshader")
@@ -48,11 +52,18 @@ const ANIMS := {
 ## Which drawn clip stands in for each animation state. An empty string means the drawn
 ## set has nothing for it and the fox should hold whatever it was doing.
 const DRAWN_CLIP := {
-	"idle": "idle_02",  # Kayleigh's tail-swish idle, looping
+	"idle": "idle_02",  # Kayleigh's tail-swish idle, looping; glances via its specials
 	"idle_look": "",
 	"trot": "walk",
+	"run": "run",
 	"pounce": "pounce",
 	"sleep": "sleep",
+}
+
+## States only the drawn set has, and which sheet animation the classic fox plays for
+## each instead.
+const CLASSIC_STAND_IN := {
+	"run": "trot",
 }
 
 ## Extra body scale per style, on top of the player's "Fox size". Both must stay whole
@@ -88,7 +99,7 @@ var _transient := ""       # a non-looping anim currently playing (idle_look / p
 var _idle_look_timer := 0.0
 
 ## The drawn fox, built the first time this body is asked to draw one. Left null while
-## the classic style is selected — FoxV2 loads every frame of all eight clips up front,
+## the classic style is selected — FoxV2 loads every frame of every clip up front,
 ## which is not worth paying for on foxes that will never show it.
 var _fox_v2: FoxV2
 ## Wrapper the click pulse scales. FoxV2 rewrites its own `scale` whenever the clip
@@ -211,7 +222,7 @@ func set_base_state(state: String) -> void:
 
 func set_loop_anim(state: String) -> void:
 	# Switch immediately to a looping anim (e.g. "trot") without changing base.
-	if not ANIMS.has(state):
+	if not ANIMS.has(state) and not CLASSIC_STAND_IN.has(state):
 		return
 	_transient = ""
 	_play(state)
@@ -301,6 +312,7 @@ func _play(anim: String) -> void:
 			return
 		_fox_v2.play_clip(_drawn_clip_for(anim))
 		return
+	anim = CLASSIC_STAND_IN.get(anim, anim)
 	if _sprite.animation != anim:
 		_sprite.animation = anim
 	_sprite.play(anim)
