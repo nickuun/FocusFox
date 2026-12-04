@@ -12,7 +12,9 @@ den.gd lands finds on them at fixed heights (BAKED_SHELVES).
 What it does:
   1. Walls: checked for size and saved as WebP, a tenth the size of her JPEGs with no
      visible difference. A wall's own painted floor doesn't matter: the floor layer
-     covers it.
+     covers it. The window glass is cut out (template "glass"), so the live sky drawn
+     behind the room shows through it. A new wall must paint its glass the same flat
+     pale blue as the others for the cut to find it; check it against night.
   2. Floors: cut to the floor outline, everything above it made transparent, saved as
      WebP (it keeps the transparency at a fraction of a PNG's size).
   3. Writes src/world/room_catalog.gd, the list the game picks from.
@@ -51,6 +53,68 @@ def floor_mask(size: tuple[int, int], outline: list, lift: int) -> Image.Image:
     pts += [(w * SUPERSAMPLE, h * SUPERSAMPLE), (0, h * SUPERSAMPLE)]
     ImageDraw.Draw(big).polygon(pts, fill=255)
     return big.resize((w, h), Image.LANCZOS)
+
+
+def glass_alpha(im: Image.Image, glass: dict) -> Image.Image:
+    """The wall's opacity with the window glass cut out, so the live sky shows through.
+
+    Every wall paints the same window with the same flat pale-blue glass, so the glass is
+    found by colour: clearly bluer than it is red, and light. Only inside `box` (the
+    window's neighbourhood: the cats and tropical walls have blue in their pattern) and
+    only in blobs of at least `min_area` pixels (the panes, not a stray blue fleck).
+
+    The cut is grown by `grow` pixels and softened by `soften`: the painted glass shades
+    into the frame over a pixel or two, and leaving those pixels in draws a faint daytime-
+    blue outline round the panes that shows up at night.
+    """
+    import numpy as np
+    from PIL import ImageFilter
+
+    x0, y0, x1, y1 = glass["box"]
+    rgb = np.asarray(im.convert("RGB").crop((x0, y0, x1, y1))).astype(int)
+    r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
+    blue = (b > r + 40) & (b > g + 5) & (b > 170) & (r > 110)
+
+    # Keep only the big blobs: a plain 4-neighbour flood fill, labelling as it goes.
+    keep = np.zeros_like(blue)
+    seen = np.zeros_like(blue)
+    h, w = blue.shape
+    for sy, sx in zip(*np.nonzero(blue)):
+        if seen[sy, sx]:
+            continue
+        stack, blob = [(sy, sx)], []
+        seen[sy, sx] = True
+        while stack:
+            y, x = stack.pop()
+            blob.append((y, x))
+            for ny, nx in ((y + 1, x), (y - 1, x), (y, x + 1), (y, x - 1)):
+                if 0 <= ny < h and 0 <= nx < w and blue[ny, nx] and not seen[ny, nx]:
+                    seen[ny, nx] = True
+                    stack.append((ny, nx))
+        if len(blob) >= glass["min_area"]:
+            ys, xs = zip(*blob)
+            keep[list(ys), list(xs)] = True
+
+    # The glass is rimmed with a pale highlight where it meets the frame, white-grey
+    # rather than blue, so the colour test above leaves it behind. Creep outwards into
+    # light pixels that aren't warm: the brown frame stops it, the rim doesn't.
+    rim = (b >= r - 15) & ((r + g + b) > 330)
+    for _ in range(glass.get("rim", 0)):
+        grown = keep.copy()
+        grown[1:] |= keep[:-1]
+        grown[:-1] |= keep[1:]
+        grown[:, 1:] |= keep[:, :-1]
+        grown[:, :-1] |= keep[:, 1:]
+        keep = keep | (grown & rim)
+
+    cut = Image.fromarray((keep * 255).astype("uint8"))
+    if glass.get("grow", 0):
+        cut = cut.filter(ImageFilter.MaxFilter(glass["grow"] * 2 + 1))
+    if glass.get("soften", 0):
+        cut = cut.filter(ImageFilter.GaussianBlur(glass["soften"]))
+    alpha = Image.new("L", im.size, 255)
+    alpha.paste(Image.eval(cut, lambda v: 255 - v), (x0, y0))
+    return alpha
 
 
 def fit_to_template(im: Image.Image, size: tuple[int, int], name: str, problems: list) -> Image.Image | None:
@@ -207,7 +271,10 @@ def main() -> None:
         if im is None:
             continue
         out = walls_out / f"{spec['id']}.webp"
-        im.convert("RGB").save(out, quality=90, method=6)
+        wall = im.convert("RGB").convert("RGBA")
+        if "glass" in template:
+            wall.putalpha(glass_alpha(im, template["glass"]))
+        wall.save(out, quality=90, method=6)
         written.add(out)
         walls.append({**spec, "res": "res://" + out.relative_to(ROOT).as_posix(), "image": im.convert("RGB")})
 

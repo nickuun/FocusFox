@@ -26,7 +26,9 @@
     "floor_mask_lift": 2,
     "_shelves_note": "x, top y, width, in source pixels: den.gd's BAKED_SHELVES doubled.",
     "shelves": [[380, 145, 304], [380, 331, 304]],
-    "shelf_review_box": [330, 100, 760, 460]
+    "shelf_review_box": [330, 100, 760, 460],
+    "_glass_note": "The window glass, cut out of every wall so the live sky (den_sky.gd) shows through. See glass_alpha() in room_import.py.",
+    "glass": {"box": [90, 0, 320, 520], "min_area": 4000, "rim": 16, "grow": 1, "soften": 0.8}
   },
   "walls": [
     {"id": "plain", "label": "Plain", "src": "wide-background.png"},

@@ -154,6 +154,10 @@ var _tray: SystemTray
 var _save_debounce: Timer
 var _stats: StatsStore
 var _den: Den
+## The sky outside the den's window, and the room tint that goes with it. See den_sky.gd.
+var _sky: DenSky
+## "clock", "day" or "night". Loaded before the sky exists, so held here until _setup_den.
+var _sky_mode := "clock"
 var _reset_dialog: ConfirmationDialog
 var _journal_open := false
 ## The mode den mode was entered from, restored on the way out — so ducking into the
@@ -351,6 +355,17 @@ func _unhandled_key_input(event: InputEvent) -> void:
 			_welcome_overlay.dismiss()
 		get_viewport().set_input_as_handled()
 		return
+	if OS.is_debug_build() and _sky != null:
+		# F9 runs a whole day past the window in 24 seconds (again for the real clock);
+		# F10 sends a leaf gust or a shooting star now.
+		if event.keycode == KEY_F9:
+			_sky.time_scale = 0.0 if _sky.time_scale > 0.0 else 1.0
+			get_viewport().set_input_as_handled()
+			return
+		if event.keycode == KEY_F10:
+			_sky.force_event()
+			get_viewport().set_input_as_handled()
+			return
 	if event.keycode == KEY_ESCAPE and _mode == Mode.DEN:
 		_den_inventory.set_open(false)
 		get_viewport().set_input_as_handled()
@@ -564,6 +579,16 @@ func _setup_den() -> void:
 	_den = Den.new()
 	_den.name = "Den"
 	_room.add_child(_den)
+
+	# Behind everything in the room: the wall's window glass is cut out, and this is
+	# what shows through it.
+	_sky = DenSky.new()
+	_sky.name = "Sky"
+	_sky.mode = _sky_mode
+	_room.add_child(_sky)
+	_room.move_child(_sky, 0)
+	_sky.tint_targets = [_background, _floor, _den, _preview_fox]
+	_apply_sky_debug_args()
 	_apply_room_style()
 	_den.room_style_changed.connect(_apply_room_style)
 	# The drawer is where finds come from and where they go back to, so the two
@@ -573,6 +598,16 @@ func _setup_den() -> void:
 	_den.placement_changed.connect(_on_den_placement_changed)
 	_den_inventory.place_requested.connect(_on_den_place_requested)
 	_den.refresh(_stats.total_focus(), false)
+
+
+## For testing and trailer captures: --sky-hour=21.5 pins the window to that hour,
+## --sky-speed=0.5 runs the sky at that many hours a second. Pass after `--`.
+func _apply_sky_debug_args() -> void:
+	for arg in OS.get_cmdline_user_args():
+		if arg.begins_with("--sky-hour="):
+			_sky.hour_override = arg.get_slice("=", 1).to_float()
+		elif arg.begins_with("--sky-speed="):
+			_sky.time_scale = arg.get_slice("=", 1).to_float()
 
 
 ## Both readers of what's out in the room: the drawer's dimmed icons, and the journal's
@@ -1261,6 +1296,7 @@ func _save_settings() -> void:
 	cfg.set_value("audio", "volume", Audio.volume)
 	cfg.set_value("audio", "ambience", Audio.ambience_volume)
 	cfg.set_value("den", "room_pan", _room_pan)
+	cfg.set_value("den", "sky", _sky_mode)
 	cfg.set_value("ui", "welcome_seen", _welcome_seen)
 	cfg.set_value("ui", "first_tuck_seen", _first_tuck_seen)
 	cfg.set_value("ui", "first_return_seen", _first_return_seen)
@@ -1294,6 +1330,7 @@ func _load_settings() -> void:
 	# saved against wider room art survives that art getting narrower instead of parking
 	# the room past its own edge.
 	_set_room_pan(float(cfg.get_value("den", "room_pan", _room_pan)))
+	_sky_mode = str(cfg.get_value("den", "sky", _sky_mode))
 
 
 func _update_fox_activity() -> void:
