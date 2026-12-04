@@ -1,0 +1,165 @@
+{
+  "name": "snake_plant",
+  "scale": 1.0,
+  "source": "assets\\main_menu\\environment\\plants_src\\snake_plant\\parts",
+  "pot_size": [
+    34,
+    34
+  ],
+  "parts": [
+    {
+      "file": "00.png",
+      "at": [
+        7,
+        48
+      ],
+      "source": "Leaf 1.png",
+      "offset": [
+        -6,
+        -41
+      ],
+      "pivot": [
+        20,
+        41
+      ],
+      "size": [
+        21,
+        43
+      ],
+      "pot": false,
+      "match_error": 0.0
+    },
+    {
+      "file": "01.png",
+      "at": [
+        32,
+        52
+      ],
+      "source": "Leaf 2.png",
+      "offset": [
+        19,
+        -37
+      ],
+      "pivot": [
+        0,
+        37
+      ],
+      "size": [
+        21,
+        39
+      ],
+      "pot": false,
+      "match_error": 0.0
+    },
+    {
+      "file": "02.png",
+      "at": [
+        11,
+        20
+      ],
+      "source": "Leaf 3.png",
+      "offset": [
+        -2,
+        -69
+      ],
+      "pivot": [
+        15,
+        69
+      ],
+      "size": [
+        17,
+        71
+      ],
+      "pot": false,
+      "match_error": 0.0
+    },
+    {
+      "file": "03.png",
+      "at": [
+        33,
+        26
+      ],
+      "source": "Leaf 4.png",
+      "offset": [
+        20,
+        -63
+      ],
+      "pivot": [
+        1,
+        64
+      ],
+      "size": [
+        18,
+        65
+      ],
+      "pot": false,
+      "match_error": 0.0
+    },
+    {
+      "file": "04.png",
+      "at": [
+        19,
+        5
+      ],
+      "source": "Leaf 5.png",
+      "offset": [
+        6,
+        -84
+      ],
+      "pivot": [
+        11,
+        85
+      ],
+      "size": [
+        14,
+        86
+      ],
+      "pot": false,
+      "match_error": 0.0
+    },
+    {
+      "file": "05.png",
+      "at": [
+        28,
+        11
+      ],
+      "source": "Leaf 6.png",
+      "offset": [
+        15,
+        -78
+      ],
+      "pivot": [
+        2,
+        79
+      ],
+      "size": [
+        14,
+        80
+      ],
+      "pot": false,
+      "match_error": 0.0
+    },
+    {
+      "file": "06.png",
+      "at": [
+        13,
+        89
+      ],
+      "source": "Pot.png",
+      "offset": [
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "size": [
+        34,
+        34
+      ],
+      "pot": true,
+      "match_error": 0.0
+    }
+  ]
+}

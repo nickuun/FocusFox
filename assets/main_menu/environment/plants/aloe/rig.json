@@ -1,0 +1,187 @@
+{
+  "name": "aloe",
+  "scale": 1.0,
+  "source": "assets\\main_menu\\environment\\plants_src\\aloe\\parts",
+  "pot_size": [
+    44,
+    28
+  ],
+  "parts": [
+    {
+      "file": "00.png",
+      "at": [
+        7,
+        41
+      ],
+      "source": "Leaf 1.png",
+      "offset": [
+        -13,
+        -14
+      ],
+      "pivot": [
+        28,
+        14
+      ],
+      "size": [
+        29,
+        16
+      ],
+      "pot": false,
+      "match_error": 0.0
+    },
+    {
+      "file": "01.png",
+      "at": [
+        47,
+        39
+      ],
+      "source": "Leaf 2.png",
+      "offset": [
+        27,
+        -16
+      ],
+      "pivot": [
+        0,
+        16
+      ],
+      "size": [
+        30,
+        18
+      ],
+      "pot": false,
+      "match_error": 0.0
+    },
+    {
+      "file": "02.png",
+      "at": [
+        14,
+        19
+      ],
+      "source": "Leaf 3.png",
+      "offset": [
+        -6,
+        -36
+      ],
+      "pivot": [
+        25,
+        36
+      ],
+      "size": [
+        26,
+        38
+      ],
+      "pot": false,
+      "match_error": 0.0
+    },
+    {
+      "file": "03.png",
+      "at": [
+        43,
+        17
+      ],
+      "source": "Leaf 4.png",
+      "offset": [
+        23,
+        -38
+      ],
+      "pivot": [
+        1,
+        38
+      ],
+      "size": [
+        26,
+        40
+      ],
+      "pot": false,
+      "match_error": 0.0
+    },
+    {
+      "file": "04.png",
+      "at": [
+        30,
+        8
+      ],
+      "source": "Leaf 5.png",
+      "offset": [
+        10,
+        -47
+      ],
+      "pivot": [
+        11,
+        48
+      ],
+      "size": [
+        15,
+        49
+      ],
+      "pot": false,
+      "match_error": 0.0
+    },
+    {
+      "file": "05.png",
+      "at": [
+        40,
+        9
+      ],
+      "source": "Leaf 6.png",
+      "offset": [
+        20,
+        -46
+      ],
+      "pivot": [
+        2,
+        47
+      ],
+      "size": [
+        15,
+        48
+      ],
+      "pot": false,
+      "match_error": 0.0
+    },
+    {
+      "file": "06.png",
+      "at": [
+        36,
+        21
+      ],
+      "source": "Leaf 7.png",
+      "offset": [
+        16,
+        -34
+      ],
+      "pivot": [
+        6,
+        35
+      ],
+      "size": [
+        11,
+        36
+      ],
+      "pot": false,
+      "match_error": 0.0
+    },
+    {
+      "file": "07.png",
+      "at": [
+        20,
+        55
+      ],
+      "source": "Pot.png",
+      "offset": [
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "size": [
+        44,
+        28
+      ],
+      "pot": true,
+      "match_error": 0.0
+    }
+  ]
+}

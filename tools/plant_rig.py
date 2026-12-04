@@ -21,8 +21,9 @@ exported on one shared canvas with the rest. Either works: this script finds eac
 place by matching it against the reference image, so the layout is recovered from the
 art rather than typed in by hand.
 
-A shared canvas is still the better delivery, because matching is guesswork-free when
-positions are already absolute — the match here is a bridge, not the plan.
+A shared canvas is still the better delivery, because positions are then absolute: a part
+exported at the reference's own size is placed by its bounding box and never matched
+(match error 0). Matching is the bridge for cropped parts only.
 
 --- What it works out -------------------------------------------------------
 
@@ -102,6 +103,21 @@ def load_part(path: Path) -> tuple[Image.Image, np.ndarray, np.ndarray]:
     return im, a[:, :, 3] >= ALPHA_CUTOFF, a[:, :, :3].astype(int)
 
 
+def shared_canvas_position(path: Path, reference_size: tuple[int, int]):
+    """(x, y) straight from the file when the part was exported on the reference's own
+    canvas, else None.
+
+    A part on the shared canvas already knows where it is: its bounding box IS its place.
+    Matching would only add risk — a back leaf mostly hidden behind the front ones (as in
+    a dense rosette) matches somewhere else entirely, because so little of it shows.
+    """
+    with Image.open(path) as im:
+        if im.size != reference_size:
+            return None
+        box = content_bbox(im.convert("RGBA"))
+    return (box[0], box[1]) if box else None
+
+
 def match_position(reference: np.ndarray, opaque: np.ndarray, rgb: np.ndarray):
     """Where this part sits on the reference: (x, y, mean colour error).
 
@@ -176,8 +192,16 @@ def build(src: Path, name: str, scale: float, root: Path, dry_run: bool) -> None
 
     # The pot first: everything else is positioned relative to it, and the soil line it
     # implies is what the leaves hinge at.
+    reference_size = (reference.shape[1], reference.shape[0])
+
+    def locate(path: Path, opaque: np.ndarray, rgb: np.ndarray):
+        placed = shared_canvas_position(path, reference_size)
+        if placed is not None:
+            return placed[0], placed[1], 0.0
+        return match_position(reference, opaque, rgb)
+
     pot_image, pot_opaque, pot_rgb = load_part(pot_path)
-    pot_match = match_position(reference, pot_opaque, pot_rgb)
+    pot_match = locate(pot_path, pot_opaque, pot_rgb)
     pot_x, pot_y, pot_error = pot_match
     pot_h, pot_w = pot_opaque.shape
     soil = np.array([pot_x + pot_w * 0.5, pot_y + pot_h * SOIL_DEPTH])
@@ -188,7 +212,7 @@ def build(src: Path, name: str, scale: float, root: Path, dry_run: bool) -> None
 
     for path in parts:
         image, opaque, rgb = load_part(path)
-        match = match_position(reference, opaque, rgb)
+        match = locate(path, opaque, rgb)
         if match is None:
             print(f"    {path.stem:24s} SKIPPED — larger than the reference")
             continue
