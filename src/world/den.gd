@@ -135,7 +135,12 @@ const SUPPORT_TOLERANCE := 14.0
 ## Both bands stay above the background, which sits at the default z of 0, and below the
 ## menu's own furniture: MenuLayer runs the clock dial at 20, the labels at 30, the
 ## buttons at 40, the drawer at 70 and the journal at 80. Shadows go one below the floor.
+##
+## Flat finds (rugs, DenCatalog.is_flat) are a third band under the shadows: a rug lies
+## on the floor, so a standing find's shadow falls across it and the find stands on it
+## whichever was dragged last. Last-handled-in-front still holds among the rugs.
 const FLOOR_Z := 10
+const FLAT_Z := 8
 const WALL_Z := 5
 
 ## How wide a find's shadow is relative to the find. Under 1 because a shadow running
@@ -528,6 +533,8 @@ func _band_for(id: String) -> int:
 	var item := DenCatalog.find(id)
 	if not item.is_empty() and DenCatalog.is_wall(item):
 		return WALL_Z
+	if not item.is_empty() and DenCatalog.is_flat(item):
+		return FLAT_Z
 	return FLOOR_Z
 
 
@@ -646,8 +653,8 @@ func _create_item(item: Dictionary, reveal: bool) -> void:
 	var default_y: float = float(item.get("default_y", FLOOR_Y)) if wall else FLOOR_Y
 	spr.position = _positions.get(id, Vector2(item["default_x"], default_y))
 
-	# A hung find has nothing underneath it to cast onto.
-	if not wall:
+	# A hung find has nothing underneath it to cast onto, and a rug is already on the floor.
+	if not wall and not DenCatalog.is_flat(item):
 		spr.set("shadow", _create_shadow(id, spr.position, size.x))
 
 	var area := Area2D.new()

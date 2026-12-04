@@ -73,6 +73,39 @@
       "category": "furniture",
       "_note": "Front-facing replacements for the old isometric trial couches. Trim the original Downloads art and reduce by 1/10, producing roughly 240px-wide couches. The live catalog keeps cottage_couch and industrial_couch as saved IDs for the material and modern replacements; do not paste generated IDs over those entries.",
       "only": ["gray-material-couch", "gray-modern-couch", "coffin-couch", "green-spirit-couch", "granny-couch"]
+    },
+    {
+      "id": "rugs",
+      "src": "assets/main_menu/environment/static_src/rugs",
+      "src_in_repo": true,
+      "extensions": ["jpeg", "jpg", "png"],
+      "out": "assets/main_menu/environment/static/rugs",
+      "scale": 1.0,
+      "resample": "box",
+      "matte": {"threshold": 24, "hole_min": 60},
+      "colours": 32,
+      "mount": "floor",
+      "category": "furniture",
+      "flat": true,
+      "_note": "Kayleigh's 2026-11-30 rugs, pushed as JPEG on solid black (hence matte + colours). Drawn at den size: ~1 source pixel per art pixel and 200-280px wide against the old 220px rug.png, so scale 1. Two were drawn from much higher up than the room's side-on floor and would stand up off it, so they are squashed to the room's perspective: the Fox Rug is also a little big for a rug.",
+      "pieces": {
+        "Fox Rug": {"scale": 0.8, "squash": 0.5},
+        "Classic Warm Braided Rug": {"squash": 0.6}
+      }
+    },
+    {
+      "id": "tapestries",
+      "src": "assets/main_menu/environment/static_src/tapestries",
+      "src_in_repo": true,
+      "extensions": ["jpeg", "jpg", "png"],
+      "out": "assets/main_menu/environment/static/tapestries",
+      "scale": 0.3333333333333333,
+      "resample": "box",
+      "matte": {"threshold": 24, "hole_min": 60},
+      "colours": 48,
+      "mount": "wall",
+      "category": "art",
+      "_note": "Kayleigh's 2026-11-30 tapestries, JPEG on black, 340-475px drawn at ~1px detail. A third puts them at 113-158px beside paintings_large's ~150. Box rather than nearest: a nearest third kept one pixel in nine and turned the moth to noise. Own folder rather than paintings_large, whose importer run wipes its output folder."
     }
   ]
 }

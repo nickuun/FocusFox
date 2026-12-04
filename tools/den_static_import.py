@@ -18,6 +18,12 @@ What it does per set:
   3. Scales by one clean fraction, NEAREST only. Same restriction and same reasoning as
      den_import.py: this is pixel art rendered with a nearest texture filter, so only a
      whole-number reduction keeps edges on the grid.
+     Painterly or JPEG deliveries can opt out of that with "resample": "box" (area
+     average, alpha re-hardened), "colours": N (undithered palette snap, which strips
+     JPEG speckle), "matte" (keys out a solid black JPEG background, see
+     key_out_matte) and per-piece "scale"/"squash" in "pieces". The 2026-11-30 rugs
+     and tapestries are the first to use them; "src_in_repo" reads a delivery that
+     lives in the repo behind a .gdignore rather than under src_root.
   4. Writes <id>.png per piece, plus a catalog.gd fragment to paste into
      den_catalog.gd -- forty-five entries typed by hand is forty-five chances to
      misspell a path.
@@ -120,6 +126,72 @@ def display_name(stem: str, article: str) -> str:
     return f"{lead} {text}" if article == "auto" else f"{article} {text}"
 
 
+def _components(mask) -> tuple:
+    """4-connected labelling of a boolean mask, without scipy. Returns (labels, count)."""
+    import numpy as np
+    labels = np.zeros(mask.shape, dtype=np.int32)
+    count = 0
+    height, width = mask.shape
+    for y, x in zip(*np.nonzero(mask)):
+        if labels[y, x]:
+            continue
+        count += 1
+        labels[y, x] = count
+        stack = [(y, x)]
+        while stack:
+            cy, cx = stack.pop()
+            for ny, nx in ((cy + 1, cx), (cy - 1, cx), (cy, cx + 1), (cy, cx - 1)):
+                if 0 <= ny < height and 0 <= nx < width and mask[ny, nx] and not labels[ny, nx]:
+                    labels[ny, nx] = count
+                    stack.append((ny, nx))
+    return labels, count
+
+
+def key_out_matte(image: Image.Image, threshold: int, hole_min: int) -> Image.Image:
+    """Make a flat black matte transparent, for art delivered as JPEG on black.
+
+    JPEG has no alpha, so the 2026-11-30 rugs and tapestries arrived on solid black. A
+    plain "black -> clear" would punch holes in the moth tapestry, which is mostly
+    near-black green, so only two kinds of dark region are cleared:
+      - near-black regions touching the canvas edge (the matte proper), and
+      - enclosed near-black pockets of at least hole_min pixels -- the matte showing
+        through between a hanging cord and its rod, or between dreamcatcher feathers.
+    A dark speck inside the art (an eye, a stitch) is smaller than hole_min and stays.
+    """
+    import numpy as np
+    rgb = np.asarray(image.convert("RGB")).astype(np.int32)
+    dark = rgb.max(axis=-1) <= threshold
+    labels, count = _components(dark)
+    sizes = np.bincount(labels.ravel(), minlength=count + 1)
+    edge = set(np.concatenate([labels[0], labels[-1], labels[:, 0], labels[:, -1]]).tolist())
+    clear = [i for i in range(1, count + 1) if i in edge or sizes[i] >= hole_min]
+    matte = np.isin(labels, clear)
+    alpha = np.where(matte, 0, 255).astype(np.uint8)
+    return Image.fromarray(np.dstack([rgb.astype(np.uint8), alpha]), "RGBA")
+
+
+def box_resize(image: Image.Image, size: tuple[int, int]) -> Image.Image:
+    """Area-average resize with the alpha hardened back to 0/255.
+
+    For painterly deliveries (the tapestries) a NEAREST third keeps one pixel in nine
+    and turns fine linework to noise; averaging keeps it legible. The den's texture
+    filter is nearest, so the result must not carry soft alpha edges.
+    """
+    out = image.resize(size, Image.BOX)
+    out.putalpha(out.getchannel("A").point(lambda v: 255 if v >= 128 else 0))
+    return out
+
+
+def reduce_colours(image: Image.Image, colours: int) -> Image.Image:
+    """Snap to an n-colour palette, undithered: removes JPEG/averaging speckle so the
+    piece reads as flat pixel art beside the rest of the room."""
+    alpha = image.getchannel("A")
+    flat = image.convert("RGB").quantize(colours, method=Image.Quantize.MEDIANCUT,
+                                         dither=Image.Dither.NONE).convert("RGBA")
+    flat.putalpha(alpha)
+    return flat
+
+
 def collect(src: Path, spec: dict) -> list[Path]:
     """The delivered files for this set, filtered by drawn width where asked.
 
@@ -133,7 +205,8 @@ def collect(src: Path, spec: dict) -> list[Path]:
     # eighteen finds the next time someone re-runs the importer.
     only = spec.get("only")
     picked = []
-    for path in sorted(src.glob("*.png")):
+    patterns = spec.get("extensions", ["png"])
+    for path in sorted(p for ext in patterns for p in src.glob(f"*.{ext}")):
         if only is not None and path.stem not in only:
             continue
         with Image.open(path) as image:
@@ -166,7 +239,16 @@ def process_set(spec: dict, root: Path, src_root: Path, dry_run: bool) -> list[d
     set_id = spec["id"]
     scale = float(spec.get("scale", 1.0))
     label = clean_scale_name(scale)
-    src = (src_root / spec["src"]).resolve()
+    resample = str(spec.get("resample", "nearest"))
+    if resample not in ("nearest", "box"):
+        raise SystemExit(f"[{set_id}] resample must be 'nearest' or 'box', not '{resample}'")
+    matte = spec.get("matte")          # {"threshold": int, "hole_min": int} for JPEG-on-black
+    colours = spec.get("colours")      # palette size after resampling, or None to keep all
+    pieces = spec.get("pieces", {})    # per-file overrides by stem: {"squash": 0.5, "scale": 0.8}
+    # src_in_repo: the delivery is committed beside the game (behind a .gdignore) rather
+    # than sitting in src_root on one machine -- the artist pushes it herself.
+    base = root if spec.get("src_in_repo") else src_root
+    src = (base / spec["src"]).resolve()
     if not src.is_dir():
         raise SystemExit(f"[{set_id}] source folder not found:\n  {src}")
 
@@ -188,12 +270,25 @@ def process_set(spec: dict, root: Path, src_root: Path, dry_run: bool) -> list[d
 
     for path in files:
         image = Image.open(path).convert("RGBA")
+        if matte:
+            image = key_out_matte(image, int(matte.get("threshold", 24)), int(matte.get("hole_min", 60)))
         image = image.crop(image.getbbox())
         src_w, src_h = image.size
-        if scale != 1.0:
+        override = pieces.get(path.stem, {})
+        # A per-piece scale/squash is only honoured under box resampling: under nearest it
+        # would be exactly the uneven row-dropping CLEAN_SCALES exists to refuse.
+        piece_scale = scale * float(override.get("scale", 1.0))
+        squash = float(override.get("squash", 1.0))
+        if resample == "nearest" and (piece_scale != scale or squash != 1.0):
+            raise SystemExit(f"[{set_id}] {path.name}: per-piece scale/squash needs resample 'box'")
+        if piece_scale != 1.0 or squash != 1.0:
             # floor(), not round(): rounding up adds a transparent column that then
             # counts toward the find's width and its hitbox.
-            image = image.resize((max(1, int(src_w * scale)), max(1, int(src_h * scale))), Image.NEAREST)
+            size = (max(1, int(src_w * piece_scale)), max(1, int(src_h * piece_scale * squash)))
+            image = box_resize(image, size) if resample == "box" else image.resize(size, Image.NEAREST)
+        if colours:
+            image = reduce_colours(image, int(colours))
+        image = image.crop(image.getbbox())
 
         find_id = slug(path.stem)
         if find_id in seen:
@@ -242,12 +337,16 @@ def write_catalog_fragment(all_entries: list[dict], path: Path) -> None:
         unlock = 1000 + i * 10
         x = 200.0 + float((i % 7) * 110)
         y = 150.0 + float((i % 3) * 40)
+        if entry["mount"] == "wall":
+            tail = '"mount": "wall", "default_y": %.1f, "category": "%s"},' % (y, entry["category"])
+        else:
+            # Floor is the catalog's default mount, and a floor find lands under gravity.
+            tail = '"category": "%s"},' % entry["category"]
         lines.append(
             '\t{"id": "%s", "name": "%s", "unlock_min": %d, "default_x": %.1f,\n'
             '\t\t"texture": "%s",\n'
-            '\t\t"mount": "%s", "default_y": %.1f, "category": "%s"},'
-            % (entry["id"], entry["name"], unlock, x, entry["texture"],
-               entry["mount"], y, entry["category"])
+            '\t\t%s'
+            % (entry["id"], entry["name"], unlock, x, entry["texture"], tail)
         )
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
