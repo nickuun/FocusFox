@@ -4,9 +4,14 @@
 // Everything is in the sky rect's own pixels (design space), not UV, so sizes read the
 // same as the room art they sit behind. Only the window glass shows it: the wall is
 // drawn on top, opaque everywhere else.
+//
+// Window finds (den_window.gd) use this too, drawn on a Sprite2D whose texture is the
+// window's glass: its alpha is the mask. `sky_offset` is where that patch of sky sits
+// relative to the corner window's, so clouds, stars and hills carry on across windows.
 shader_type canvas_item;
 
 uniform vec2 rect_size = vec2(140.0, 270.0);
+uniform vec2 sky_offset = vec2(0.0);
 
 uniform vec4 sky_top : source_color = vec4(0.47, 0.71, 0.9, 1.0);
 uniform vec4 sky_bottom : source_color = vec4(0.75, 0.88, 0.95, 1.0);
@@ -63,6 +68,8 @@ float fbm(vec2 p) {
 
 void fragment() {
 	vec2 px = UV * rect_size;
+	// The same sky, wherever in the room this patch of it is.
+	vec2 wpx = px + sky_offset;
 
 	float t = clamp(px.y / horizon_y, 0.0, 1.0);
 	vec3 col = mix(sky_top.rgb, sky_bottom.rgb, t * t * (3.0 - 2.0 * t));
@@ -70,10 +77,10 @@ void fragment() {
 
 	// Stars: one candidate per 7px cell, most cells empty. Each twinkles on its own beat.
 	if (star_alpha > 0.001) {
-		vec2 cell = floor(px / 7.0);
+		vec2 cell = floor(wpx / 7.0);
 		float h = hash(cell + seed);
 		if (h > 0.84) {
-			vec2 c = (cell + vec2(0.2 + 0.6 * hash(cell + 3.1), 0.2 + 0.6 * hash(cell + 7.7))) * 7.0;
+			vec2 c = (cell + vec2(0.2 + 0.6 * hash(cell + 3.1), 0.2 + 0.6 * hash(cell + 7.7))) * 7.0 - sky_offset;
 			float big = step(0.97, h);
 			float d = distance(px, c);
 			float twinkle = 0.55 + 0.45 * sin(TIME * (0.8 + h * 2.5) + h * 60.0);
@@ -111,7 +118,7 @@ void fragment() {
 
 	// Clouds: stretched fbm, drifting. Thicker in the middle of a puff, lit on top.
 	if (cloud_cover > 0.001) {
-		vec2 cp = vec2((px.x + cloud_offset) / 46.0, px.y / 20.0 + seed);
+		vec2 cp = vec2((wpx.x + cloud_offset) / 46.0, wpx.y / 20.0 + seed);
 		float n = fbm(cp);
 		float edge = 1.0 - cloud_cover * 0.62;
 		float puff = smoothstep(edge, edge + 0.12, n);
@@ -123,10 +130,11 @@ void fragment() {
 	}
 
 	// Two rows of distant hills.
-	float far_ridge = horizon_y - 12.0 + 12.0 * fbm(vec2(px.x / 34.0, seed));
-	float near_ridge = horizon_y + 2.0 + 9.0 * fbm(vec2(px.x / 22.0, seed + 9.0));
+	float far_ridge = horizon_y - 12.0 + 12.0 * fbm(vec2(wpx.x / 34.0, seed));
+	float near_ridge = horizon_y + 2.0 + 9.0 * fbm(vec2(wpx.x / 22.0, seed + 9.0));
 	col = mix(col, hill_far.rgb, smoothstep(far_ridge - 0.7, far_ridge + 0.7, px.y));
 	col = mix(col, hill_near.rgb, smoothstep(near_ridge - 0.7, near_ridge + 0.7, px.y));
 
-	COLOR = vec4(col, 1.0);
+	// A ColorRect's texture is plain white; a window's is its glass.
+	COLOR = vec4(col, texture(TEXTURE, UV).a);
 }

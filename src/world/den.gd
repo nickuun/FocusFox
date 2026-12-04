@@ -622,7 +622,9 @@ func _create_item(item: Dictionary, reveal: bool) -> void:
 	else:
 		var still := Sprite2D.new()
 		var tex := _texture_for(item)
-		if bool(item.get("wool_basket", false)):
+		# A find with its own drawer icon (the wool basket's full one, a window's with sky
+		# painted in) stands in the room as its real art.
+		if item.has("icon"):
 			tex = load(item["texture"])
 		size = tex.get_size() if tex != null else Vector2(48, 48)
 		still.texture = tex
@@ -675,6 +677,8 @@ func _create_item(item: Dictionary, reveal: bool) -> void:
 	add_child(spr)  # entering the tree runs the prop's _ready
 	# Lamps and fires light the room once it's dark. See den_glow.gd.
 	DenGlow.attach(id, spr)
+	# Windows show the sky through their glass. See den_window.gd.
+	DenWindow.attach(id, spr)
 
 	_items[id] = spr
 	_interacting[id] = false

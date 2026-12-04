@@ -110,6 +110,14 @@ var time_scale := 0.0:
 ## Pins the sky to this local hour (0-24). Negative for none.
 var hour_override := -1.0
 
+## The sky in the room, for window finds to paint from (see den_window.gd). There is
+## only ever one room.
+static var current: DenSky
+
+## How wide the room is, so the sun can cross the back wall's windows in a day. Set by
+## world.gd.
+var room_width := 1952.0
+
 ## What gets the room tint: the wall, floor, finds and the room's fox. Only their RGB is
 ## touched, so anything fading their alpha (den dimming) carries on undisturbed.
 var tint_targets: Array[CanvasItem] = []
@@ -131,6 +139,7 @@ var _light := Color.WHITE
 
 
 func _ready() -> void:
+	current = self
 	z_index = -1
 	_mat = ShaderMaterial.new()
 	_mat.shader = SHADER
@@ -160,6 +169,11 @@ func _ready() -> void:
 	_leaf_wait = randf_range(3.0, 12.0)
 	_star_wait = randf_range(5.0, 20.0)
 	_update_sky()
+
+
+func _exit_tree() -> void:
+	if current == self:
+		current = null
 
 
 func _process(delta: float) -> void:
@@ -283,6 +297,42 @@ static func _patch_texture() -> ImageTexture:
 				a = maxf(a, smoothstep(0.0, 6.0, minf(dx, dy)))
 			img.set_pixel(x, y, Color(1, 1, 1, a))
 	return ImageTexture.create_from_image(img)
+
+
+## Fills a window find's sky material: the same sky as the corner window, sampled where
+## this window's glass is (`at`, its top-left in Room coordinates, `size` its pixels).
+##
+## The corner window is on the side wall with an arc of its own. The back wall's windows
+## share one: the sun and moon travel the room's whole width over the day or night, so
+## each window sees them for a while as they pass behind it, and never two at once.
+func paint_window(mat: ShaderMaterial, at: Vector2, size: Vector2) -> void:
+	for u in _mat.shader.get_shader_uniform_list():
+		mat.set_shader_parameter(u.name, _mat.get_shader_parameter(u.name))
+	var horizon := size.y * 0.82
+	mat.set_shader_parameter("rect_size", size)
+	mat.set_shader_parameter("horizon_y", horizon)
+	mat.set_shader_parameter("sky_offset", at - SKY_RECT.position)
+	var hour := current_hour()
+	var day_len := SUNSET - SUNRISE
+	var across := Vector2(-60.0, room_width + 60.0)
+	var sun: Vector2
+	var moon := Vector2(-999.0, -999.0)
+	if hour >= SUNRISE and hour < SUNSET:
+		var f := (hour - SUNRISE) / day_len
+		sun = Vector2(lerpf(across.x, across.y, f) - at.x, horizon + 12.0 - (horizon - 16.0) * sin(PI * f))
+	else:
+		var g := fmod(hour - SUNSET + 24.0, 24.0) / (24.0 - day_len)
+		moon = Vector2(lerpf(across.x, across.y, g) - at.x, horizon + 10.0 - (horizon - 18.0) * sin(PI * g))
+		sun = Vector2(lerpf(across.y, across.x, g) - at.x, horizon + 40.0)
+	mat.set_shader_parameter("sun_pos", sun)
+	mat.set_shader_parameter("glow_pos", sun)
+	mat.set_shader_parameter("moon_pos", moon)
+
+
+## The room tint right now, for anything that has to undo it (a window's sky is in the
+## den, which is tinted, but is the light source, not lit by it).
+func room_tint() -> Color:
+	return _light
 
 
 ## Along the window's arc: f 0 is rising, 0.5 overhead, 1 setting.

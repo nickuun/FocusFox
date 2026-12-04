@@ -597,6 +597,7 @@ func _setup_den() -> void:
 	_room.add_child(_sky)
 	_room.move_child(_sky, 0)
 	_sky.tint_targets = [_background, _floor, _den, _preview_fox]
+	_sky.room_width = _room_width()
 	_apply_sky_debug_args()
 	_apply_room_style()
 	_den.room_style_changed.connect(_apply_room_style)
