@@ -158,6 +158,12 @@ var _den: Den
 var _sky: DenSky
 ## "clock", "day" or "night". Loaded before the sky exists, so held here until _setup_den.
 var _sky_mode := "clock"
+## The settings drop-down's choices, in order. Keys are DenSky modes.
+const SKY_OPTIONS := [
+	{"key": "clock", "label": "My clock"},
+	{"key": "day", "label": "Always day"},
+	{"key": "night", "label": "Always night"},
+]
 var _reset_dialog: ConfirmationDialog
 var _journal_open := false
 ## The mode den mode was entered from, restored on the way out — so ducking into the
@@ -549,6 +555,9 @@ func _setup_menu_nodes() -> void:
 	for option in COLOUR_OPTIONS:
 		_settings_panel.colour_option.add_item(option["label"])
 	_settings_panel.colour_option.item_selected.connect(_on_colour_selected)
+	for option in SKY_OPTIONS:
+		_settings_panel.sky_option.add_item(option["label"])
+	_settings_panel.sky_option.item_selected.connect(_on_sky_selected)
 	_settings_panel.fox_style_toggle.toggled.connect(_on_fox_style_toggled)
 	_settings_panel.reset_fox_button.pressed.connect(_on_reset_fox_pressed)
 	_settings_panel.spawn_fox_button.pressed.connect(_on_spawn_fox_pressed)
@@ -600,14 +609,34 @@ func _setup_den() -> void:
 	_den.refresh(_stats.total_focus(), false)
 
 
+func _on_sky_selected(index: int) -> void:
+	if _syncing_ui or index < 0 or index >= SKY_OPTIONS.size():
+		return
+	_set_sky_mode(SKY_OPTIONS[index]["key"])
+	_request_save()
+
+
+func _set_sky_mode(mode: String) -> void:
+	_sky_mode = mode
+	if _sky != null:
+		_sky.mode = mode
+
+
 ## For testing and trailer captures: --sky-hour=21.5 pins the window to that hour,
 ## --sky-speed=0.5 runs the sky at that many hours a second. Pass after `--`.
+## Debug builds also take --open-settings=1, which opens the settings on that tab once
+## the intro is done, so a page can be screenshotted without clicking through to it.
 func _apply_sky_debug_args() -> void:
 	for arg in OS.get_cmdline_user_args():
 		if arg.begins_with("--sky-hour="):
 			_sky.hour_override = arg.get_slice("=", 1).to_float()
 		elif arg.begins_with("--sky-speed="):
 			_sky.time_scale = arg.get_slice("=", 1).to_float()
+		elif arg.begins_with("--open-settings=") and OS.is_debug_build():
+			var tab := arg.get_slice("=", 1).to_int()
+			get_tree().create_timer(5.0).timeout.connect(func() -> void:
+				_on_settings_pressed()
+				_settings_panel.show_tab(tab))
 
 
 ## Both readers of what's out in the room: the drawer's dimmed icons, and the journal's
@@ -1814,6 +1843,7 @@ func _on_hide_fox_pressed() -> void:
 
 func _on_reset_all_pressed() -> void:
 	_configure_desktop_fox()
+	_set_sky_mode("clock")
 	for id in _session_minutes:
 		_session_minutes[id] = float(DEFAULT_MINUTES[id])
 	_apply_cosmetics_to_previews()
@@ -1862,4 +1892,7 @@ func _refresh_ui() -> void:
 		if COLOUR_OPTIONS[i]["key"] == _desktop_fox.fox_palette:
 			palette_index = i
 	_settings_panel.colour_option.selected = palette_index
+	for i in SKY_OPTIONS.size():
+		if SKY_OPTIONS[i]["key"] == _sky_mode:
+			_settings_panel.sky_option.selected = i
 	_syncing_ui = false

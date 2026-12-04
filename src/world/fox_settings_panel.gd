@@ -97,6 +97,8 @@ var scale_slider: HSlider
 var opacity_slider: HSlider
 var liveliness_slider: HSlider
 var colour_option: OptionButton
+## What the den window shows: the player's clock, or always day / always night.
+var sky_option: OptionButton
 var fox_style_toggle: BaseButton
 var sit_height_slider: HSlider
 var focus_length_slider: HSlider
@@ -220,6 +222,10 @@ func reset_to_first_tab() -> void:
 	_select_tab(0)
 
 
+func show_tab(index: int) -> void:
+	_select_tab(clampi(index, 0, _pages.size() - 1))
+
+
 # --- Pages -----------------------------------------------------------------
 
 func _new_page(icon: Texture2D, title: String, subtitle: String) -> Control:
@@ -266,10 +272,13 @@ func _build_timer_page() -> void:
 
 
 func _build_sound_page() -> void:
-	_new_page(ICON_SOUND, "Sound", "Adjust the cozy ambience and audio.")
+	_new_page(ICON_SOUND, "Sound", "Adjust the cozy ambience: sound and sky.")
 	mute_toggle = _switch_row("Mute all sound", 0, "Silence all audio and ambience")
 	volume_slider = _slider_row("Master volume", 1, 0.0, 1.0, 0.05, 0.8, "", "pct", false)
 	ambience_slider = _slider_row("Ambience", 2, 0.0, 1.0, 0.05, 0.45, "", "pct", false)
+	# The den window. Lives with the ambience: it's the room's mood, not the fox's.
+	sky_option = _option_row("Window sky", 3)
+	_hint("Day and night outside the den window", SLIDER_X, _row_y(3) + 30.0)
 
 
 func _build_fox_page() -> void:
@@ -281,19 +290,7 @@ func _build_fox_page() -> void:
 	liveliness_slider = _slider_row("Liveliness", 3, 0.2, 2.0, 0.05, 1.0, "", "mult")
 	sit_height_slider = _slider_row("Sit height", 4, 0.0, 200.0, 1.0, 48.0, "px")
 
-	_row_label("Fox colour", 5)
-	colour_option = OptionButton.new()
-	colour_option.position = Vector2(SLIDER_X, _row_y(5) - 3.0)
-	colour_option.size = Vector2(SLIDER_W, 30)
-	colour_option.focus_mode = Control.FOCUS_NONE
-	colour_option.add_theme_color_override("font_color", WOOD_TEXT)
-	colour_option.add_theme_color_override("font_hover_color", WOOD_TEXT)
-	colour_option.add_theme_color_override("font_pressed_color", WOOD_TEXT)
-	colour_option.add_theme_color_override("font_focus_color", WOOD_TEXT)
-	for state in ["normal", "hover", "pressed", "focus", "disabled"]:
-		colour_option.add_theme_stylebox_override(state, _wood_box())
-	_font_on(colour_option, 16)
-	page.add_child(colour_option)
+	colour_option = _option_row("Fox colour", 5)
 
 	# The preview sits to the right of the colour row and the buttons, which is why
 	# those two are kept narrower than the slider rows above them.
@@ -516,6 +513,22 @@ func _stepper(text: String, x: float, y: float, slider: HSlider, delta: float) -
 	# set_value_no_signal would skip world.gd's listener, so nudge the value for real.
 	b.pressed.connect(func() -> void: slider.value = clampf(slider.value + delta, slider.min_value, slider.max_value))
 	_host.add_child(b)
+
+
+## A label and a wooden drop-down in the slider's place. world.gd fills the items.
+func _option_row(text: String, index: int) -> OptionButton:
+	_row_label(text, index)
+	var option := OptionButton.new()
+	option.position = Vector2(SLIDER_X, _row_y(index) - 3.0)
+	option.size = Vector2(SLIDER_W, 30)
+	option.focus_mode = Control.FOCUS_NONE
+	for colour in ["font_color", "font_hover_color", "font_pressed_color", "font_focus_color"]:
+		option.add_theme_color_override(colour, WOOD_TEXT)
+	for state in ["normal", "hover", "pressed", "focus", "disabled"]:
+		option.add_theme_stylebox_override(state, _wood_box())
+	_font_on(option, 16)
+	_host.add_child(option)
+	return option
 
 
 ## A label, a hint, and the toggle art pinned to the right of the row.
