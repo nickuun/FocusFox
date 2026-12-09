@@ -191,6 +191,230 @@
         "THE BALL IS DRAWN INTO THESE FRAMES. On the other clips the grey ball could be removed automatically, but here the fox is holding it so it can't be separated. The game draws its own blue ball, so the grey one will clash with it.",
         "If this section could be redrawn with the paws in the same places but NO ball in the fox layer at all -- ball only on the ball layer, like you already do -- the game can put its own ball into the fox's paws."
       ]
+    },
+    {
+      "name": "yawn",
+      "src": "assets/fox/animations/v2/yawn/source",
+      "src_in_repo": true,
+      "scale": 1.0,
+      "out": "assets/fox/animations/v2/yawn",
+      "planted": true,
+      "loops": false,
+      "pack_group": "generated",
+      "cleanup": [
+        "A yawn and stretch, played now and then from the tail-swish idle.",
+        "Generated 2026-12-09 from your idle, sit and sleep frames and kept in review; exactly the idle's six colours at its size. Starts (and, for the moments, ends) on idle frame 1."
+      ]
+    },
+    {
+      "name": "sniff",
+      "src": "assets/fox/animations/v2/sniff/source",
+      "src_in_repo": true,
+      "scale": 1.0,
+      "out": "assets/fox/animations/v2/sniff",
+      "planted": true,
+      "loops": false,
+      "pack_group": "generated",
+      "cleanup": [
+        "Sniffs the air, ears forward; a special from the idle.",
+        "Generated 2026-12-09 from your idle, sit and sleep frames and kept in review; exactly the idle's six colours at its size. Starts (and, for the moments, ends) on idle frame 1."
+      ]
+    },
+    {
+      "name": "happy_wiggle",
+      "src": "assets/fox/animations/v2/happy_wiggle/source",
+      "src_in_repo": true,
+      "scale": 1.0,
+      "out": "assets/fox/animations/v2/happy_wiggle",
+      "planted": true,
+      "loops": false,
+      "pack_group": "generated",
+      "cleanup": [
+        "A happy wiggle; a special from the idle.",
+        "Generated 2026-12-09 from your idle, sit and sleep frames and kept in review; exactly the idle's six colours at its size. Starts (and, for the moments, ends) on idle frame 1."
+      ]
+    },
+    {
+      "name": "sneeze",
+      "src": "assets/fox/animations/v2/sneeze/source",
+      "src_in_repo": true,
+      "scale": 1.0,
+      "out": "assets/fox/animations/v2/sneeze",
+      "planted": true,
+      "loops": false,
+      "pack_group": "generated",
+      "cleanup": [
+        "A sneeze and head shake; a special from the idle.",
+        "Generated 2026-12-09 from your idle, sit and sleep frames and kept in review; exactly the idle's six colours at its size. Starts (and, for the moments, ends) on idle frame 1."
+      ]
+    },
+    {
+      "name": "glance_a",
+      "src": "assets/fox/animations/v2/glance_a/source",
+      "src_in_repo": true,
+      "scale": 1.0,
+      "out": "assets/fox/animations/v2/glance_a",
+      "planted": true,
+      "loops": false,
+      "pack_group": "generated",
+      "cleanup": [
+        "A glance over the shoulder; one of three takes the idle picks between.",
+        "Generated 2026-12-09 from your idle, sit and sleep frames and kept in review; exactly the idle's six colours at its size. Starts (and, for the moments, ends) on idle frame 1."
+      ]
+    },
+    {
+      "name": "glance_b",
+      "src": "assets/fox/animations/v2/glance_b/source",
+      "src_in_repo": true,
+      "scale": 1.0,
+      "out": "assets/fox/animations/v2/glance_b",
+      "planted": true,
+      "loops": false,
+      "pack_group": "generated",
+      "cleanup": [
+        "A glance over the shoulder; one of three takes the idle picks between.",
+        "Generated 2026-12-09 from your idle, sit and sleep frames and kept in review; exactly the idle's six colours at its size. Starts (and, for the moments, ends) on idle frame 1."
+      ]
+    },
+    {
+      "name": "glance_c",
+      "src": "assets/fox/animations/v2/glance_c/source",
+      "src_in_repo": true,
+      "scale": 1.0,
+      "out": "assets/fox/animations/v2/glance_c",
+      "planted": true,
+      "loops": false,
+      "pack_group": "generated",
+      "cleanup": [
+        "A glance over the shoulder; one of three takes the idle picks between.",
+        "Generated 2026-12-09 from your idle, sit and sleep frames and kept in review; exactly the idle's six colours at its size. Starts (and, for the moments, ends) on idle frame 1."
+      ]
+    },
+    {
+      "name": "stand_to_sit",
+      "src": "assets/fox/animations/v2/stand_to_sit/source",
+      "src_in_repo": true,
+      "scale": 1.0,
+      "out": "assets/fox/animations/v2/stand_to_sit",
+      "planted": false,
+      "loops": false,
+      "pack_group": "generated",
+      "cleanup": [
+        "Sits down from the standing idle into the sit pose.",
+        "Generated 2026-12-09 from your idle, sit and sleep frames and kept in review; exactly the idle's six colours at its size. Starts (and, for the moments, ends) on idle frame 1."
+      ]
+    },
+    {
+      "name": "sit_to_stand",
+      "src": "assets/fox/animations/v2/sit_to_stand/source",
+      "src_in_repo": true,
+      "scale": 1.0,
+      "out": "assets/fox/animations/v2/sit_to_stand",
+      "planted": false,
+      "loops": false,
+      "pack_group": "generated",
+      "cleanup": [
+        "Gets up from the sit pose into the standing idle.",
+        "Generated 2026-12-09 from your idle, sit and sleep frames and kept in review; exactly the idle's six colours at its size. Starts (and, for the moments, ends) on idle frame 1."
+      ]
+    },
+    {
+      "name": "curl_to_sleep_a",
+      "src": "assets/fox/animations/v2/curl_to_sleep_a/source",
+      "src_in_repo": true,
+      "scale": 1.0,
+      "out": "assets/fox/animations/v2/curl_to_sleep_a",
+      "planted": false,
+      "loops": false,
+      "pack_group": "generated",
+      "cleanup": [
+        "Turns, lies down and curls up to sleep.",
+        "Generated 2026-12-09 from your idle, sit and sleep frames and kept in review; exactly the idle's six colours at its size. Starts (and, for the moments, ends) on idle frame 1."
+      ]
+    },
+    {
+      "name": "curl_to_sleep_b",
+      "src": "assets/fox/animations/v2/curl_to_sleep_b/source",
+      "src_in_repo": true,
+      "scale": 1.0,
+      "out": "assets/fox/animations/v2/curl_to_sleep_b",
+      "planted": false,
+      "loops": false,
+      "pack_group": "generated",
+      "cleanup": [
+        "Turns, lies down and curls up to sleep (second take).",
+        "Generated 2026-12-09 from your idle, sit and sleep frames and kept in review; exactly the idle's six colours at its size. Starts (and, for the moments, ends) on idle frame 1."
+      ]
+    },
+    {
+      "name": "wake_up_a",
+      "src": "assets/fox/animations/v2/wake_up_a/source",
+      "src_in_repo": true,
+      "scale": 1.0,
+      "out": "assets/fox/animations/v2/wake_up_a",
+      "planted": false,
+      "loops": false,
+      "pack_group": "generated",
+      "cleanup": [
+        "Wakes, stands and shakes off.",
+        "Generated 2026-12-09 from your idle, sit and sleep frames and kept in review; exactly the idle's six colours at its size. Starts (and, for the moments, ends) on idle frame 1."
+      ]
+    },
+    {
+      "name": "wake_up_b",
+      "src": "assets/fox/animations/v2/wake_up_b/source",
+      "src_in_repo": true,
+      "scale": 1.0,
+      "out": "assets/fox/animations/v2/wake_up_b",
+      "planted": false,
+      "loops": false,
+      "pack_group": "generated",
+      "cleanup": [
+        "Wakes, stands and shakes off (second take).",
+        "Generated 2026-12-09 from your idle, sit and sleep frames and kept in review; exactly the idle's six colours at its size. Starts (and, for the moments, ends) on idle frame 1."
+      ]
+    },
+    {
+      "name": "sleep_breathe",
+      "src": "assets/fox/animations/v2/sleep_breathe/source",
+      "src_in_repo": true,
+      "scale": 1.0,
+      "out": "assets/fox/animations/v2/sleep_breathe",
+      "planted": true,
+      "loops": true,
+      "pack_group": "generated",
+      "cleanup": [
+        "Curled up, breathing; a second sleep loop.",
+        "Generated 2026-12-09 from your idle, sit and sleep frames and kept in review; exactly the idle's six colours at its size. Starts (and, for the moments, ends) on idle frame 1."
+      ]
+    },
+    {
+      "name": "pounce_land",
+      "src": "assets/fox/animations/v2/pounce_land/source",
+      "src_in_repo": true,
+      "scale": 1.0,
+      "out": "assets/fox/animations/v2/pounce_land",
+      "planted": false,
+      "loops": false,
+      "pack_group": "generated",
+      "cleanup": [
+        "Crouch, wiggle, pounce and land on its front paws, then stand.",
+        "Generated 2026-12-09 from your idle, sit and sleep frames and kept in review; exactly the idle's six colours at its size. Starts (and, for the moments, ends) on idle frame 1."
+      ]
+    },
+    {
+      "name": "run_gallop",
+      "src": "assets/fox/animations/v2/run_gallop/source",
+      "src_in_repo": true,
+      "scale": 1.0,
+      "out": "assets/fox/animations/v2/run_gallop",
+      "planted": false,
+      "loops": true,
+      "pack_group": "generated",
+      "cleanup": [
+        "A generated gallop loop, kept as a ready spare: the game keeps Kayleigh's run.",
+        "Generated 2026-12-09 from your idle, sit and sleep frames and kept in review; exactly the idle's six colours at its size. Starts (and, for the moments, ends) on idle frame 1."
+      ]
     }
   ]
 }

@@ -60,6 +60,13 @@ const DRAWN_CLIP := {
 	"sleep": "sleep",
 }
 
+## Drawn clips that play between two resting states, picked at random when there are
+## several takes, before the new state's own loop starts. The classic fox just cuts.
+const DRAWN_TRANSITIONS := {
+	"idle>sleep": ["curl_to_sleep_a", "curl_to_sleep_b"],
+	"sleep>idle": ["wake_up_a", "wake_up_b"],
+}
+
 ## States only the drawn set has, and which sheet animation the classic fox plays for
 ## each instead.
 const CLASSIC_STAND_IN := {
@@ -96,6 +103,7 @@ var _body_speed_multiplier := 1.0
 
 var _base_state := "idle"  # the resting loop the fox returns to (idle / sleep)
 var _transient := ""       # a non-looping anim currently playing (idle_look / pounce)
+var _drawn_transition := ""  # a DRAWN_TRANSITIONS clip playing on the way to _base_state
 var _idle_look_timer := 0.0
 
 ## The drawn fox, built the first time this body is asked to draw one. Left null while
@@ -214,10 +222,28 @@ func set_base_state(state: String) -> void:
 	# The resting loop the fox holds and returns to: "idle" or "sleep".
 	if not ANIMS.has(state):
 		return
+	var previous := _base_state
 	_base_state = state
 	if _transient == "":
-		_play(state)
+		if not _play_transition(previous, state):
+			_play(state)
 		_reset_idle_look_timer()
+
+
+## The drawn fox curls up before it sleeps and gets up when it wakes, instead of cutting
+## between the two loops. False when there's nothing to play, so the caller cuts as before.
+func _play_transition(from_state: String, to_state: String) -> bool:
+	if _style != Style.DRAWN or _fox_v2 == null or from_state == to_state:
+		return false
+	var takes: Array = []
+	for clip: String in DRAWN_TRANSITIONS.get(from_state + ">" + to_state, []):
+		if _fox_v2.clip_names().has(clip):
+			takes.append(clip)
+	if takes.is_empty():
+		return false
+	_drawn_transition = takes.pick_random()
+	_fox_v2.play_clip(_drawn_transition)
+	return true
 
 
 func set_loop_anim(state: String) -> void:
@@ -292,7 +318,12 @@ func _on_anim_finished() -> void:
 	_finish_oneshot()
 
 
-func _on_drawn_clip_finished(_clip: String) -> void:
+func _on_drawn_clip_finished(clip: String) -> void:
+	if clip == _drawn_transition:
+		_drawn_transition = ""
+		if _transient == "":
+			_play(_base_state)
+		return
 	_finish_oneshot()
 
 

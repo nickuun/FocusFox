@@ -1,0 +1,3 @@
+Generated experiments-2026-12-09a-fox/f05-yawn-stretch-s202 (seed 202), kept in the art forge review 2026-12-09.
+Prompt: Pixel art cartoon fox, side view facing left, flat solid green background, static camera, the fox stays in place, crisp flat colours, smooth natural motion. The fox stretches forward with front legs out and rear up in a play-bow stretch, yawns widely, then stands back up. Ends standing exactly as at the start.
+Reduced to the fox's six colours at idle_02's size by reduce_to_native.py.

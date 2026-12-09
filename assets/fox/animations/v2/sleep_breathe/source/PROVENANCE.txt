@@ -1,0 +1,3 @@
+Generated experiments-2026-12-09d-more-seeds/f18-sleep-breathe-s505 (seed 505), kept in the art forge review 2026-12-09.
+Prompt: Pixel art cartoon fox, side view facing left, flat solid green background, static camera, the fox stays in place, crisp flat colours, smooth natural motion. The sleeping curled fox breathes slowly, its side rising and falling, an ear twitches once; a seamless loop.
+Reduced to the fox's six colours at idle_02's size by reduce_to_native.py.

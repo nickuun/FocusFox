@@ -1,0 +1,3 @@
+Generated experiments-2026-12-09d-more-seeds/f02-glance-s505 (seed 505), kept in the art forge review 2026-12-09.
+Prompt: Pixel art cartoon fox, side view facing left, flat solid green background, static camera, the fox stays in place, crisp flat colours, smooth natural motion. The fox turns its head to look over its shoulder towards the viewer's right, holds for a moment, then turns back. Ends standing exactly as at the start.
+Reduced to the fox's six colours at idle_02's size by reduce_to_native.py.

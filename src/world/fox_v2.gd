@@ -103,7 +103,8 @@ const CLIPS := {
 	"idle_02": {
 		"frames": 27, "fps": 12.0, "art_scale": 1.0,
 		"playback": Playback.LOOP, "anchor": Vector2(107.0, 184.0),
-		"specials": ["special_01", "head_tilt"],
+		"specials": ["special_01", "head_tilt", "yawn", "sniff", "sneeze", "happy_wiggle",
+			"glance_a", "glance_b", "glance_c", "pounce_land"],
 		"special_every": Vector2i(4, 10),
 	},
 	# Special_Idle_01 (delivered 2026-11-22): a blink, a tail flick and curl, an ear wiggle
@@ -129,6 +130,102 @@ const CLIPS := {
 	"head_tilt": {
 		"frames": 23, "fps": 12.0, "art_scale": 1.0,
 		"playback": Playback.ONESHOT, "anchor": Vector2(107.0, 184.0),
+	},
+
+	# --- Generated 2026-12-09, kept in the art forge review ---------------------------
+	#
+	# Made from Kayleigh's own frames (the moments start and end on idle_02 frame 1) and
+	# reduced to the fox's six colours at idle_02's size, so the palette shader works on
+	# them. Generated at 16fps, so they play at 16. Every anchor is found by sliding the
+	# clip's first frame over the pose it plays from until they line up, like special_01's,
+	# and the cuts are measured in changed pixels against idle_02's mean step (1751):
+	#
+	#   moment         cut in  cut out          moment        cut in  cut out
+	#   yawn              708     1381          glance_a        2921     3225
+	#   sniff             672     1458          glance_b         703     1186
+	#   sneeze            687     1227          glance_c         664     1319
+	#   happy_wiggle      691     1275          pounce_land      705     1233
+	#
+	# So all but glance_a are seamless both ways; glance_a's is about idle_02's largest
+	# step (2419), a quick frame rather than a jump. Sources and the measuring script:
+	# assets/fox/animations/v2/<clip>/source, tools/fox_clips.json.
+	"yawn": {
+		"frames": 25, "fps": 16.0, "art_scale": 1.0,
+		"playback": Playback.ONESHOT, "anchor": Vector2(111.0, 187.0),
+	},
+	"sniff": {
+		"frames": 25, "fps": 16.0, "art_scale": 1.0,
+		"playback": Playback.ONESHOT, "anchor": Vector2(106.0, 189.0),
+	},
+	"sneeze": {
+		"frames": 25, "fps": 16.0, "art_scale": 1.0,
+		"playback": Playback.ONESHOT, "anchor": Vector2(123.5, 185.0),
+	},
+	# The front paw lifts in a happy little hop, which is why the frame is taller.
+	"happy_wiggle": {
+		"frames": 25, "fps": 16.0, "art_scale": 1.0,
+		"playback": Playback.ONESHOT, "anchor": Vector2(103.5, 209.0),
+	},
+	# Three takes of a glance over the shoulder; the idle picks between them like any
+	# other special, so a glance is the commonest moment, as the classic fox's was.
+	"glance_a": {
+		"frames": 25, "fps": 16.0, "art_scale": 1.0,
+		"playback": Playback.ONESHOT, "anchor": Vector2(103.5, 187.0),
+	},
+	"glance_b": {
+		"frames": 25, "fps": 16.0, "art_scale": 1.0,
+		"playback": Playback.ONESHOT, "anchor": Vector2(107.5, 185.0),
+	},
+	"glance_c": {
+		"frames": 25, "fps": 16.0, "art_scale": 1.0,
+		"playback": Playback.ONESHOT, "anchor": Vector2(105.0, 188.0),
+	},
+	# Crouch, wiggle, pounce on nothing, land and stand: a playful moment from the idle.
+	# Not the ball chase's pounce, which has to end as the fox arrives (see "pounce").
+	"pounce_land": {
+		"frames": 25, "fps": 16.0, "art_scale": 1.0,
+		"playback": Playback.ONESHOT, "anchor": Vector2(123.5, 185.0),
+	},
+	# Between idle and sleep (planetoid.gd DRAWN_TRANSITIONS), two takes each. The
+	# generated sleep isn't Kayleigh's drawing, so the cut into her sleep loop is about
+	# 4100px and out of it about 3000 (2.3x and 1.7x idle_02's step): a visible settle
+	# rather than a jump. Redrawing the ends onto her frames would make them seamless.
+	"curl_to_sleep_a": {
+		"frames": 25, "fps": 16.0, "art_scale": 1.0,
+		"playback": Playback.ONESHOT, "anchor": Vector2(104.5, 185.0),
+	},
+	"curl_to_sleep_b": {
+		"frames": 25, "fps": 16.0, "art_scale": 1.0,
+		"playback": Playback.ONESHOT, "anchor": Vector2(106.5, 185.0),
+	},
+	"wake_up_a": {
+		"frames": 25, "fps": 16.0, "art_scale": 1.0,
+		"playback": Playback.ONESHOT, "anchor": Vector2(104.5, 185.0),
+	},
+	"wake_up_b": {
+		"frames": 25, "fps": 16.0, "art_scale": 1.0,
+		"playback": Playback.ONESHOT, "anchor": Vector2(104.0, 186.0),
+	},
+	# Ready but not wired: the drawn fox has no sit state yet (planetoid.gd DRAWN_CLIP).
+	# The generated sit is not Kayleigh's either: these land ~6100px from her sit frame 1,
+	# so they want their sit ends redrawn before they're used.
+	"stand_to_sit": {
+		"frames": 25, "fps": 16.0, "art_scale": 1.0,
+		"playback": Playback.ONESHOT, "anchor": Vector2(112.0, 187.0),
+	},
+	"sit_to_stand": {
+		"frames": 25, "fps": 16.0, "art_scale": 1.0,
+		"playback": Playback.ONESHOT, "anchor": Vector2(105.0, 188.0),
+	},
+	# Spares, kept ready: a second sleep loop (a different drawing from Kayleigh's sleep,
+	# 4200px apart, so not mixed with it) and a generated gallop. The game keeps her run.
+	"sleep_breathe": {
+		"frames": 25, "fps": 16.0, "art_scale": 1.0,
+		"playback": Playback.LOOP, "anchor": Vector2(91.5, 131.0),
+	},
+	"run_gallop": {
+		"frames": 25, "fps": 16.0, "art_scale": 1.0,
+		"playback": Playback.LOOP, "anchor": Vector2(134.0, 195.0),
 	},
 
 	# --- Cut out of the delivered "Fox Play 02" ------------------------------------

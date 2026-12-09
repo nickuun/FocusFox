@@ -1,0 +1,3 @@
+Generated experiments-2026-12-09d-more-seeds/f03-stand-to-sit-s707 (seed 707), kept in the art forge review 2026-12-09.
+Prompt: Pixel art cartoon fox, side view facing left, flat solid green background, static camera, the fox stays in place, crisp flat colours, smooth natural motion. The fox lowers its hindquarters and sits down neatly, tail curling around its feet.
+Reduced to the fox's six colours at idle_02's size by reduce_to_native.py.
