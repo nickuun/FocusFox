@@ -289,6 +289,19 @@ const DESIGN_TO_PHYSICAL := 2.0
 		if _clip != "":
 			_apply_clip_transform(_clip)
 
+## --- Accessories ---------------------------------------------------------------
+##
+## A hat, a scarf and so on, drawn once against idle_02's first frame and carried
+## through every other clip by tools/fox_accessory_import.py, which records per clip,
+## per frame where the head and neck are — or null where the fox has turned its head or
+## curled up, and the accessory hides rather than floating somewhere wrong. It is a child
+## sprite, so it scales, flips and fades with the fox but keeps its own colours: the
+## palette shader is on this node's material, which children don't share.
+const ACCESSORY_DIR := "res://assets/fox/accessories/"
+static var _accessory_data := {}
+var _accessory: Sprite2D
+var _accessory_id := ""
+
 var _clip := ""
 var _pingpong_reversing := false
 ## Bumped on every clip change, so a rest timer that outlives its clip knows to do nothing.
@@ -304,6 +317,9 @@ func _ready() -> void:
 		animation_finished.connect(_on_animation_finished)
 	if not animation_looped.is_connected(_on_animation_looped):
 		animation_looped.connect(_on_animation_looped)
+	if not frame_changed.is_connected(_place_accessory):
+		frame_changed.connect(_place_accessory)
+		animation_changed.connect(_place_accessory)
 
 
 ## Build the frames if they aren't built yet.
@@ -343,6 +359,62 @@ func clip_names() -> Array:
 func set_facing(direction: float) -> void:
 	if absf(direction) > 0.01:
 		flip_h = (direction < 0.0) != (ART_FACES < 0.0)
+		_place_accessory()
+
+
+## Everything the accessory importer wrote: each accessory, the colourways, the tracks.
+static func accessory_data() -> Dictionary:
+	if _accessory_data.is_empty():
+		var file := FileAccess.open(ACCESSORY_DIR + "accessories.json", FileAccess.READ)
+		var parsed: Variant = JSON.parse_string(file.get_as_text()) if file != null else null
+		_accessory_data = parsed if parsed is Dictionary else {"accessories": {}, "colourways": [], "tracks": {}}
+	return _accessory_data
+
+
+## Wear an accessory ("" for none) in one of its colourways.
+func set_accessory(id: String, colourway := "original") -> void:
+	var info: Dictionary = accessory_data()["accessories"].get(id, {})
+	var path := "%s%s/%s.png" % [ACCESSORY_DIR, id, colourway]
+	if info.is_empty() or not ResourceLoader.exists(path):
+		_accessory_id = ""
+		if _accessory != null:
+			_accessory.visible = false
+		return
+	if _accessory == null:
+		_accessory = Sprite2D.new()
+		_accessory.name = "Accessory"
+		_accessory.centered = false
+		_accessory.physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
+		add_child(_accessory)
+	_accessory_id = id
+	_accessory.texture = load(path)
+	_place_accessory()
+
+
+func get_accessory() -> String:
+	return _accessory_id
+
+
+## Put the accessory where this frame's head (or neck) is, or hide it.
+func _place_accessory() -> void:
+	if _accessory == null:
+		return
+	var info: Dictionary = accessory_data()["accessories"].get(_accessory_id, {})
+	var rows: Array = accessory_data()["tracks"].get(String(animation), {}).get(info.get("region", ""), [])
+	var at: Variant = rows[frame] if frame < rows.size() else null
+	var texture := sprite_frames.get_frame_texture(animation, frame) if sprite_frames != null else null
+	if info.is_empty() or at == null or texture == null:
+		_accessory.visible = false
+		return
+	var pos := Vector2(info["origin"][0] + at[0], info["origin"][1] + at[1])
+	var size := _accessory.texture.get_size()
+	# A flipped sprite mirrors inside its own rectangle, so mirroring the fox's frame
+	# means moving the accessory across it as well as flipping it.
+	if flip_h:
+		pos.x = texture.get_size().x - pos.x - size.x
+	_accessory.flip_h = flip_h
+	_accessory.offset = offset + pos
+	_accessory.visible = true
 
 
 ## The clip's drawn size on screen, in this node's parent's units. Callers size hit
@@ -403,6 +475,7 @@ func _apply_clip_transform(clip: String) -> void:
 	# Negated because `offset` moves the texture, and we want the anchor to land on the
 	# node's origin rather than the frame's top-left corner.
 	offset = -(spec["anchor"] as Vector2)
+	_place_accessory()
 
 
 ## Count down to the current clip's next special, if it has any.

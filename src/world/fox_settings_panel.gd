@@ -97,6 +97,8 @@ var scale_slider: HSlider
 var opacity_slider: HSlider
 var liveliness_slider: HSlider
 var colour_option: OptionButton
+var accessory_option: OptionButton
+var accessory_colour_option: OptionButton
 ## What the den window shows: the player's clock, or always day / always night.
 var sky_option: OptionButton
 var fox_style_toggle: BaseButton
@@ -296,15 +298,33 @@ func _build_fox_page() -> void:
 	# those two are kept narrower than the slider rows above them.
 	_build_preview(page, Vector2(CONTENT_RIGHT - PREVIEW_BOX.x - 14.0, _row_y(5) - 6.0))
 
-	var buttons_y := _row_y(6) + 4.0
-	spawn_fox_button = _wood_button("Spawn", CONTENT_LEFT, buttons_y, 112.0)
-	hide_fox_button = _wood_button("Bring Fox Home", CONTENT_LEFT + 120.0, buttons_y, 172.0)
-	reset_fox_button = _wood_button("Reset Position", CONTENT_LEFT, buttons_y + 38.0, 160.0)
+	# What the drawn fox wears, and in which colourway. Two dropdowns sharing the width
+	# the colour row's one dropdown takes, so the preview to their right stays clear.
+	accessory_option = _option_row("Accessory", 6)
+	accessory_option.size.x = 136.0
+	accessory_colour_option = OptionButton.new()
+	accessory_colour_option.position = Vector2(SLIDER_X + 142.0, _row_y(6) - 3.0)
+	accessory_colour_option.size = Vector2(SLIDER_W - 142.0, 30)
+	accessory_colour_option.focus_mode = Control.FOCUS_NONE
+	for colour in ["font_color", "font_hover_color", "font_pressed_color", "font_focus_color", "font_disabled_color"]:
+		accessory_colour_option.add_theme_color_override(colour, WOOD_TEXT)
+	for state in ["normal", "hover", "pressed", "focus", "disabled"]:
+		accessory_colour_option.add_theme_stylebox_override(state, _wood_box())
+	_font_on(accessory_colour_option, 16)
+	_host.add_child(accessory_colour_option)
 
+	var buttons_y := _row_y(7) - 2.0
+	spawn_fox_button = _wood_button("Spawn", CONTENT_LEFT, buttons_y, 90.0)
+	hide_fox_button = _wood_button("Bring Fox Home", CONTENT_LEFT + 96.0, buttons_y, 154.0)
+	reset_fox_button = _wood_button("Reset Position", CONTENT_LEFT + 256.0, buttons_y, 136.0)
+
+	# In the header, level with the subtitle: the row it used to share with the buttons
+	# is the accessory's now, and the buttons have the line below to themselves.
 	fox_status_label = Label.new()
 	fox_status_label.text = "Fox: menu preview"
-	fox_status_label.position = Vector2(CONTENT_LEFT + 170.0, buttons_y + 44.0)
+	fox_status_label.position = Vector2(CONTENT_RIGHT - 260.0, 47.0)
 	fox_status_label.size = Vector2(200, 20)
+	fox_status_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 	fox_status_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	fox_status_label.add_theme_color_override("font_color", HINT_COLOR)
 	_font_on(fox_status_label, 15)

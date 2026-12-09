@@ -1,0 +1,124 @@
+{
+ "_note": "Fox accessories: drawn overlays that follow the drawn fox's head or neck through every clip. Run tools/fox_accessory_import.py after changing anything here or any clip under assets/fox/animations/v2. Sources and their provenance: assets/fox/accessories/source/.",
+ "source_dir": "assets/fox/accessories/source",
+ "out_dir": "assets/fox/accessories",
+ "reference": "assets/fox/animations/v2/idle_02/001.png",
+ "key_offset": [
+  53,
+  36
+ ],
+ "_regions": "Template boxes in the reference frame, [x0, y0, x1, y1]. Each frame of each clip is searched for the best match; a frame whose best match is worse than max_mismatch hides the accessory (head turned away, curled up asleep and so on).",
+ "regions": {
+  "head": {
+   "box": [
+    0,
+    0,
+    135,
+    105
+   ],
+   "max_mismatch": 0.3
+  },
+  "neck": {
+   "box": [
+    20,
+    70,
+    140,
+    150
+   ],
+   "max_mismatch": 0.3
+  }
+ },
+ "accessories": [
+  {
+   "id": "beanie",
+   "label": "Beanie",
+   "region": "head"
+  },
+  {
+   "id": "bow",
+   "label": "Bow",
+   "region": "head"
+  },
+  {
+   "id": "flower_crown",
+   "label": "Flower crown",
+   "region": "head"
+  },
+  {
+   "id": "glasses",
+   "label": "Glasses",
+   "region": "head"
+  },
+  {
+   "id": "scarf",
+   "label": "Scarf",
+   "region": "neck"
+  },
+  {
+   "id": "bandana",
+   "label": "Bandana",
+   "region": "neck"
+  }
+ ],
+ "_colourways": "Baked at import. Pixels with colour (not the outline, not white) take the colourway's hue; sat and val scale saturation and brightness. 'original' is the art as drawn.",
+ "colourways": [
+  {
+   "id": "original",
+   "label": "Original"
+  },
+  {
+   "id": "berry",
+   "label": "Berry",
+   "hue": 345,
+   "sat": 1.0,
+   "val": 1.0
+  },
+  {
+   "id": "sky",
+   "label": "Sky",
+   "hue": 205,
+   "sat": 0.9,
+   "val": 1.0
+  },
+  {
+   "id": "moss",
+   "label": "Moss",
+   "hue": 95,
+   "sat": 0.75,
+   "val": 0.95
+  },
+  {
+   "id": "plum",
+   "label": "Plum",
+   "hue": 280,
+   "sat": 0.8,
+   "val": 0.95
+  },
+  {
+   "id": "oat",
+   "label": "Oat",
+   "hue": 35,
+   "sat": 0.3,
+   "val": 1.08
+  }
+ ],
+ "_clip_max_mismatch": "Looser limits for clips drawn separately from idle_02 (Kayleigh's sit and walk), whose head is the same but whose linework differs a little everywhere.",
+ "clip_max_mismatch": {
+  "sit": 0.45,
+  "walk": 0.45,
+  "stand_to_sit": 0.45,
+  "sit_to_stand": 0.45
+ },
+ "_min_run": "A shown or hidden stretch shorter than this many frames is folded into its neighbours, so an accessory never flickers for a frame or two.",
+ "min_run": 4,
+ "_hold_clips": "Loops the fox rests in, and the moves between two of them. An accessory never comes and goes inside one: if it matched on at least a quarter of the frames, every frame takes the nearest matched position; otherwise it hides for the whole clip.",
+ "hold_clips": [
+  "idle_02",
+  "sit",
+  "walk",
+  "run",
+  "sleep",
+  "stand_to_sit",
+  "sit_to_stand"
+ ]
+}

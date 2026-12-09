@@ -117,6 +117,9 @@ var _drawn_holder: Node2D
 var _style: Style = Style.CLASSIC
 var _palette := {"a": Color.WHITE, "b": Color.WHITE, "rainbow": false, "set": false}
 var _highlight := {"on": false, "colour": Color.WHITE}
+## What the drawn fox wears (see FoxV2's accessories). Kept here too, so a fox switched
+## to the drawn style later still puts it on. The classic sprite has no accessories.
+var _accessory := {"id": "", "colourway": "original"}
 
 
 func _ready() -> void:
@@ -202,6 +205,7 @@ func _ensure_drawn() -> void:
 	_fox_v2.physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
 	_drawn_holder.add_child(_fox_v2)
 	_fox_v2.clip_finished.connect(_on_drawn_clip_finished)
+	_fox_v2.set_accessory(_accessory["id"], _accessory["colourway"])
 	# FoxV2 anchors itself at the fox's feet. The body's origin is the fox's middle (the
 	# classic sprite is centred there), so drop the holder by half the tallest clip: the
 	# feet then sit on the bottom of that box and taller poses grow upwards, which is
@@ -287,6 +291,12 @@ func play_pounce(seconds: float) -> void:
 		var count := _sprite.sprite_frames.get_frame_count("pounce")
 		_sprite.sprite_frames.set_animation_speed("pounce", float(count) / maxf(0.1, seconds))
 	play_oneshot("pounce")
+
+
+func set_accessory(id: String, colourway := "original") -> void:
+	_accessory = {"id": id, "colourway": colourway}
+	if _fox_v2 != null:
+		_fox_v2.set_accessory(id, colourway)
 
 
 func set_palette(target_a: Color, target_b: Color, rainbow := false) -> void:

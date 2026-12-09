@@ -118,6 +118,9 @@ const STYLE_SIZE_STEP := {
 var fox_style := "drawn"
 
 var fox_palette := "default"
+## What the drawn fox wears: an id from assets/fox/accessories/accessories.json, or "".
+var fox_accessory := ""
+var fox_accessory_colourway := "original"
 var _palettes := {
 	"default": [Color("d67941"), Color("9d5021")],
 	"red": [Color("d6534a"), Color("9e2c22")],
@@ -210,6 +213,8 @@ func apply_cosmetics_to(node: RigidBody2D, in_design_space := false) -> void:
 	node.call("set_body_theme", "fox")
 	node.call("set_body_rotation_speed", body_speed_multiplier)
 	_apply_palette_to(node)
+	if node.has_method("set_accessory"):
+		node.call("set_accessory", fox_accessory, fox_accessory_colourway)
 	_cache_sprite_base(node)
 	_update_window_size_for_scale(pixel_scale)
 

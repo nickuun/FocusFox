@@ -305,6 +305,18 @@ func on_sleepy_session_completed() -> void:
 	unlock("sleepy_little_helper")
 
 
+## Call when the fox puts on an accessory (or a new colourway of one). A different look
+## counts toward Fashion Fox the way a coat colour does, but it isn't a new coat.
+func on_accessory_changed(accessory_key: String) -> void:
+	var key := "accessory:" + accessory_key
+	if not _appearances_tried.has(key):
+		_appearances_tried.append(key)
+	if _appearances_tried.size() >= int(DEFS["fashion_fox"].get("threshold", 3)):
+		unlock("fashion_fox")
+	unlock("comfy_setup")
+	_save()
+
+
 ## Call when a colour/palette is changed.
 ## Pass the palette key string (e.g. "default", "red").
 func on_colour_changed(palette_key: String) -> void:

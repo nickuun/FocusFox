@@ -555,6 +555,14 @@ func _setup_menu_nodes() -> void:
 	for option in COLOUR_OPTIONS:
 		_settings_panel.colour_option.add_item(option["label"])
 	_settings_panel.colour_option.item_selected.connect(_on_colour_selected)
+	_settings_panel.accessory_option.add_item("None")
+	for id: String in _accessory_ids():
+		if id != "":
+			_settings_panel.accessory_option.add_item(FoxV2.accessory_data()["accessories"][id]["label"])
+	_settings_panel.accessory_option.item_selected.connect(_on_accessory_selected)
+	for way: Dictionary in FoxV2.accessory_data()["colourways"]:
+		_settings_panel.accessory_colour_option.add_item(way["label"])
+	_settings_panel.accessory_colour_option.item_selected.connect(_on_accessory_colour_selected)
 	for option in SKY_OPTIONS:
 		_settings_panel.sky_option.add_item(option["label"])
 	_settings_panel.sky_option.item_selected.connect(_on_sky_selected)
@@ -668,6 +676,8 @@ func _configure_desktop_fox() -> void:
 	_desktop_fox.sit_height = 48.0  # feet rest above the screen bottom; clears a taskbar
 	_desktop_fox.body_speed_multiplier = 1.0
 	_desktop_fox.fox_palette = "default"
+	_desktop_fox.fox_accessory = ""
+	_desktop_fox.fox_accessory_colourway = "original"
 	_desktop_fox.fox_style = "drawn"
 
 
@@ -1317,6 +1327,8 @@ func _save_settings() -> void:
 	cfg.set_value("fox", "opacity", _desktop_fox.fox_opacity)
 	cfg.set_value("fox", "liveliness", _desktop_fox.body_speed_multiplier)
 	cfg.set_value("fox", "palette", _desktop_fox.fox_palette)
+	cfg.set_value("fox", "accessory", _desktop_fox.fox_accessory)
+	cfg.set_value("fox", "accessory_colourway", _desktop_fox.fox_accessory_colourway)
 	cfg.set_value("fox", "art", _desktop_fox.fox_style)
 	cfg.set_value("behaviour", "sit_height", _desktop_fox.sit_height)
 	cfg.set_value("pomodoro", "focus", _session_minutes["focus"])
@@ -1342,6 +1354,8 @@ func _load_settings() -> void:
 	_desktop_fox.fox_opacity = float(cfg.get_value("fox", "opacity", _desktop_fox.fox_opacity))
 	_desktop_fox.body_speed_multiplier = float(cfg.get_value("fox", "liveliness", _desktop_fox.body_speed_multiplier))
 	_desktop_fox.fox_palette = str(cfg.get_value("fox", "palette", _desktop_fox.fox_palette))
+	_desktop_fox.fox_accessory = str(cfg.get_value("fox", "accessory", _desktop_fox.fox_accessory))
+	_desktop_fox.fox_accessory_colourway = str(cfg.get_value("fox", "accessory_colourway", _desktop_fox.fox_accessory_colourway))
 	# "art", not the old "style" key: the save always wrote the style, so every earlier
 	# install has "classic" stored without anyone having chosen it. A new key moves them
 	# all onto the drawn fox once; a choice made after that sticks.
@@ -1805,6 +1819,7 @@ func _on_fox_style_toggled(pressed: bool) -> void:
 	_apply_cosmetics_to_previews()
 	_desktop_fox.apply_visual_settings()
 	Achievements.on_setting_changed()
+	_refresh_ui()  # the accessory picker only applies to the drawn fox
 	_request_save()
 
 
@@ -1815,6 +1830,38 @@ func _on_colour_selected(index: int) -> void:
 	_apply_cosmetics_to_previews()
 	_desktop_fox.apply_visual_settings()
 	Achievements.on_colour_changed(COLOUR_OPTIONS[index]["key"])
+	_request_save()
+
+
+## "" (none) first, then every accessory in the importer's order.
+func _accessory_ids() -> Array:
+	var ids: Array = [""]
+	ids.append_array(FoxV2.accessory_data()["accessories"].keys())
+	return ids
+
+
+func _on_accessory_selected(index: int) -> void:
+	var ids := _accessory_ids()
+	if _syncing_ui or index < 0 or index >= ids.size():
+		return
+	_set_accessory(ids[index], _desktop_fox.fox_accessory_colourway)
+
+
+func _on_accessory_colour_selected(index: int) -> void:
+	var ways: Array = FoxV2.accessory_data()["colourways"]
+	if _syncing_ui or index < 0 or index >= ways.size():
+		return
+	_set_accessory(_desktop_fox.fox_accessory, ways[index]["id"])
+
+
+func _set_accessory(id: String, colourway: String) -> void:
+	_desktop_fox.fox_accessory = id
+	_desktop_fox.fox_accessory_colourway = colourway
+	_apply_cosmetics_to_previews()
+	_desktop_fox.apply_visual_settings()
+	if id != "":
+		Achievements.on_accessory_changed(id + ":" + colourway)
+	_refresh_ui()
 	_request_save()
 
 
@@ -1893,6 +1940,14 @@ func _refresh_ui() -> void:
 		if COLOUR_OPTIONS[i]["key"] == _desktop_fox.fox_palette:
 			palette_index = i
 	_settings_panel.colour_option.selected = palette_index
+	_settings_panel.accessory_option.selected = maxi(0, _accessory_ids().find(_desktop_fox.fox_accessory))
+	var ways: Array = FoxV2.accessory_data()["colourways"]
+	for i in ways.size():
+		if ways[i]["id"] == _desktop_fox.fox_accessory_colourway:
+			_settings_panel.accessory_colour_option.selected = i
+	# A colourway means nothing with nothing on, and the classic fox can't wear anything.
+	_settings_panel.accessory_colour_option.disabled = _desktop_fox.fox_accessory == ""
+	_settings_panel.accessory_option.disabled = _desktop_fox.fox_style != "drawn"
 	for i in SKY_OPTIONS.size():
 		if SKY_OPTIONS[i]["key"] == _sky_mode:
 			_settings_panel.sky_option.selected = i

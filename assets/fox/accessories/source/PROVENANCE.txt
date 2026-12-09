@@ -1,0 +1,24 @@
+Fox accessories, cut from the dressed-fox keys kept in the 2026-12-09 art forge review.
+
+Each key is the idle fox redrawn wearing one thing. The plain fox was taken as the
+per-pixel majority of all the keys (each changes a different spot), the keys aligned to
+it, and each accessory cut as the solid region where its key differs, with holes filled.
+The beanie was clipped to the hat (its key also redrew the ears); the glasses keep only
+their frame and glints, so the fox's own eyes and blinks show through.
+
+Every PNG here is on the keys' own 320x224 canvas. The key fox is idle_02/001.png
+shifted by (53, 36), with the head matching at 1:1 (tools/fox_accessories.json's
+key_offset), and the canvas leaves room for a hat above the frame's top edge. The importer
+(tools/fox_accessory_import.py) crops them and tracks the head and neck through every clip.
+
+  beanie        experiments-2026-12-09c-experiments/x-beanie-key-s1
+  bow           experiments-2026-12-09d-more-seeds/x-bow-key-s3
+  flower_crown  experiments-2026-12-09d-more-seeds/x-flower-crown-key-s3
+  glasses       experiments-2026-12-09c-experiments/x-glasses-idle-k1-s101, frame 1
+  scarf         experiments-2026-12-09d-more-seeds/x-scarf-key-s3
+  bandana       experiments-2026-12-09d-more-seeds/x-bandana-key-s3
+  alternates/scarf_cable      experiments-2026-12-09c-experiments/x-scarf-key-s1
+  alternates/scarf_fair_isle  experiments-2026-12-09c-experiments/x-scarf-key-s2
+
+The dressed idle loops (x-*-idle-k1-s101) are stored, unused, in
+assets/fox/accessories/source/dressed_idle_loops/.
