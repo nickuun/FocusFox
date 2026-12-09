@@ -10,7 +10,8 @@ line, the window and both shelves in the same spots. The shelves matter most, be
 den.gd lands finds on them at fixed heights (BAKED_SHELVES).
 
 What it does:
-  1. Walls: checked for size and saved as WebP, a tenth the size of her JPEGs with no
+  1. Walls: checked for size and saved as WebP. A wall marked "empty" (painted without
+     window, shelves or lamp) gets the template's "fixtures" put back first., a tenth the size of her JPEGs with no
      visible difference. A wall's own painted floor doesn't matter: the floor layer
      covers it. The window glass is cut out (template "glass"), so the live sky drawn
      behind the room shows through it. A new wall must paint its glass the same flat
@@ -115,6 +116,26 @@ def glass_alpha(im: Image.Image, glass: dict) -> Image.Image:
     alpha = Image.new("L", im.size, 255)
     alpha.paste(Image.eval(cut, lambda v: 255 - v), (x0, y0))
     return alpha
+
+
+def add_fixtures(im: Image.Image, template: dict, name: str, problems: list) -> Image.Image:
+    """An empty wall (no window, shelves or lamp painted on) with the room's own pieces put back.
+
+    Shelves and windows are going to be placeable, so new wallpapers are painted empty and
+    the pieces live on their own (template "fixtures": transparent PNGs cut from the plain
+    wall, each with the spot it came from). Until placing them is in the game, every empty
+    wall gets them back exactly where the template has them, so it looks and behaves like
+    the others: the shelves sit where BAKED_SHELVES expects, and the window keeps its
+    pale-blue glass for glass_alpha() to cut.
+    """
+    room = im.convert("RGBA")
+    for piece in template.get("fixtures", []):
+        path = ROOT / piece["src"]
+        if not path.exists():
+            problems.append(f"{name}: fixture {piece['src']} is missing")
+            continue
+        room.alpha_composite(Image.open(path).convert("RGBA"), tuple(piece["at"]))
+    return room.convert("RGB")
 
 
 def fit_to_template(im: Image.Image, size: tuple[int, int], name: str, problems: list) -> Image.Image | None:
@@ -270,6 +291,8 @@ def main() -> None:
         im = fit_to_template(Image.open(src), size, spec["id"], problems)
         if im is None:
             continue
+        if spec.get("empty"):
+            im = add_fixtures(im, template, spec["id"], problems)
         out = walls_out / f"{spec['id']}.webp"
         wall = im.convert("RGB").convert("RGBA")
         if "glass" in template:

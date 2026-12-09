@@ -28,7 +28,14 @@
     "shelves": [[380, 145, 304], [380, 331, 304]],
     "shelf_review_box": [330, 100, 760, 460],
     "_glass_note": "The window glass, cut out of every wall so the live sky (den_sky.gd) shows through. See glass_alpha() in room_import.py.",
-    "glass": {"box": [90, 0, 320, 520], "min_area": 4000, "rim": 16, "grow": 1, "soften": 0.8}
+    "glass": {"box": [90, 0, 320, 520], "min_area": 4000, "rim": 16, "grow": 1, "soften": 0.8},
+    "_fixtures_note": "The window, both shelves and the lamp as separate pieces, cut from White Wall.jpeg with their shadows; 'at' is where each came from (top-left, source pixels). A wall with \"empty\": true is painted without them and gets these put back. They are also the pieces placeable shelves and windows will use.",
+    "fixtures": [
+      {"id": "window", "src": "assets/main_menu/room/fixtures/window.png", "at": [65, 0]},
+      {"id": "shelf_top", "src": "assets/main_menu/room/fixtures/shelf_top.png", "at": [374, 139]},
+      {"id": "shelf_bottom", "src": "assets/main_menu/room/fixtures/shelf_bottom.png", "at": [374, 324]},
+      {"id": "lamp", "src": "assets/main_menu/room/fixtures/lamp.png", "at": [3592, 218]}
+    ]
   },
   "walls": [
     {"id": "plain", "label": "Plain", "src": "wide-background.png"},
