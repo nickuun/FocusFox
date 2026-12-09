@@ -147,8 +147,11 @@ def _components(mask) -> tuple:
     return labels, count
 
 
-def key_out_matte(image: Image.Image, threshold: int, hole_min: int) -> Image.Image:
-    """Make a flat black matte transparent, for art delivered as JPEG on black.
+def key_out_matte(image: Image.Image, threshold: int, hole_min: int, colour=(0, 0, 0)) -> Image.Image:
+    """Make a flat matte transparent, for art delivered as JPEG on a solid colour.
+
+    colour is the matte's RGB: black by default, white ([255, 255, 255]) for the
+    2026-12-09 rugs. A pixel is matte when every channel is within threshold of it.
 
     JPEG has no alpha, so the 2026-11-30 rugs and tapestries arrived on solid black. A
     plain "black -> clear" would punch holes in the moth tapestry, which is mostly
@@ -160,7 +163,7 @@ def key_out_matte(image: Image.Image, threshold: int, hole_min: int) -> Image.Im
     """
     import numpy as np
     rgb = np.asarray(image.convert("RGB")).astype(np.int32)
-    dark = rgb.max(axis=-1) <= threshold
+    dark = np.abs(rgb - np.array(colour, dtype=np.int32)).max(axis=-1) <= threshold
     labels, count = _components(dark)
     sizes = np.bincount(labels.ravel(), minlength=count + 1)
     edge = set(np.concatenate([labels[0], labels[-1], labels[:, 0], labels[:, -1]]).tolist())
@@ -271,7 +274,8 @@ def process_set(spec: dict, root: Path, src_root: Path, dry_run: bool) -> list[d
     for path in files:
         image = Image.open(path).convert("RGBA")
         if matte:
-            image = key_out_matte(image, int(matte.get("threshold", 24)), int(matte.get("hole_min", 60)))
+            image = key_out_matte(image, int(matte.get("threshold", 24)), int(matte.get("hole_min", 60)),
+                                  tuple(matte.get("colour", [0, 0, 0])))
         image = image.crop(image.getbbox())
         src_w, src_h = image.size
         override = pieces.get(path.stem, {})
@@ -313,6 +317,7 @@ def process_set(spec: dict, root: Path, src_root: Path, dry_run: bool) -> list[d
             "mount": str(spec.get("mount", "floor")),
             "category": str(spec.get("category", "comfort")),
             "size": [image.width, image.height],
+            "flat": bool(spec.get("flat", False)),
         })
 
     if not dry_run:
@@ -341,7 +346,7 @@ def write_catalog_fragment(all_entries: list[dict], path: Path) -> None:
             tail = '"mount": "wall", "default_y": %.1f, "category": "%s"},' % (y, entry["category"])
         else:
             # Floor is the catalog's default mount, and a floor find lands under gravity.
-            tail = '"category": "%s"},' % entry["category"]
+            tail = '"category": "%s"%s},' % (entry["category"], ', "flat": true' if entry.get("flat") else "")
         lines.append(
             '\t{"id": "%s", "name": "%s", "unlock_min": %d, "default_x": %.1f,\n'
             '\t\t"texture": "%s",\n'

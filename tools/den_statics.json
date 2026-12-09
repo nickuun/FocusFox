@@ -88,9 +88,50 @@
       "category": "furniture",
       "flat": true,
       "_note": "Kayleigh's 2026-11-30 rugs, pushed as JPEG on solid black (hence matte + colours). Drawn at den size: ~1 source pixel per art pixel and 200-280px wide against the old 220px rug.png, so scale 1. Two were drawn from much higher up than the room's side-on floor and would stand up off it, so they are squashed to the room's perspective: the Fox Rug is also a little big for a rug.",
+      "max_source_width": 1000,
+      "_note_2": "max_source_width keeps this set to the den-sized 2026-11-30 rugs: the 2026-12-09 ones in the same folder are 2720px wide on white and are rugs_large below.",
       "pieces": {
         "Fox Rug": {"scale": 0.8, "squash": 0.5},
         "Classic Warm Braided Rug": {"squash": 0.6}
+      }
+    },
+    {
+      "id": "rugs_large",
+      "src": "assets/main_menu/environment/static_src/rugs",
+      "src_in_repo": true,
+      "extensions": ["jpeg", "jpg", "png"],
+      "min_source_width": 1000,
+      "max_source_width": 3000,
+      "out": "assets/main_menu/environment/static/rugs_large",
+      "scale": 0.1,
+      "resample": "box",
+      "matte": {"colour": [255, 255, 255], "threshold": 10, "hole_min": 400},
+      "colours": 32,
+      "mount": "floor",
+      "category": "furniture",
+      "flat": true,
+      "pieces": {
+        "Blue Persian Rug": {"squash": 0.65},
+        "Persian Rug Green 02": {"squash": 0.75}
+      },
+      "_note": "Kayleigh's 2026-12-09 rugs: 2720x1530 JPEG on white, each rug ~2000-2600px wide, so a tenth puts them at 200-260px beside the first set. Already drawn at the room's shallow floor angle. max_source_width 3000 leaves out her 4752px mandala sheet, which is cut into rugs_mandala."
+    },
+    {
+      "id": "rugs_mandala",
+      "src": "assets/main_menu/environment/static_src/rugs_mandala",
+      "src_in_repo": true,
+      "extensions": ["png"],
+      "out": "assets/main_menu/environment/static/rugs_mandala",
+      "scale": 0.25,
+      "resample": "box",
+      "matte": {"colour": [245, 237, 218], "threshold": 14, "hole_min": 400},
+      "colours": 32,
+      "mount": "floor",
+      "category": "furniture",
+      "flat": true,
+      "_note": "Nine rugs cut from Kayleigh's 2026-12-09 mandala sheet (static_src/rugs/Gemini_Generated_Image_1xazdw1xazdw1xaz.jpeg), on its cream background. The sheet's top-right and bottom-right rugs are left out: the generator smeared them. A quarter puts the big ones near 250px.",
+      "pieces": {
+        "Mandala Rug Runner": {"squash": 0.5}
       }
     },
     {
