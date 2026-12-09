@@ -41,7 +41,7 @@
     {"id": "cats", "label": "Cats", "src": "Cat Wallpaper.jpeg"},
     {"id": "dark_grey", "label": "Dark Grey", "src": "Dark Grey Wallpaper.jpeg"},
     {"id": "dark_brick", "label": "Dark Brick", "src": "Dark brick Wall.jpeg"},
-    {"id": "ravens", "label": "Ravens", "src": "Edgar Allen Poe Wall.jpeg"},
+    {"id": "ravens", "label": "Ravens", "src": "Occult Night Wall.jpeg"},
     {"id": "dusk_floral", "label": "Dusk Floral", "src": "Floral Wallpaper 02.jpeg"},
     {"id": "floral_black_sides", "label": "Floral, Black Sides", "src": "Floral Wallpaper with Black Sides.jpeg",
      "skip": "shelves sit higher and further right than the template"},
