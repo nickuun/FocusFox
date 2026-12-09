@@ -247,7 +247,8 @@ def process_set(spec: dict, root: Path, src_root: Path, dry_run: bool) -> list[d
         raise SystemExit(f"[{set_id}] resample must be 'nearest' or 'box', not '{resample}'")
     matte = spec.get("matte")          # {"threshold": int, "hole_min": int} for JPEG-on-black
     colours = spec.get("colours")      # palette size after resampling, or None to keep all
-    pieces = spec.get("pieces", {})    # per-file overrides by stem: {"squash": 0.5, "scale": 0.8}
+    pieces = spec.get("pieces", {})    # per-file overrides by stem: {"squash": 0.5, "scale": 0.8,
+                                       # "mount": "wall", "category": "plant"}
     # src_in_repo: the delivery is committed beside the game (behind a .gdignore) rather
     # than sitting in src_root on one machine -- the artist pushes it herself.
     base = root if spec.get("src_in_repo") else src_root
@@ -314,8 +315,8 @@ def process_set(spec: dict, root: Path, src_root: Path, dry_run: bool) -> list[d
             "id": find_id,
             "name": display_name(path.stem, str(spec.get("article", "auto"))),
             "texture": f"res://{spec['out']}/{find_id}.png".replace("\\", "/"),
-            "mount": str(spec.get("mount", "floor")),
-            "category": str(spec.get("category", "comfort")),
+            "mount": str(override.get("mount", spec.get("mount", "floor"))),
+            "category": str(override.get("category", spec.get("category", "comfort"))),
             "size": [image.width, image.height],
             "flat": bool(spec.get("flat", False)),
         })

@@ -232,7 +232,9 @@ def process_find(spec: dict, root: Path, src_root: Path, dry_run: bool) -> dict:
     def resolve(raw: str) -> Path:
         source = Path(raw)
         if not source.is_absolute():
-            source = (src_root / source).resolve()
+            # src_in_repo: the frames are committed beside the game (behind a .gdignore),
+            # as generated finds are, rather than in the artist's delivery folder.
+            source = ((root if spec.get("src_in_repo") else src_root) / source).resolve()
         if not source.is_dir():
             raise SystemExit(
                 f"[{find_id}] source folder not found:\n  {source}\n"

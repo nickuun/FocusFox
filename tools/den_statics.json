@@ -72,17 +72,30 @@
       "mount": "floor",
       "category": "furniture",
       "_note": "Front-facing replacements for the old isometric trial couches. Trim the original Downloads art and reduce by 1/10, producing roughly 240px-wide couches. The live catalog keeps cottage_couch and industrial_couch as saved IDs for the material and modern replacements; do not paste generated IDs over those entries.",
-      "only": ["gray-material-couch", "gray-modern-couch", "coffin-couch", "green-spirit-couch", "granny-couch"]
+      "only": [
+        "gray-material-couch",
+        "gray-modern-couch",
+        "coffin-couch",
+        "green-spirit-couch",
+        "granny-couch"
+      ]
     },
     {
       "id": "rugs",
       "src": "assets/main_menu/environment/static_src/rugs",
       "src_in_repo": true,
-      "extensions": ["jpeg", "jpg", "png"],
+      "extensions": [
+        "jpeg",
+        "jpg",
+        "png"
+      ],
       "out": "assets/main_menu/environment/static/rugs",
       "scale": 1.0,
       "resample": "box",
-      "matte": {"threshold": 24, "hole_min": 60},
+      "matte": {
+        "threshold": 24,
+        "hole_min": 60
+      },
       "colours": 32,
       "mount": "floor",
       "category": "furniture",
@@ -91,28 +104,49 @@
       "max_source_width": 1000,
       "_note_2": "max_source_width keeps this set to the den-sized 2026-11-30 rugs: the 2026-12-09 ones in the same folder are 2720px wide on white and are rugs_large below.",
       "pieces": {
-        "Fox Rug": {"scale": 0.8, "squash": 0.5},
-        "Classic Warm Braided Rug": {"squash": 0.6}
+        "Fox Rug": {
+          "scale": 0.8,
+          "squash": 0.5
+        },
+        "Classic Warm Braided Rug": {
+          "squash": 0.6
+        }
       }
     },
     {
       "id": "rugs_large",
       "src": "assets/main_menu/environment/static_src/rugs",
       "src_in_repo": true,
-      "extensions": ["jpeg", "jpg", "png"],
+      "extensions": [
+        "jpeg",
+        "jpg",
+        "png"
+      ],
       "min_source_width": 1000,
       "max_source_width": 3000,
       "out": "assets/main_menu/environment/static/rugs_large",
       "scale": 0.1,
       "resample": "box",
-      "matte": {"colour": [255, 255, 255], "threshold": 10, "hole_min": 400},
+      "matte": {
+        "colour": [
+          255,
+          255,
+          255
+        ],
+        "threshold": 10,
+        "hole_min": 400
+      },
       "colours": 32,
       "mount": "floor",
       "category": "furniture",
       "flat": true,
       "pieces": {
-        "Blue Persian Rug": {"squash": 0.65},
-        "Persian Rug Green 02": {"squash": 0.75}
+        "Blue Persian Rug": {
+          "squash": 0.65
+        },
+        "Persian Rug Green 02": {
+          "squash": 0.75
+        }
       },
       "_note": "Kayleigh's 2026-12-09 rugs: 2720x1530 JPEG on white, each rug ~2000-2600px wide, so a tenth puts them at 200-260px beside the first set. Already drawn at the room's shallow floor angle. max_source_width 3000 leaves out her 4752px mandala sheet, which is cut into rugs_mandala."
     },
@@ -120,33 +154,90 @@
       "id": "rugs_mandala",
       "src": "assets/main_menu/environment/static_src/rugs_mandala",
       "src_in_repo": true,
-      "extensions": ["png"],
+      "extensions": [
+        "png"
+      ],
       "out": "assets/main_menu/environment/static/rugs_mandala",
       "scale": 0.25,
       "resample": "box",
-      "matte": {"colour": [245, 237, 218], "threshold": 14, "hole_min": 400},
+      "matte": {
+        "colour": [
+          245,
+          237,
+          218
+        ],
+        "threshold": 14,
+        "hole_min": 400
+      },
       "colours": 32,
       "mount": "floor",
       "category": "furniture",
       "flat": true,
       "_note": "Nine rugs cut from Kayleigh's 2026-12-09 mandala sheet (static_src/rugs/Gemini_Generated_Image_1xazdw1xazdw1xaz.jpeg), on its cream background. The sheet's top-right and bottom-right rugs are left out: the generator smeared them. A quarter puts the big ones near 250px.",
       "pieces": {
-        "Mandala Rug Runner": {"squash": 0.5}
+        "Mandala Rug Runner": {
+          "squash": 0.5
+        }
       }
     },
     {
       "id": "tapestries",
       "src": "assets/main_menu/environment/static_src/tapestries",
       "src_in_repo": true,
-      "extensions": ["jpeg", "jpg", "png"],
+      "extensions": [
+        "jpeg",
+        "jpg",
+        "png"
+      ],
       "out": "assets/main_menu/environment/static/tapestries",
       "scale": 0.3333333333333333,
       "resample": "box",
-      "matte": {"threshold": 24, "hole_min": 60},
+      "matte": {
+        "threshold": 24,
+        "hole_min": 60
+      },
       "colours": 48,
       "mount": "wall",
       "category": "art",
       "_note": "Kayleigh's 2026-11-30 tapestries, JPEG on black, 340-475px drawn at ~1px detail. A third puts them at 113-158px beside paintings_large's ~150. Box rather than nearest: a nearest third kept one pixel in nine and turned the moth to noise. Own folder rather than paintings_large, whose importer run wipes its output folder."
+    },
+    {
+      "id": "finds_2026_12_09",
+      "src": "assets/main_menu/environment/static_src/finds_2026_12_09",
+      "src_in_repo": true,
+      "extensions": [
+        "png"
+      ],
+      "out": "assets/main_menu/environment/static/finds_2026_12_09",
+      "scale": 1.0,
+      "mount": "floor",
+      "category": "furniture",
+      "_note": "Generated finds kept in the 2026-12-09 art forge review, one per kind (the other takes are in static_src/finds_2026_12_09_alternates). Already den-sized and on a 64-colour palette built from the den's own furniture, with hard alpha, so scale 1 and nothing else.",
+      "pieces": {
+        "Antique Globe": {
+          "category": "comfort"
+        },
+        "Record Player": {
+          "category": "comfort"
+        },
+        "Candle Tray": {
+          "category": "comfort"
+        },
+        "Pendulum Clock": {
+          "mount": "wall",
+          "category": "comfort"
+        },
+        "Lavender Pot": {
+          "category": "plant"
+        },
+        "Sunflower Pot": {
+          "category": "plant"
+        },
+        "Hanging Pothos": {
+          "mount": "wall",
+          "category": "plant"
+        }
+      }
     }
   ]
 }
