@@ -1021,7 +1021,21 @@ func _set_fox_highlight(highlighted: bool) -> void:
 		_fox.call("set_highlight", highlighted, hover_modulate)
 
 
+## The monitor the launcher was last seen on (see _get_target_screen_rect).
+var _home_screen := -1
+
+
 func _get_target_screen_rect() -> Rect2i:
 	# Full monitor rect; the taskbar is accounted for in _get_floor_offset() now.
+	# The fox lives on the launcher's monitor, but a tucked launcher is parked past the
+	# edge of every screen (OverlayWindow.offscreen_point), where Windows reports
+	# whichever monitor is nearest. With two screens, the fox would jump to the other one
+	# every time the launcher tucked away. So only an on-screen launcher moves her home.
 	var idx := DisplayServer.window_get_current_screen()
+	var window := get_tree().root
+	var screen := Rect2i(DisplayServer.screen_get_position(idx), DisplayServer.screen_get_size(idx))
+	if Rect2i(window.position, window.size).intersects(screen) or _home_screen < 0:
+		_home_screen = idx
+	elif _home_screen < DisplayServer.get_screen_count():
+		idx = _home_screen
 	return Rect2i(DisplayServer.screen_get_position(idx), DisplayServer.screen_get_size(idx))
