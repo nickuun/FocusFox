@@ -1,0 +1,149 @@
+{
+ "batch": "experiments-2026-12-22b-store-options",
+ "title": "Store page options to show Kayleigh: key art (painted vs pixel) and text-free logo emblems",
+ "prefix": {
+  "edit": ""
+ },
+ "jobs": [
+  {
+   "name": "k1-den-asleep-painted",
+   "kind": "edit",
+   "category": "other",
+   "image": "art/forge/refs/store/key-den-sleep.png",
+   "prompt": "Repaint this whole scene as a finished painted illustration for a cosy video game's store page key art: soft painterly brushwork, rich warm colours, gentle depth of field, cosy and calm and inviting. It is night: cool moonlight and a big full moon through the window, warm light from the wall lamp. The fox curled up asleep on the rug in the middle is the hero of the picture. Keep the little fox exactly as she is designed: orange fur, white chest, cheeks and tail tip, black ears, legs and paws, big dark eyes, the same proportions. Keep her pose and the room's layout: the window, the couch, the rug, the cactus and the dark floral wallpaper. No text, no letters, no logo, no watermark, no people.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 1536
+  },
+  {
+   "name": "k2-den-yarn-painted",
+   "kind": "edit",
+   "category": "other",
+   "image": "art/forge/refs/store/key-den-play.png",
+   "prompt": "Repaint this whole scene as a finished painted illustration for a cosy video game's store page key art: soft painterly brushwork, rich warm colours, gentle depth of field, cosy and calm and inviting. Late afternoon sun through the window. The fox lies on her back on the round rug playing happily; the dark ball she holds becomes a ball of teal blue yarn with a loose strand looping across the rug. Keep the little fox exactly as she is designed: orange fur, white chest, cheeks and tail tip, black ears, legs and paws, big dark eyes, the same proportions. Keep the room's layout: the window, the grey couch, the coffee table and the floral wallpaper. No text, no letters, no logo, no watermark, no people.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 1536
+  },
+  {
+   "name": "k3-laptop-moon-painted",
+   "kind": "edit",
+   "category": "other",
+   "image": "art/forge/refs/store/key-fox-sit-wide.png",
+   "prompt": "Make this a finished painted illustration for a cosy video game's store page key art: soft painterly brushwork, rich warm colours, gentle depth of field, cosy and calm and inviting. Build a cosy scene around the fox: she sits on top of an open laptop on a wooden desk at night, the laptop screen glows softly with a simple round timer dial, beside a steaming mug of tea, a stack of books and a little potted plant, and a window behind shows a huge glowing full moon over rooftops. Keep the little fox exactly as she is designed: orange fur, white chest, cheeks and tail tip, black ears, legs and paws, big dark eyes, the same proportions. No text, no letters, no logo, no watermark, no people.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 1536
+  },
+  {
+   "name": "k4-windowsill-moon-painted",
+   "kind": "edit",
+   "category": "other",
+   "image": "art/forge/refs/store/key-fox-sit-wide.png",
+   "prompt": "Make this a finished painted illustration for a cosy video game's store page key art: soft painterly brushwork, rich warm colours, gentle depth of field, cosy and calm and inviting. The fox sits on a wide windowsill with cushions, seen from inside a lamp-lit cosy room at night, looking out at a huge glowing full moon in a deep blue starry sky; plants on the sill and fairy lights. Keep the little fox exactly as she is designed: orange fur, white chest, cheeks and tail tip, black ears, legs and paws, big dark eyes, the same proportions. No text, no letters, no logo, no watermark, no people.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 1536
+  },
+  {
+   "name": "p1-den-asleep-pixel",
+   "kind": "edit",
+   "category": "other",
+   "image": "art/forge/refs/store/key-den-sleep.png",
+   "prompt": "Redraw this whole scene as detailed pixel art for a cosy video game's store page key art: crisp visible square pixels, the same pixel style as the fox sprite, limited warm palette, no anti-aliasing, no blur, no painterly brushwork. It is night: moonlight and a full moon through the window, warm light from the wall lamp. The fox curled up asleep on the rug in the middle is the hero. Keep the little fox exactly as she is designed: orange fur, white chest, cheeks and tail tip, black ears, legs and paws, big dark eyes, the same proportions. Keep her pose and the room's layout. No text, no letters, no logo, no watermark, no people.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 1536
+  },
+  {
+   "name": "p2-windowsill-moon-pixel",
+   "kind": "edit",
+   "category": "other",
+   "image": "art/forge/refs/store/key-fox-sit-wide.png",
+   "prompt": "Make this detailed pixel art for a cosy video game's store page key art: crisp visible square pixels, the same pixel style as the fox sprite, limited warm palette, no anti-aliasing, no blur, no painterly brushwork. The fox sits on a wide cushioned windowsill inside a cosy lamp-lit room at night, looking out at a huge full moon in a starry sky, with plants on the sill. Keep the little fox exactly as she is designed: orange fur, white chest, cheeks and tail tip, black ears, legs and paws, big dark eyes, the same proportions. No text, no letters, no logo, no watermark, no people.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 1536
+  },
+  {
+   "name": "l1-moon-curl-emblem",
+   "kind": "edit",
+   "category": "other",
+   "image": "art/forge/refs/store/logo-fox-sleep.png",
+   "prompt": "Turn this into a simple flat logo emblem: the fox curled up asleep inside a thin crescent moon, the whole thing inside a round badge. Two or three flat colours only (fox orange, cream, deep navy), bold clean shapes and thick outlines, centred on a plain white background. Keep the little fox exactly as she is designed: orange fur, white chest, cheeks and tail tip, black ears, legs and paws, big dark eyes, the same proportions. No text, no letters, no words.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "l2-fox-moon-mark",
+   "kind": "edit",
+   "category": "other",
+   "image": "art/forge/refs/store/logo-fox-sit.png",
+   "prompt": "Turn this into a minimal flat logo mark: a simple geometric fox head in orange and cream with a small crescent moon tucked behind one ear, bold clean vector-like shapes, centred on a plain white background, like a modern app icon mark. No text, no letters, no words.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "l3-clock-curl-emblem",
+   "kind": "edit",
+   "category": "other",
+   "image": "art/forge/refs/store/logo-fox-sleep.png",
+   "prompt": "Turn this into a flat logo emblem: the fox curled into a perfect circle like a clock face, her bushy tail sweeping round the dial as the clock hand, small tick marks around the edge, a tiny crescent moon above. Flat orange, cream and deep navy, thick clean outlines, centred on a plain white background. Keep the little fox exactly as she is designed: orange fur, white chest, cheeks and tail tip, black ears, legs and paws, big dark eyes, the same proportions. No text, no letters, no numbers, no words.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "l4-pixel-app-badge",
+   "kind": "edit",
+   "category": "other",
+   "image": "art/forge/refs/store/logo-fox-sit.png",
+   "prompt": "Turn this into a pixel-art badge: the sitting fox in front of a big round cream full moon, inside a rounded-square app icon with a deep navy night sky and a few stars, crisp visible pixels and a clean dark outline. Keep the little fox exactly as she is designed: orange fur, white chest, cheeks and tail tip, black ears, legs and paws, big dark eyes, the same proportions. No text, no letters, no words.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 1024
+  }
+ ]
+}

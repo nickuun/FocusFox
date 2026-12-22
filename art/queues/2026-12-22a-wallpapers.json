@@ -1,0 +1,149 @@
+{
+ "batch": "experiments-2026-12-22a-wallpapers",
+ "title": "Ten new wallpapers for the den (Kayleigh asked for more): celestial tarot, ivy, dark academia, cottagecore, mushrooms, 70s retro, autumn leaves, apothecary, clouds, sleepy foxes",
+ "prefix": {
+  "edit": ""
+ },
+ "jobs": [
+  {
+   "name": "w4-celestial-tarot",
+   "kind": "edit",
+   "category": "other",
+   "image": "assets/main_menu/backgrounds/White Wall.jpeg",
+   "prompt": "Same soft painterly cosy illustration style as the image. Remove the window, the two wooden shelves and the small wall lamp completely. Wallpaper the whole back wall and both side walls with one continuous new patterned wallpaper: deep plum purple covered in small gold suns with faces, crescent moons and four-pointed tarot stars, an evenly repeating vintage print. The motifs are large and clearly visible, each about the size of a hand, like the bold patterned wallpapers in a cosy illustrated room, evenly lit and not dark. Where the window, shelves and lamp were there is only wallpaper now. Keep the corners, the perspective of the side walls and the soft lighting exactly as they are. The floor stays exactly as it is.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 2048
+  },
+  {
+   "name": "w5-ivy-eucalyptus",
+   "kind": "edit",
+   "category": "other",
+   "image": "assets/main_menu/backgrounds/White Wall.jpeg",
+   "prompt": "Same soft painterly cosy illustration style as the image. Remove the window, the two wooden shelves and the small wall lamp completely. Wallpaper the whole back wall and both side walls with one continuous new patterned wallpaper: warm cream covered in trailing ivy vines and sprigs of sage-green eucalyptus, an evenly repeating botanical print. The motifs are large and clearly visible, each about the size of a hand, like the bold patterned wallpapers in a cosy illustrated room, evenly lit and not dark. Where the window, shelves and lamp were there is only wallpaper now. Keep the corners, the perspective of the side walls and the soft lighting exactly as they are. The floor stays exactly as it is.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 2048
+  },
+  {
+   "name": "w6-dark-academia",
+   "kind": "edit",
+   "category": "other",
+   "image": "assets/main_menu/backgrounds/White Wall.jpeg",
+   "prompt": "Same soft painterly cosy illustration style as the image. Remove the window, the two wooden shelves and the small wall lamp completely. Wallpaper the whole back wall and both side walls with one continuous new patterned wallpaper: deep oxblood red covered in small antique gold keys, quill pens and open books, an evenly repeating vintage library print. The motifs are large and clearly visible, each about the size of a hand, like the bold patterned wallpapers in a cosy illustrated room, evenly lit and not dark. Where the window, shelves and lamp were there is only wallpaper now. Keep the corners, the perspective of the side walls and the soft lighting exactly as they are. The floor stays exactly as it is.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 2048
+  },
+  {
+   "name": "w7-cottagecore",
+   "kind": "edit",
+   "category": "other",
+   "image": "assets/main_menu/backgrounds/White Wall.jpeg",
+   "prompt": "Same soft painterly cosy illustration style as the image. Remove the window, the two wooden shelves and the small wall lamp completely. Wallpaper the whole back wall and both side walls with one continuous new patterned wallpaper: soft cream with a faint pale pink gingham check, covered in little red strawberries and white daisies, an evenly repeating cottage print. The motifs are large and clearly visible, each about the size of a hand, like the bold patterned wallpapers in a cosy illustrated room, evenly lit and not dark. Where the window, shelves and lamp were there is only wallpaper now. Keep the corners, the perspective of the side walls and the soft lighting exactly as they are. The floor stays exactly as it is.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 2048
+  },
+  {
+   "name": "w8-mushroom-forest",
+   "kind": "edit",
+   "category": "other",
+   "image": "assets/main_menu/backgrounds/White Wall.jpeg",
+   "prompt": "Same soft painterly cosy illustration style as the image. Remove the window, the two wooden shelves and the small wall lamp completely. Wallpaper the whole back wall and both side walls with one continuous new patterned wallpaper: warm terracotta covered in red and cream toadstools, little brown mushrooms and curling fern fronds, an evenly repeating woodland print. The motifs are large and clearly visible, each about the size of a hand, like the bold patterned wallpapers in a cosy illustrated room, evenly lit and not dark. Where the window, shelves and lamp were there is only wallpaper now. Keep the corners, the perspective of the side walls and the soft lighting exactly as they are. The floor stays exactly as it is.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 2048
+  },
+  {
+   "name": "w9-retro-seventies",
+   "kind": "edit",
+   "category": "other",
+   "image": "assets/main_menu/backgrounds/White Wall.jpeg",
+   "prompt": "Same soft painterly cosy illustration style as the image. Remove the window, the two wooden shelves and the small wall lamp completely. Wallpaper the whole back wall and both side walls with one continuous new patterned wallpaper: bold 1970s supergraphic of mustard yellow, burnt orange and chocolate brown rainbow arcs and wavy stripes, an evenly repeating retro print. The motifs are large and clearly visible, each about the size of a hand, like the bold patterned wallpapers in a cosy illustrated room, evenly lit and not dark. Where the window, shelves and lamp were there is only wallpaper now. Keep the corners, the perspective of the side walls and the soft lighting exactly as they are. The floor stays exactly as it is.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 2048
+  },
+  {
+   "name": "w10-autumn-leaves",
+   "kind": "edit",
+   "category": "other",
+   "image": "assets/main_menu/backgrounds/White Wall.jpeg",
+   "prompt": "Same soft painterly cosy illustration style as the image. Remove the window, the two wooden shelves and the small wall lamp completely. Wallpaper the whole back wall and both side walls with one continuous new patterned wallpaper: warm cream covered in rust red, ochre and burnt orange maple and oak leaves with a few acorns, an evenly repeating autumn print. The motifs are large and clearly visible, each about the size of a hand, like the bold patterned wallpapers in a cosy illustrated room, evenly lit and not dark. Where the window, shelves and lamp were there is only wallpaper now. Keep the corners, the perspective of the side walls and the soft lighting exactly as they are. The floor stays exactly as it is.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 2048
+  },
+  {
+   "name": "w11-witchy-apothecary",
+   "kind": "edit",
+   "category": "other",
+   "image": "assets/main_menu/backgrounds/White Wall.jpeg",
+   "prompt": "Same soft painterly cosy illustration style as the image. Remove the window, the two wooden shelves and the small wall lamp completely. Wallpaper the whole back wall and both side walls with one continuous new patterned wallpaper: charcoal grey covered in small cream and gold potion bottles, lit candles, dried herb bundles and tiny stars, an evenly repeating apothecary print. The motifs are large and clearly visible, each about the size of a hand, like the bold patterned wallpapers in a cosy illustrated room, evenly lit and not dark. Where the window, shelves and lamp were there is only wallpaper now. Keep the corners, the perspective of the side walls and the soft lighting exactly as they are. The floor stays exactly as it is.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 2048
+  },
+  {
+   "name": "w12-cloud-sky",
+   "kind": "edit",
+   "category": "other",
+   "image": "assets/main_menu/backgrounds/White Wall.jpeg",
+   "prompt": "Same soft painterly cosy illustration style as the image. Remove the window, the two wooden shelves and the small wall lamp completely. Wallpaper the whole back wall and both side walls with one continuous new patterned wallpaper: soft pale sky blue covered in fluffy white clouds with gentle lilac shading, an evenly repeating dreamy print. The motifs are large and clearly visible, each about the size of a hand, like the bold patterned wallpapers in a cosy illustrated room, evenly lit and not dark. Where the window, shelves and lamp were there is only wallpaper now. Keep the corners, the perspective of the side walls and the soft lighting exactly as they are. The floor stays exactly as it is.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 2048
+  },
+  {
+   "name": "w13-sleepy-foxes",
+   "kind": "edit",
+   "category": "other",
+   "image": "assets/main_menu/backgrounds/White Wall.jpeg",
+   "prompt": "Same soft painterly cosy illustration style as the image. Remove the window, the two wooden shelves and the small wall lamp completely. Wallpaper the whole back wall and both side walls with one continuous new patterned wallpaper: dusty peach covered in tiny orange foxes curled up asleep, with little crescent moons and sprigs of leaves between them, an evenly repeating nursery print. The motifs are large and clearly visible, each about the size of a hand, like the bold patterned wallpapers in a cosy illustrated room, evenly lit and not dark. Where the window, shelves and lamp were there is only wallpaper now. Keep the corners, the perspective of the side walls and the soft lighting exactly as they are. The floor stays exactly as it is.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 2048
+  }
+ ]
+}
