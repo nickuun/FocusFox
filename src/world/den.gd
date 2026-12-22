@@ -86,6 +86,15 @@ const ROOM_MARGIN_RIGHT := 48.0
 ## one does. The back wall runs x 183..1723; this keeps hung finds inside it.
 const WALL_MARGIN_RIGHT := 240.0
 
+## The angled side walls, for finds drawn twice (DenCatalog.has_edge_view: the windows).
+## The left wall runs from the room's edge to the corner at x 184.5 (the floor outline's
+## 369 in source pixels); the right one from room_width - 228 (3448 of 3904) to the edge.
+## A window whose middle is past a corner hangs on that side wall in its angled view.
+const SIDE_WALL_LEFT := 184.5
+const SIDE_WALL_RIGHT_INSET := 228.0
+## Clearance between a side-wall window and the room's edge or the corner.
+const SIDE_WALL_PAD := 4.0
+
 ## The band a hung find can live in. WALL_BOTTOM keeps it clear of the wall/floor
 ## junction at 348.5; WALL_TOP is the highest its *top edge* may reach. Clamping is
 ## height-aware, so a tall painting simply can't be pushed as high as a small clock.
@@ -174,6 +183,7 @@ var store_zone := Callable()
 
 var _items := {}         # id -> Node2D (ThrowableProp or AnimatedProp), only while it's out
 var _shadows := {}       # id -> Sprite2D, the contact shadow under it
+var _views := {}         # id -> -1 left side wall, 0 back wall, 1 right side wall (two-view finds)
 var _positions := {}     # id -> Vector2 (saved resting spot)
 var _interacting := {}   # id -> bool (true between grab and settle)
 var _held := {}          # id -> true only while it's in the cursor's grip (grab to release)
@@ -243,6 +253,7 @@ func reset_layout() -> void:
 	for id in _shadows.keys():
 		_free_shadow(id)
 	_items.clear()
+	_views.clear()
 	_positions.clear()
 	_interacting.clear()
 	_held.clear()
@@ -413,6 +424,7 @@ func store(id: String) -> void:
 		(spr as WoolBasket).stop_contents()
 	_placed[id] = false
 	_items.erase(id)
+	_views.erase(id)
 	_interacting.erase(id)
 	_held.erase(id)
 	_held.erase(id + "/wool")
@@ -465,11 +477,74 @@ func _clamp_to_room(item: Dictionary, at: Vector2) -> Vector2:
 	if not DenCatalog.is_wall(item):
 		# Only the letting-go point is clamped. Where it lands is gravity's business.
 		return Vector2(clampf(at.x, FLOOR_MARGIN_LEFT, right), clampf(at.y, ROOM_TOP, ROOM_BOTTOM))
+	if _views.has(item["id"]):
+		return _clamp_two_view(item, at)
 	var tex := _texture_for(item)
 	var height := tex.get_size().y if tex != null else 48.0
 	var highest := WALL_TOP + height  # the base can't go above this without the top clipping
 	return Vector2(clampf(at.x, WALL_MARGIN_LEFT, room_width - WALL_MARGIN_RIGHT),
 		clampf(at.y, highest, maxf(highest, WALL_BOTTOM)))
+
+
+## Which wall a two-view find at `x` hangs on: -1 the left side wall, 1 the right, 0 the
+## back wall. Decided by the find's middle, so it turns the corner as you drag it across.
+func _wall_side(x: float) -> int:
+	if x < SIDE_WALL_LEFT:
+		return -1
+	if x > room_width - SIDE_WALL_RIGHT_INSET:
+		return 1
+	return 0
+
+
+## Shows the drawing for the wall a two-view find is on: the front along the back wall,
+## the angled view (drawn for the left wall) in the left corner and mirrored in the right.
+## The hitbox and the window's sky follow, since the two views aren't the same size.
+func _apply_wall_view(id: String) -> void:
+	var spr := _items.get(id) as Sprite2D
+	if spr == null:
+		return
+	var side := _wall_side(spr.position.x)
+	if int(_views.get(id, 2)) == side:
+		return
+	_views[id] = side
+	var item := DenCatalog.find(id)
+	var edge := side != 0
+	var tex: Texture2D = load(str(item["edge_texture"] if edge else item["texture"]))
+	spr.texture = tex
+	spr.flip_h = side == 1
+	var size := tex.get_size()
+	spr.offset = Vector2(-roundf(size.x * 0.5), -size.y)
+	var col := spr.get_node_or_null("Area2D/CollisionShape2D") as CollisionShape2D
+	if col != null:
+		(col.shape as RectangleShape2D).size = size
+		col.position = spr.offset + size * 0.5
+	DenWindow.follow(spr, str(item.get("edge_glass" if edge else "glass", "")))
+
+
+## _clamp_to_room for a two-view find: kept whole on the wall it's on, so a window on a
+## side wall can't hang across the corner, and the usual band top to bottom.
+func _clamp_two_view(item: Dictionary, at: Vector2) -> Vector2:
+	var id: String = item["id"]
+	var spr := _items.get(id) as Sprite2D
+	var size := spr.texture.get_size() if spr != null and spr.texture != null else Vector2(48, 48)
+	var half := size.x * 0.5
+	var x := at.x
+	match _wall_side(at.x):
+		-1:
+			x = clampf(x, SIDE_WALL_PAD + half, maxf(SIDE_WALL_PAD + half, SIDE_WALL_LEFT - SIDE_WALL_PAD - half))
+		1:
+			var corner := room_width - SIDE_WALL_RIGHT_INSET
+			x = clampf(x, minf(corner + SIDE_WALL_PAD + half, room_width - SIDE_WALL_PAD - half), room_width - SIDE_WALL_PAD - half)
+		_:
+			x = clampf(x, WALL_MARGIN_LEFT, room_width - WALL_MARGIN_RIGHT)
+	var highest := WALL_TOP + size.y
+	return Vector2(x, clampf(at.y, highest, maxf(highest, WALL_BOTTOM)))
+
+
+## Two-view finds turn the corner while they're carried, not only when they land.
+func _process(_delta: float) -> void:
+	for id in _views:
+		_apply_wall_view(id)
 
 
 ## Where a find standing at `x` and falling from `from_y` comes to rest: the top of the
@@ -649,6 +724,9 @@ func _create_item(item: Dictionary, reveal: bool) -> void:
 		still.floor_provider = floor_for.bind(id)
 		still.bound_left = WALL_MARGIN_LEFT if wall else FLOOR_MARGIN_LEFT
 		still.bound_right = room_width - ROOM_MARGIN_RIGHT
+		if DenCatalog.has_edge_view(item):
+			still.bound_left = SIDE_WALL_PAD
+			still.bound_right = room_width - SIDE_WALL_PAD
 		still.drag_floor = 0.0 if wall else FLOOR_NEAR
 		spr = still
 
@@ -681,6 +759,9 @@ func _create_item(item: Dictionary, reveal: bool) -> void:
 	DenWindow.attach(id, spr)
 
 	_items[id] = spr
+	if DenCatalog.has_edge_view(item):
+		_views[id] = 2  # no view yet, so the first apply always runs
+		_apply_wall_view(id)
 	_interacting[id] = false
 	spr.z_index = _band_for(id)
 	# Into its saved place in the stack, not wherever add_child left it at the front.

@@ -1,0 +1,77 @@
+{
+ "batch": "experiments-2026-12-22c-plant-sway",
+ "title": "Sway loops for Kayleigh's 2026-12-22 plants (start = end frame so they loop), for the den's frame animation",
+ "prefix": {
+  "wan": ""
+ },
+ "jobs": [
+  {
+   "name": "s-boston-fern-sway",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/plants_kay/boston_fern-green.png",
+   "end": "art/forge/refs/plants_kay/boston_fern-green.png",
+   "frames": 33,
+   "width": 512,
+   "height": 768,
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": false,
+   "prompt": "A gentle indoor breeze: the long fern fronds sway softly and slowly, then settle back exactly where they started. The pot and the soil stay completely still. The camera is locked off and does not move or zoom. Same painterly pixel art style, same colours, flat solid green background, nothing else appears."
+  },
+  {
+   "name": "s-fiddle-leaf-fig-sway",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/plants_kay/fiddle_leaf_fig-green.png",
+   "end": "art/forge/refs/plants_kay/fiddle_leaf_fig-green.png",
+   "frames": 33,
+   "width": 512,
+   "height": 768,
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": false,
+   "prompt": "A gentle indoor breeze: the broad fiddle leaves sway softly and slowly, then settle back exactly where they started. The pot and the soil stay completely still. The camera is locked off and does not move or zoom. Same painterly pixel art style, same colours, flat solid green background, nothing else appears."
+  },
+  {
+   "name": "s-monstera-deliciosa-sway",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/plants_kay/monstera_deliciosa-green.png",
+   "end": "art/forge/refs/plants_kay/monstera_deliciosa-green.png",
+   "frames": 33,
+   "width": 512,
+   "height": 768,
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": false,
+   "prompt": "A gentle indoor breeze: the big split monstera leaves sway softly and slowly, then settle back exactly where they started. The pot and the soil stay completely still. The camera is locked off and does not move or zoom. Same painterly pixel art style, same colours, flat solid green background, nothing else appears."
+  },
+  {
+   "name": "s-snake-plant-laurentii-sway",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/plants_kay/snake_plant_laurentii-green.png",
+   "end": "art/forge/refs/plants_kay/snake_plant_laurentii-green.png",
+   "frames": 33,
+   "width": 512,
+   "height": 768,
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": false,
+   "prompt": "A gentle indoor breeze: the tall stiff snake plant leaves, only very slightly sway softly and slowly, then settle back exactly where they started. The pot and the soil stay completely still. The camera is locked off and does not move or zoom. Same painterly pixel art style, same colours, flat solid green background, nothing else appears."
+  }
+ ]
+}

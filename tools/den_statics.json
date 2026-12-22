@@ -238,6 +238,26 @@
           "category": "plant"
         }
       }
+    },
+    {
+      "id": "plants_2026_12_22",
+      "src": "assets/main_menu/Plants/Static Tempt Plants",
+      "src_in_repo": true,
+      "extensions": [
+        "png"
+      ],
+      "out": "assets/main_menu/environment/static/plants_2026_12_22",
+      "scale": 0.052,
+      "resample": "box",
+      "colours": 64,
+      "mount": "floor",
+      "category": "plant",
+      "_note": "Kayleigh's 2026-12-22 plants, painted on a 1728x2304 canvas with ~2100-2300px plants. 0.052 puts them near 115-120px, the fiddle fig's 117. Box + a 64-colour snap: her art is painterly (100k+ colours, no pixel grid), so nearest would chew it. Files renamed to their species. These are the stills; the animated versions come from frames (see den_painted_anims.json).",
+      "pieces": {
+        "Golden Pothos": {
+          "mount": "wall"
+        }
+      }
     }
   ]
 }

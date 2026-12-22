@@ -1,0 +1,165 @@
+{
+ "batch": "experiments-2026-12-22d-plant-variations",
+ "title": "New den plants in Kayleigh's 2026-12-22 style, real species",
+ "prefix": {
+  "edit": ""
+ },
+ "jobs": [
+  {
+   "name": "v01-zz-plant",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/plants_kay/monstera_deliciosa-green.png",
+   "prompt": "Same painterly pixel art style, outline, lighting and level of detail as the plant in the image. Replace it with a ZZ plant (Zamioculcas zamiifolia): upright stems of glossy dark green oval leaflets, in a matte white ceramic pot. One single isolated potted plant, the whole plant and pot visible with a margin, on a flat solid chroma green background, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "v02-peace-lily",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/plants_kay/boston_fern-green.png",
+   "prompt": "Same painterly pixel art style, outline, lighting and level of detail as the plant in the image. Replace it with a peace lily (Spathiphyllum): broad glossy dark green leaves and three white spathe flowers, in a woven seagrass basket pot. One single isolated potted plant, the whole plant and pot visible with a margin, on a flat solid chroma green background, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "v03-rubber-plant",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/plants_kay/fiddle_leaf_fig-green.png",
+   "prompt": "Same painterly pixel art style, outline, lighting and level of detail as the plant in the image. Replace it with a rubber plant (Ficus elastica 'Burgundy'): a single upright stem with big glossy deep burgundy-green oval leaves, in a dark terracotta pot. One single isolated potted plant, the whole plant and pot visible with a margin, on a flat solid chroma green background, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "v04-bird-of-paradise",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/plants_kay/monstera_deliciosa-green.png",
+   "prompt": "Same painterly pixel art style, outline, lighting and level of detail as the plant in the image. Replace it with a bird of paradise (Strelitzia nicolai): tall paddle-shaped banana-like leaves, a little split at the edges, in a large grey concrete pot. One single isolated potted plant, the whole plant and pot visible with a margin, on a flat solid chroma green background, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "v05-chinese-money-plant",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/plants_kay/snake_plant_laurentii-green.png",
+   "prompt": "Same painterly pixel art style, outline, lighting and level of detail as the plant in the image. Replace it with a Chinese money plant (Pilea peperomioides): many round coin-shaped bright green leaves on thin stems, in a small mustard yellow pot. One single isolated potted plant, the whole plant and pot visible with a margin, on a flat solid chroma green background, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "v06-calathea",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/plants_kay/boston_fern-green.png",
+   "prompt": "Same painterly pixel art style, outline, lighting and level of detail as the plant in the image. Replace it with a calathea (Calathea orbifolia): large round leaves with silver-green stripes, in a sage green glazed pot. One single isolated potted plant, the whole plant and pot visible with a margin, on a flat solid chroma green background, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "v07-olive-tree",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/plants_kay/fiddle_leaf_fig-green.png",
+   "prompt": "Same painterly pixel art style, outline, lighting and level of detail as the plant in the image. Replace it with a small indoor olive tree (Olea europaea): a thin trunk with silvery grey-green narrow leaves and a few olives, in a cream stone pot. One single isolated potted plant, the whole plant and pot visible with a margin, on a flat solid chroma green background, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "v08-string-of-pearls",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/plants_kay/golden_pothos-green.png",
+   "prompt": "Same painterly pixel art style, outline, lighting and level of detail as the plant in the image. Replace the plant with a string of pearls (Senecio rowleyanus): long trailing strands of tiny round green beads spilling over the pot, in the same macrame hanger. One single isolated potted plant, the whole plant and pot visible with a margin, on a flat solid chroma green background, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "v09-spider-plant",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/plants_kay/golden_pothos-green.png",
+   "prompt": "Same painterly pixel art style, outline, lighting and level of detail as the plant in the image. Replace the plant with a spider plant (Chlorophytum comosum 'Vittatum'): arching green and cream striped leaves with little baby plantlets dangling on runners, in the same macrame hanger. One single isolated potted plant, the whole plant and pot visible with a margin, on a flat solid chroma green background, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "v10-cactus-trio",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/plants_kay/snake_plant_laurentii-green.png",
+   "prompt": "Same painterly pixel art style, outline, lighting and level of detail as the plant in the image. Replace it with three small cacti (a golden barrel, a bunny ears and a tall saguaro-shaped one) together in one shallow pink terracotta bowl. One single isolated potted plant, the whole plant and pot visible with a margin, on a flat solid chroma green background, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "v11-alocasia",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/plants_kay/monstera_deliciosa-green.png",
+   "prompt": "Same painterly pixel art style, outline, lighting and level of detail as the plant in the image. Replace it with an alocasia (Alocasia 'Polly'): arrow-shaped dark green leaves with bold white veins, in a black matte pot. One single isolated potted plant, the whole plant and pot visible with a margin, on a flat solid chroma green background, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "v12-lavender",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/plants_kay/boston_fern-green.png",
+   "prompt": "Same painterly pixel art style, outline, lighting and level of detail as the plant in the image. Replace it with a lavender bush (Lavandula angustifolia): a rounded clump of grey-green stems with purple flower spikes, in a rustic terracotta pot. One single isolated potted plant, the whole plant and pot visible with a margin, on a flat solid chroma green background, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  }
+ ]
+}

@@ -14,7 +14,8 @@ extends Sprite2D
 
 const DIR := "res://assets/main_menu/environment/static/windows/"
 
-## Finds that are windows, and their glass masks.
+## The first windows, whose glass masks predate the catalog's "glass" key. Newer windows
+## name their masks in the catalog (glass, and edge_glass for the side-wall view).
 const FINDS := {
 	"arched_window": DIR + "arched_window_glass.png",
 	"round_window": DIR + "round_window_glass.png",
@@ -24,17 +25,36 @@ const FINDS := {
 var _mat: ShaderMaterial
 
 
+## The glass mask for a find's front view, or "" if it has no sky.
+static func glass_for(find_id: String) -> String:
+	var item := DenCatalog.find(find_id)
+	return str(item.get("glass", FINDS.get(find_id, "")))
+
+
 ## Gives a find its sky, if it's a window.
 static func attach(find_id: String, to: Node2D) -> void:
-	if not FINDS.has(find_id) or not (to is Sprite2D):
+	var glass := glass_for(find_id)
+	if glass == "" or not (to is Sprite2D):
 		return
 	var art := to as Sprite2D
 	var sky := DenWindow.new()
 	sky.name = "Sky"
-	sky.texture = load(FINDS[find_id])
+	sky.texture = load(glass)
 	sky.centered = art.centered
 	sky.offset = art.offset
 	to.add_child(sky)
+
+
+## Follows the window's art when it swaps view (see Den._apply_wall_view): same offset
+## and mirroring, and the mask that matches the drawing now showing.
+static func follow(art: Sprite2D, glass_path: String) -> void:
+	var sky := art.get_node_or_null("Sky") as DenWindow
+	if sky == null:
+		return
+	if glass_path != "":
+		sky.texture = load(glass_path)
+	sky.offset = art.offset
+	sky.flip_h = art.flip_h
 
 
 func _ready() -> void:

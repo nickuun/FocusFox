@@ -241,8 +241,10 @@ def contact_sheet(images: list[Image.Image], path: Path, cols: int = 6, cell: in
 def process_set(spec: dict, root: Path, src_root: Path, dry_run: bool) -> list[dict]:
     set_id = spec["id"]
     scale = float(spec.get("scale", 1.0))
-    label = clean_scale_name(scale)
     resample = str(spec.get("resample", "nearest"))
+    # The clean-fraction rule protects pixel art under NEAREST. Box resampling averages
+    # areas, so any scale is as safe as any other; painterly sets size by measurement.
+    label = f"{scale:g} box" if resample == "box" else clean_scale_name(scale)
     if resample not in ("nearest", "box"):
         raise SystemExit(f"[{set_id}] resample must be 'nearest' or 'box', not '{resample}'")
     matte = spec.get("matte")          # {"threshold": int, "hole_min": int} for JPEG-on-black

@@ -31,10 +31,16 @@ const WALLS := [
 	{"id": "thin_wood", "label": "Thin Wood", "texture": "res://assets/main_menu/room/walls/thin_wood.webp"},
 	{"id": "tropical", "label": "Tropical", "texture": "res://assets/main_menu/room/walls/tropical.webp"},
 	{"id": "white", "label": "White", "texture": "res://assets/main_menu/room/walls/white.webp"},
+	{"id": "mandala", "label": "Mandala", "texture": "res://assets/main_menu/room/walls/mandala.webp"},
 ]
 
 const FLOORS := [
 	{"id": "honey_oak", "label": "Honey Oak", "texture": "res://assets/main_menu/room/floors/honey_oak.webp"},
+	{"id": "planks_warm", "label": "Warm Planks", "texture": "res://assets/main_menu/room/floors/planks_warm.webp"},
+	{"id": "planks_light", "label": "Light Planks", "texture": "res://assets/main_menu/room/floors/planks_light.webp"},
+	{"id": "planks_oak", "label": "Oak Planks", "texture": "res://assets/main_menu/room/floors/planks_oak.webp"},
+	{"id": "planks_dark", "label": "Dark Planks", "texture": "res://assets/main_menu/room/floors/planks_dark.webp"},
+	{"id": "planks_black", "label": "Black Planks", "texture": "res://assets/main_menu/room/floors/planks_black.webp"},
 	{"id": "black_carpet", "label": "Black Carpet", "texture": "res://assets/main_menu/room/floors/black_carpet.webp"},
 	{"id": "black_shag", "label": "Black Shag", "texture": "res://assets/main_menu/room/floors/black_shag.webp"},
 	{"id": "black_shag_2", "label": "Black Shag 2", "texture": "res://assets/main_menu/room/floors/black_shag_2.webp"},

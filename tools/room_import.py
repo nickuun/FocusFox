@@ -147,6 +147,12 @@ def fit_to_template(im: Image.Image, size: tuple[int, int], name: str, problems:
         left = (im.width - w) // 2
         print(f"  {name}: {im.width}x{im.height}, cropped {left}px off each side to {w}x{h}")
         return im.crop((left, 0, left + w, h))
+    # The 2026-12-22 deliveries are the whole template painted at 3674x1024: the same
+    # room shrunk by 0.941, corners and floor line in proportion. Same shape, so scale
+    # it back up rather than refuse it.
+    if abs(im.width / im.height - w / h) < 0.002:
+        print(f"  {name}: {im.width}x{im.height}, scaled to {w}x{h} (same room, other size)")
+        return im.resize((w, h), Image.LANCZOS)
     problems.append(f"{name}: {im.width}x{im.height}, the room is {w}x{h}")
     return None
 
