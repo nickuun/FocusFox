@@ -1,0 +1,83 @@
+{
+  "batch": "experiments-2026-12-10-mixed-focus-fox-r1",
+  "title": "Focus Fox: polish round 1",
+  "prefix": {},
+  "jobs": [
+    {
+      "name": "f-idle-to-stalk",
+      "kind": "wan",
+      "category": "animation",
+      "start": "art/forge/refs/fox-idle.png",
+      "end": "art/forge/refs/fox-stalk.png",
+      "frames": 33,
+      "width": 768,
+      "height": 512,
+      "seeds": [
+        4101,
+        4202
+      ],
+      "prompt": "Fixed side view, the SAME pixel-art fox facing LEFT on flat chroma green. Preserve its face, exact coat color roles, body size and grounded paws. No camera motion, text, second fox or new scenery. Keep toys/ball OUT of the fox sprite because the engine layers them separately. Lower into the supplied curious stalking pose, smoothly shifting weight without sliding the paws.",
+      "reduce": {
+        "character": "fox",
+        "fit_frame": 0
+      }
+    },
+    {
+      "name": "f-stalk-to-idle",
+      "kind": "wan",
+      "category": "animation",
+      "start": "art/forge/refs/fox-stalk.png",
+      "end": "art/forge/refs/fox-idle.png",
+      "frames": 33,
+      "width": 768,
+      "height": 512,
+      "seeds": [
+        4101,
+        4202
+      ],
+      "prompt": "Fixed side view, the SAME pixel-art fox facing LEFT on flat chroma green. Preserve its face, exact coat color roles, body size and grounded paws. No camera motion, text, second fox or new scenery. Keep toys/ball OUT of the fox sprite because the engine layers them separately. Rise calmly from the low stalking pose into the supplied standing idle.",
+      "reduce": {
+        "character": "fox",
+        "fit_frame": -1
+      }
+    },
+    {
+      "name": "f-idle-to-play",
+      "kind": "wan",
+      "category": "animation",
+      "start": "art/forge/refs/fox-idle.png",
+      "end": "@experiments-2026-12-09a-fox/f21-play-noball-key-s1",
+      "frames": 33,
+      "width": 768,
+      "height": 512,
+      "seeds": [
+        4101,
+        4202
+      ],
+      "prompt": "Fixed side view, the SAME pixel-art fox facing LEFT on flat chroma green. Preserve its face, exact coat color roles, body size and grounded paws. No camera motion, text, second fox or new scenery. Keep toys/ball OUT of the fox sprite because the engine layers them separately. A small controlled playful preparation into the supplied play pose. No ball or new toy.",
+      "reduce": {
+        "character": "fox",
+        "fit_frame": 0
+      }
+    },
+    {
+      "name": "f-play-to-idle",
+      "kind": "wan",
+      "category": "animation",
+      "start": "@experiments-2026-12-09a-fox/f21-play-noball-key-s1",
+      "end": "art/forge/refs/fox-idle.png",
+      "frames": 33,
+      "width": 768,
+      "height": 512,
+      "seeds": [
+        4101,
+        4202
+      ],
+      "prompt": "Fixed side view, the SAME pixel-art fox facing LEFT on flat chroma green. Preserve its face, exact coat color roles, body size and grounded paws. No camera motion, text, second fox or new scenery. Keep toys/ball OUT of the fox sprite because the engine layers them separately. Settle from the supplied play pose back to standing idle without a snap.",
+      "reduce": {
+        "character": "fox",
+        "fit_frame": -1
+      }
+    }
+  ]
+}

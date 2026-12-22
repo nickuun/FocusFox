@@ -1,0 +1,1106 @@
+{
+ "batch": "experiments-2026-12-09b-den-finds",
+ "title": "Den finds: 12 floor finds in three styles, 4 animated finds, 6 swaying plants",
+ "prefix": {
+  "wan": "Pixel art cartoon fox, side view facing left, flat solid green background, static camera, the fox stays in place, crisp flat colours, smooth natural motion. ",
+  "edit": "Pixel art game sprite in exactly the same flat cel-shaded style, thick dark outlines and limited colours as the reference, on a flat solid chroma green background, full object visible, no floor shadow, no text. "
+ },
+ "jobs": [
+  {
+   "name": "d-bookshelf-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a tall bookshelf full of books, with a candle and a small plant on top, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 150
+   }
+  },
+  {
+   "name": "d-bookshelf-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a tall bookshelf full of books, with a candle and a small plant on top, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 150
+   }
+  },
+  {
+   "name": "d-bookshelf-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a tall bookshelf full of books, with a candle and a small plant on top, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 150
+   }
+  },
+  {
+   "name": "d-armchair-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a plump reading armchair with a folded throw blanket, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-armchair-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a plump reading armchair with a folded throw blanket, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-armchair-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a plump reading armchair with a folded throw blanket, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-floor-lamp-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a tall standing floor lamp with a fabric shade, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 160
+   }
+  },
+  {
+   "name": "d-floor-lamp-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a tall standing floor lamp with a fabric shade, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 160
+   }
+  },
+  {
+   "name": "d-floor-lamp-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a tall standing floor lamp with a fabric shade, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 160
+   }
+  },
+  {
+   "name": "d-record-player-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a record player on a small cabinet with records leaning against it, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-record-player-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a record player on a small cabinet with records leaning against it, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-record-player-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a record player on a small cabinet with records leaning against it, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-cat-tree-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a carpeted climbing tree with platforms and a cosy hidey-hole, sized for a small fox, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 150
+   }
+  },
+  {
+   "name": "d-cat-tree-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a carpeted climbing tree with platforms and a cosy hidey-hole, sized for a small fox, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 150
+   }
+  },
+  {
+   "name": "d-cat-tree-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a carpeted climbing tree with platforms and a cosy hidey-hole, sized for a small fox, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 150
+   }
+  },
+  {
+   "name": "d-side-table-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a small round side table with a teapot and two cups, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   }
+  },
+  {
+   "name": "d-side-table-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a small round side table with a teapot and two cups, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   }
+  },
+  {
+   "name": "d-side-table-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a small round side table with a teapot and two cups, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   }
+  },
+  {
+   "name": "d-writing-desk-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a writing desk with a chair, an open notebook and a little desk lamp, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 120
+   }
+  },
+  {
+   "name": "d-writing-desk-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a writing desk with a chair, an open notebook and a little desk lamp, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 120
+   }
+  },
+  {
+   "name": "d-writing-desk-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a writing desk with a chair, an open notebook and a little desk lamp, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 120
+   }
+  },
+  {
+   "name": "d-piano-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with an upright piano with sheet music and a small vase, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 140
+   }
+  },
+  {
+   "name": "d-piano-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with an upright piano with sheet music and a small vase, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 140
+   }
+  },
+  {
+   "name": "d-piano-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with an upright piano with sheet music and a small vase, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 140
+   }
+  },
+  {
+   "name": "d-grandfather-clock-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a grandfather clock with a pendulum, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 170
+   }
+  },
+  {
+   "name": "d-grandfather-clock-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a grandfather clock with a pendulum, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 170
+   }
+  },
+  {
+   "name": "d-grandfather-clock-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a grandfather clock with a pendulum, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 170
+   }
+  },
+  {
+   "name": "d-toy-chest-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a wooden toy chest, lid open, with a ball of yarn and plush toys spilling out, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   }
+  },
+  {
+   "name": "d-toy-chest-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a wooden toy chest, lid open, with a ball of yarn and plush toys spilling out, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   }
+  },
+  {
+   "name": "d-toy-chest-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a wooden toy chest, lid open, with a ball of yarn and plush toys spilling out, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   }
+  },
+  {
+   "name": "d-globe-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with an antique globe on a wooden stand, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-globe-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with an antique globe on a wooden stand, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-globe-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with an antique globe on a wooden stand, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-fox-bed-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a big round plush pet bed with a cushion, perfect for a small fox, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 60
+   }
+  },
+  {
+   "name": "d-fox-bed-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a big round plush pet bed with a cushion, perfect for a small fox, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 60
+   }
+  },
+  {
+   "name": "d-fox-bed-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a big round plush pet bed with a cushion, perfect for a small fox, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    1
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 60
+   }
+  },
+  {
+   "name": "da-lava-lamp-key",
+   "kind": "edit",
+   "category": "key",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a retro lava lamp on a little stool, front view, same pixel size and outline style as image 1 and image 2.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   }
+  },
+  {
+   "name": "da-lava-lamp-loop-k1",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@da-lava-lamp-key-s1",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The wax blobs inside the lava lamp rise and fall slowly, glowing softly. Seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   },
+   "end": "@da-lava-lamp-key-s1",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "name": "da-lava-lamp-loop-k2",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@da-lava-lamp-key-s2",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The wax blobs inside the lava lamp rise and fall slowly, glowing softly. Seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   },
+   "end": "@da-lava-lamp-key-s2",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "name": "da-aquarium-key",
+   "kind": "edit",
+   "category": "key",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a small aquarium on a wooden cabinet with plants and two orange fish, front view, same pixel size and outline style as image 1 and image 2.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "da-aquarium-loop-k1",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@da-aquarium-key-s1",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The fish swim slowly around the tank, plants sway, bubbles rise. Seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   },
+   "end": "@da-aquarium-key-s1",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "name": "da-aquarium-loop-k2",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@da-aquarium-key-s2",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The fish swim slowly around the tank, plants sway, bubbles rise. Seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   },
+   "end": "@da-aquarium-key-s2",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "name": "da-candles-key",
+   "kind": "edit",
+   "category": "key",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a cluster of lit candles of different heights on a tray, front view, same pixel size and outline style as image 1 and image 2.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 60
+   }
+  },
+  {
+   "name": "da-candles-loop-k1",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@da-candles-key-s1",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The candle flames flicker and dance gently. Seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 60
+   },
+   "end": "@da-candles-key-s1",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "name": "da-candles-loop-k2",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@da-candles-key-s2",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The candle flames flicker and dance gently. Seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 60
+   },
+   "end": "@da-candles-key-s2",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "name": "da-wall-clock-key",
+   "kind": "edit",
+   "category": "key",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a pendulum wall clock with a carved wooden case, front view, same pixel size and outline style as image 1 and image 2.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "da-wall-clock-loop-k1",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@da-wall-clock-key-s1",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The pendulum swings smoothly side to side. Seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   },
+   "end": "@da-wall-clock-key-s1",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "name": "da-wall-clock-loop-k2",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@da-wall-clock-key-s2",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The pendulum swings smoothly side to side. Seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   },
+   "end": "@da-wall-clock-key-s2",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "name": "p-monstera-key",
+   "kind": "edit",
+   "category": "key",
+   "image": "art/forge/refs/plant-fiddle.png",
+   "prompt": "Replace the plant with a monstera plant with big split leaves in a terracotta pot, same pixel size and outline style as image 1 and image 2.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref": [
+    "art/forge/refs/plant-cactus.png"
+   ],
+   "reduce": {
+    "character": "plant",
+    "anchor_height": 100,
+    "canvas": [
+     160,
+     144
+    ]
+   }
+  },
+  {
+   "name": "p-monstera-sway-k1",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@p-monstera-key-s1",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The leaves sway gently in a soft breeze. Seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "plant",
+    "anchor_height": 100,
+    "canvas": [
+     160,
+     144
+    ]
+   },
+   "end": "@p-monstera-key-s1",
+   "width": 512,
+   "height": 768
+  },
+  {
+   "name": "p-pearls-key",
+   "kind": "edit",
+   "category": "key",
+   "image": "art/forge/refs/plant-fiddle.png",
+   "prompt": "Replace the plant with a hanging basket of string-of-pearls trailing down, same pixel size and outline style as image 1 and image 2.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref": [
+    "art/forge/refs/plant-cactus.png"
+   ],
+   "reduce": {
+    "character": "plant",
+    "anchor_height": 100,
+    "canvas": [
+     160,
+     144
+    ]
+   }
+  },
+  {
+   "name": "p-pearls-sway-k1",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@p-pearls-key-s1",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The leaves sway gently in a soft breeze. Seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "plant",
+    "anchor_height": 100,
+    "canvas": [
+     160,
+     144
+    ]
+   },
+   "end": "@p-pearls-key-s1",
+   "width": 512,
+   "height": 768
+  },
+  {
+   "name": "p-lavender-key",
+   "kind": "edit",
+   "category": "key",
+   "image": "art/forge/refs/plant-fiddle.png",
+   "prompt": "Replace the plant with a pot of flowering lavender, same pixel size and outline style as image 1 and image 2.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref": [
+    "art/forge/refs/plant-cactus.png"
+   ],
+   "reduce": {
+    "character": "plant",
+    "anchor_height": 70,
+    "canvas": [
+     160,
+     144
+    ]
+   }
+  },
+  {
+   "name": "p-lavender-sway-k1",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@p-lavender-key-s1",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The leaves sway gently in a soft breeze. Seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "plant",
+    "anchor_height": 70,
+    "canvas": [
+     160,
+     144
+    ]
+   },
+   "end": "@p-lavender-key-s1",
+   "width": 512,
+   "height": 768
+  },
+  {
+   "name": "p-bonsai-key",
+   "kind": "edit",
+   "category": "key",
+   "image": "art/forge/refs/plant-fiddle.png",
+   "prompt": "Replace the plant with a little bonsai tree in a shallow blue dish, same pixel size and outline style as image 1 and image 2.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref": [
+    "art/forge/refs/plant-cactus.png"
+   ],
+   "reduce": {
+    "character": "plant",
+    "anchor_height": 60,
+    "canvas": [
+     160,
+     144
+    ]
+   }
+  },
+  {
+   "name": "p-bonsai-sway-k1",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@p-bonsai-key-s1",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The leaves sway gently in a soft breeze. Seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "plant",
+    "anchor_height": 60,
+    "canvas": [
+     160,
+     144
+    ]
+   },
+   "end": "@p-bonsai-key-s1",
+   "width": 512,
+   "height": 768
+  },
+  {
+   "name": "p-pothos-key",
+   "kind": "edit",
+   "category": "key",
+   "image": "art/forge/refs/plant-fiddle.png",
+   "prompt": "Replace the plant with a trailing pothos in a hanging macrame planter, same pixel size and outline style as image 1 and image 2.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref": [
+    "art/forge/refs/plant-cactus.png"
+   ],
+   "reduce": {
+    "character": "plant",
+    "anchor_height": 100,
+    "canvas": [
+     160,
+     144
+    ]
+   }
+  },
+  {
+   "name": "p-pothos-sway-k1",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@p-pothos-key-s1",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The leaves sway gently in a soft breeze. Seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "plant",
+    "anchor_height": 100,
+    "canvas": [
+     160,
+     144
+    ]
+   },
+   "end": "@p-pothos-key-s1",
+   "width": 512,
+   "height": 768
+  },
+  {
+   "name": "p-sunflower-key",
+   "kind": "edit",
+   "category": "key",
+   "image": "art/forge/refs/plant-fiddle.png",
+   "prompt": "Replace the plant with a pot of three sunflowers, same pixel size and outline style as image 1 and image 2.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref": [
+    "art/forge/refs/plant-cactus.png"
+   ],
+   "reduce": {
+    "character": "plant",
+    "anchor_height": 110,
+    "canvas": [
+     160,
+     144
+    ]
+   }
+  },
+  {
+   "name": "p-sunflower-sway-k1",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@p-sunflower-key-s1",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The leaves sway gently in a soft breeze. Seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "plant",
+    "anchor_height": 110,
+    "canvas": [
+     160,
+     144
+    ]
+   },
+   "end": "@p-sunflower-key-s1",
+   "width": 512,
+   "height": 768
+  }
+ ]
+}

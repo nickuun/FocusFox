@@ -1,0 +1,444 @@
+{
+ "batch": "experiments-2026-12-09c-experiments",
+ "title": "Experiments: coat accessories, achievement icons, journal fox poses",
+ "prefix": {
+  "wan": "Pixel art cartoon fox, side view facing left, flat solid green background, static camera, the fox stays in place, crisp flat colours, smooth natural motion. ",
+  "edit": "Pixel art game sprite in exactly the same flat cel-shaded style, thick dark outlines and limited colours as the reference, on a flat solid chroma green background, full object visible, no floor shadow, no text. "
+ },
+ "jobs": [
+  {
+   "name": "x-scarf-key",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-idle.png",
+   "prompt": "The exact same fox in the exact same pose and colours, now wearing a cosy knitted striped scarf. Change nothing else.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": {
+    "character": "fox_dressed"
+   }
+  },
+  {
+   "name": "x-scarf-idle-k1",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@x-scarf-key-s1",
+   "frames": 25,
+   "prompt": "The fox stands, breathing gently, swishes its tail once and blinks; a seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "fox_dressed"
+   },
+   "end": "@x-scarf-key-s1"
+  },
+  {
+   "name": "x-beanie-key",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-idle.png",
+   "prompt": "The exact same fox in the exact same pose and colours, now wearing a little knitted beanie with a pom-pom between its ears. Change nothing else.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": {
+    "character": "fox_dressed"
+   }
+  },
+  {
+   "name": "x-beanie-idle-k1",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@x-beanie-key-s1",
+   "frames": 25,
+   "prompt": "The fox stands, breathing gently, swishes its tail once and blinks; a seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "fox_dressed"
+   },
+   "end": "@x-beanie-key-s1"
+  },
+  {
+   "name": "x-bandana-key",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-idle.png",
+   "prompt": "The exact same fox in the exact same pose and colours, now wearing a red bandana around its neck. Change nothing else.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": {
+    "character": "fox_dressed"
+   }
+  },
+  {
+   "name": "x-bandana-idle-k1",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@x-bandana-key-s1",
+   "frames": 25,
+   "prompt": "The fox stands, breathing gently, swishes its tail once and blinks; a seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "fox_dressed"
+   },
+   "end": "@x-bandana-key-s1"
+  },
+  {
+   "name": "x-bow-key",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-idle.png",
+   "prompt": "The exact same fox in the exact same pose and colours, now wearing a big ribbon bow on one ear. Change nothing else.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": {
+    "character": "fox_dressed"
+   }
+  },
+  {
+   "name": "x-bow-idle-k1",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@x-bow-key-s1",
+   "frames": 25,
+   "prompt": "The fox stands, breathing gently, swishes its tail once and blinks; a seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "fox_dressed"
+   },
+   "end": "@x-bow-key-s1"
+  },
+  {
+   "name": "x-flower-crown-key",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-idle.png",
+   "prompt": "The exact same fox in the exact same pose and colours, now wearing a flower crown of small daisies. Change nothing else.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": {
+    "character": "fox_dressed"
+   }
+  },
+  {
+   "name": "x-flower-crown-idle-k1",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@x-flower-crown-key-s1",
+   "frames": 25,
+   "prompt": "The fox stands, breathing gently, swishes its tail once and blinks; a seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "fox_dressed"
+   },
+   "end": "@x-flower-crown-key-s1"
+  },
+  {
+   "name": "x-glasses-key",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-idle.png",
+   "prompt": "The exact same fox in the exact same pose and colours, now wearing round reading glasses. Change nothing else.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": {
+    "character": "fox_dressed"
+   }
+  },
+  {
+   "name": "x-glasses-idle-k1",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@x-glasses-key-s1",
+   "frames": 25,
+   "prompt": "The fox stands, breathing gently, swishes its tail once and blinks; a seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "fox_dressed"
+   },
+   "end": "@x-glasses-key-s1"
+  },
+  {
+   "name": "i-01",
+   "kind": "edit",
+   "category": "icon",
+   "image": "art/forge/refs/icon-boop.png",
+   "prompt": "A new achievement badge in exactly the same style, frame and size as image 1 and image 2, showing a steaming coffee mug.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref": [
+    "art/forge/refs/icon-zoomies.png"
+   ],
+   "reduce": {
+    "character": "icon"
+   }
+  },
+  {
+   "name": "i-02",
+   "kind": "edit",
+   "category": "icon",
+   "image": "art/forge/refs/icon-boop.png",
+   "prompt": "A new achievement badge in exactly the same style, frame and size as image 1 and image 2, showing a crescent moon with stars.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref": [
+    "art/forge/refs/icon-zoomies.png"
+   ],
+   "reduce": {
+    "character": "icon"
+   }
+  },
+  {
+   "name": "i-03",
+   "kind": "edit",
+   "category": "icon",
+   "image": "art/forge/refs/icon-boop.png",
+   "prompt": "A new achievement badge in exactly the same style, frame and size as image 1 and image 2, showing an open book.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref": [
+    "art/forge/refs/icon-zoomies.png"
+   ],
+   "reduce": {
+    "character": "icon"
+   }
+  },
+  {
+   "name": "i-04",
+   "kind": "edit",
+   "category": "icon",
+   "image": "art/forge/refs/icon-boop.png",
+   "prompt": "A new achievement badge in exactly the same style, frame and size as image 1 and image 2, showing a basket of yarn balls.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref": [
+    "art/forge/refs/icon-zoomies.png"
+   ],
+   "reduce": {
+    "character": "icon"
+   }
+  },
+  {
+   "name": "i-05",
+   "kind": "edit",
+   "category": "icon",
+   "image": "art/forge/refs/icon-boop.png",
+   "prompt": "A new achievement badge in exactly the same style, frame and size as image 1 and image 2, showing a paw print medal on a ribbon.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref": [
+    "art/forge/refs/icon-zoomies.png"
+   ],
+   "reduce": {
+    "character": "icon"
+   }
+  },
+  {
+   "name": "i-06",
+   "kind": "edit",
+   "category": "icon",
+   "image": "art/forge/refs/icon-boop.png",
+   "prompt": "A new achievement badge in exactly the same style, frame and size as image 1 and image 2, showing a small flame for a streak.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref": [
+    "art/forge/refs/icon-zoomies.png"
+   ],
+   "reduce": {
+    "character": "icon"
+   }
+  },
+  {
+   "name": "i-07",
+   "kind": "edit",
+   "category": "icon",
+   "image": "art/forge/refs/icon-boop.png",
+   "prompt": "A new achievement badge in exactly the same style, frame and size as image 1 and image 2, showing a pine tree under snow.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref": [
+    "art/forge/refs/icon-zoomies.png"
+   ],
+   "reduce": {
+    "character": "icon"
+   }
+  },
+  {
+   "name": "i-08",
+   "kind": "edit",
+   "category": "icon",
+   "image": "art/forge/refs/icon-boop.png",
+   "prompt": "A new achievement badge in exactly the same style, frame and size as image 1 and image 2, showing a sleeping fox curled up.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref": [
+    "art/forge/refs/icon-zoomies.png"
+   ],
+   "reduce": {
+    "character": "icon"
+   }
+  },
+  {
+   "name": "i-09",
+   "kind": "edit",
+   "category": "icon",
+   "image": "art/forge/refs/icon-boop.png",
+   "prompt": "A new achievement badge in exactly the same style, frame and size as image 1 and image 2, showing a teacup with a heart.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref": [
+    "art/forge/refs/icon-zoomies.png"
+   ],
+   "reduce": {
+    "character": "icon"
+   }
+  },
+  {
+   "name": "i-10",
+   "kind": "edit",
+   "category": "icon",
+   "image": "art/forge/refs/icon-boop.png",
+   "prompt": "A new achievement badge in exactly the same style, frame and size as image 1 and image 2, showing a little golden trophy.",
+   "seeds": [
+    1,
+    2
+   ],
+   "ref": [
+    "art/forge/refs/icon-zoomies.png"
+   ],
+   "reduce": {
+    "character": "icon"
+   }
+  },
+  {
+   "name": "j-reading",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-sit.png",
+   "prompt": "The exact same fox, same colours and art style, sitting and reading an open book held in its front paws.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": {
+    "character": "fox_dressed",
+    "anchor_height": 186
+   }
+  },
+  {
+   "name": "j-writing",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-sit.png",
+   "prompt": "The exact same fox, same colours and art style, sitting and holding a pencil and writing in a little journal.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": {
+    "character": "fox_dressed",
+    "anchor_height": 186
+   }
+  },
+  {
+   "name": "j-waving",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-sit.png",
+   "prompt": "The exact same fox, same colours and art style, sitting and waving one paw hello, smiling.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": {
+    "character": "fox_dressed",
+    "anchor_height": 186
+   }
+  },
+  {
+   "name": "j-trophy",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-sit.png",
+   "prompt": "The exact same fox, same colours and art style, sitting and proudly holding up a small golden trophy.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": {
+    "character": "fox_dressed",
+    "anchor_height": 186
+   }
+  },
+  {
+   "name": "j-nap-book",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-sit.png",
+   "prompt": "The exact same fox, same colours and art style, sitting and napping with its head resting on an open book.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": {
+    "character": "fox_dressed",
+    "anchor_height": 186
+   }
+  },
+  {
+   "name": "j-tea",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-sit.png",
+   "prompt": "The exact same fox, same colours and art style, sitting and holding a cup of tea with both paws, steam rising.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": {
+    "character": "fox_dressed",
+    "anchor_height": 186
+   }
+  }
+ ]
+}

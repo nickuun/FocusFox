@@ -1,0 +1,417 @@
+{
+ "batch": "experiments-2026-12-09a-fox",
+ "title": "Fox: spec fixes (run loop, glance, stand-sit, roll without ball) and new idle moments, all joining idle_02 frame 1",
+ "prefix": {
+  "wan": "Pixel art cartoon fox, side view facing left, flat solid green background, static camera, the fox stays in place, crisp flat colours, smooth natural motion. ",
+  "edit": "Pixel art game sprite in exactly the same flat cel-shaded style, thick dark outlines and limited colours as the reference, on a flat solid chroma green background, full object visible, no floor shadow, no text. "
+ },
+ "jobs": [
+  {
+   "name": "f01-run-loop",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-run.png",
+   "frames": 25,
+   "prompt": "The fox runs in place in a smooth, continuous gallop cycle, legs reaching and gathering, tail streaming behind; a seamless loop.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-run.png"
+  },
+  {
+   "name": "f02-glance",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox turns its head to look over its shoulder towards the viewer's right, holds for a moment, then turns back. Ends standing exactly as at the start.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f03-stand-to-sit",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox lowers its hindquarters and sits down neatly, tail curling around its feet.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-sit.png"
+  },
+  {
+   "name": "f04-sit-to-stand",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-sit.png",
+   "frames": 25,
+   "prompt": "The sitting fox stands up onto all four legs, tail lifting.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox",
+    "anchor_height": 186
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f05-yawn-stretch",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox stretches forward with front legs out and rear up in a play-bow stretch, yawns widely, then stands back up. Ends standing exactly as at the start.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f06-ear-scratch",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox lifts a hind leg and scratches behind its ear quickly, eyes squinting happily, then puts the leg down. Ends standing exactly as at the start.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f07-groom-paw",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox lifts one front paw and licks it a few times, grooming, then puts the paw down. Ends standing exactly as at the start.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f08-sneeze",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox scrunches its face, sneezes with a little jolt of its whole body, then shakes its head. Ends standing exactly as at the start.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f09-sniff-air",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox raises its nose and sniffs the air curiously, whiskers twitching, ears forward. Ends standing exactly as at the start.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f10-startle-hop",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox is startled, hops straight up with all four feet off the ground and ears up, lands and relaxes. Ends standing exactly as at the start.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox",
+    "fit_frame": 0
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f11-curl-to-sleep",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox turns around once, lies down and curls up into a sleeping ball with its tail over its nose, eyes closed.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-sleep.png"
+  },
+  {
+   "name": "f12-wake-up",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-sleep.png",
+   "frames": 25,
+   "prompt": "The sleeping fox wakes, lifts its head, stands up and gives a little shake.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox",
+    "fit_frame": -1
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f13-tail-chase",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox playfully chases its own tail, spinning around in a quick circle, then stops facing left. Ends standing exactly as at the start.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f14-play-bow",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox does an excited play bow, front low and tail wagging fast, bounces once. Ends standing exactly as at the start.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f15-dig",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox digs at the ground with its front paws rapidly, head down, then looks up proudly. Ends standing exactly as at the start.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f16-shake-off",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox shakes its whole body like a wet dog, fur and tail flicking, then settles. Ends standing exactly as at the start.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f17-sit-look-around",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-sit.png",
+   "frames": 25,
+   "prompt": "The sitting fox looks around slowly, blinks, ear twitch, then looks forward again; ends exactly as it began.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox",
+    "anchor_height": 186
+   },
+   "end": "art/forge/refs/fox-sit.png"
+  },
+  {
+   "name": "f18-sleep-breathe",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-sleep.png",
+   "frames": 25,
+   "prompt": "The sleeping curled fox breathes slowly, its side rising and falling, an ear twitches once; a seamless loop.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox_low"
+   },
+   "end": "art/forge/refs/fox-sleep.png"
+  },
+  {
+   "name": "f19-happy-wiggle",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox wiggles with joy, tail wagging hard, little hop on its front paws, smiling with eyes closed. Ends standing exactly as at the start.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f20-pounce-land",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox crouches low, wiggles its rear, pounces forward and lands on its front paws, then stands up. Ends standing exactly as at the start.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox",
+    "fit_frame": 0
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f21-play-noball-key",
+   "kind": "edit",
+   "category": "key",
+   "image": "art/forge/refs/fox-play.png",
+   "prompt": "Remove the ball entirely: same fox, same pose on its back with paws raised, but its paws are empty. Keep every other pixel the same.",
+   "seeds": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "name": "f21-play-noball",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@f21-play-noball-key",
+   "frames": 25,
+   "prompt": "The fox lies on its back and kicks its paws playfully in the air, wriggling happily; a seamless loop.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox",
+    "anchor_height": 142
+   },
+   "end": "@f21-play-noball-key"
+  },
+  {
+   "name": "f22-carry-key",
+   "kind": "edit",
+   "category": "key",
+   "image": "art/forge/refs/fox-walk.png",
+   "prompt": "The same fox, walking, proudly carrying a small striped sock in its mouth.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "ref": [
+    "art/forge/refs/fox-idle.png"
+   ]
+  },
+  {
+   "name": "f22-carry-walk",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@f22-carry-key",
+   "frames": 25,
+   "prompt": "The fox trots in place carrying the sock in its mouth, a smooth seamless walk cycle, head held high.",
+   "seeds": [
+    101,
+    202,
+    303
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "@f22-carry-key"
+  }
+ ]
+}

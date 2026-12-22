@@ -1,0 +1,978 @@
+{
+ "batch": "experiments-2026-12-09e-room",
+ "prefix": {
+  "edit": ""
+ },
+ "title": "Room: empty wallpapers, floorboards and their drawer icons, rugs in Kayleigh's style, placeable windows, shelves and lamps",
+ "jobs": [
+  {
+   "name": "w1-moths-moons",
+   "kind": "edit",
+   "category": "wall",
+   "image": "assets/main_menu/backgrounds/White Wall.jpeg",
+   "prompt": "Same soft painterly cosy illustration style as the image. Remove the window, the two wooden shelves and the small wall lamp completely. Wallpaper the whole back wall and both side walls with one continuous new patterned wallpaper: dusty sage green covered in small cream and gold moths and tiny crescent moons, an evenly repeating vintage print. The motifs are large and clearly visible, each about the size of a hand, like the bold patterned wallpapers in a cosy illustrated room, evenly lit and not dark. Where the window, shelves and lamp were there is only wallpaper now. Keep the corners, the perspective of the side walls and the soft lighting exactly as they are. The floor stays exactly as it is.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 2048
+  },
+  {
+   "name": "w2-starry-night",
+   "kind": "edit",
+   "category": "wall",
+   "image": "assets/main_menu/backgrounds/White Wall.jpeg",
+   "prompt": "Same soft painterly cosy illustration style as the image. Remove the window, the two wooden shelves and the small wall lamp completely. Wallpaper the whole back wall and both side walls with one continuous new patterned wallpaper: deep navy blue covered in small gold constellations, tiny stars and crescent moons, an evenly repeating print. The motifs are large and clearly visible, each about the size of a hand, like the bold patterned wallpapers in a cosy illustrated room, evenly lit and not dark. Where the window, shelves and lamp were there is only wallpaper now. Keep the corners, the perspective of the side walls and the soft lighting exactly as they are. The floor stays exactly as it is.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 2048
+  },
+  {
+   "name": "w3-fox-fern",
+   "kind": "edit",
+   "category": "wall",
+   "image": "assets/main_menu/backgrounds/White Wall.jpeg",
+   "prompt": "Same soft painterly cosy illustration style as the image. Remove the window, the two wooden shelves and the small wall lamp completely. Wallpaper the whole back wall and both side walls with one continuous new patterned wallpaper: warm cream woodland print of little sleeping orange foxes curled among green ferns and tiny mushrooms, evenly repeating. The motifs are large and clearly visible, each about the size of a hand, like the bold patterned wallpapers in a cosy illustrated room, evenly lit and not dark. Where the window, shelves and lamp were there is only wallpaper now. Keep the corners, the perspective of the side walls and the soft lighting exactly as they are. The floor stays exactly as it is.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 2048
+  },
+  {
+   "name": "f1-herringbone",
+   "kind": "edit",
+   "category": "floor",
+   "image": "assets/main_menu/backgrounds/wide-background.png",
+   "prompt": "Same soft painterly cosy illustration style as the image. Repaint only the floor as honey-coloured oak herringbone parquet, the zig-zag rows running back toward the far wall, in the same perspective, soft warm light. Keep everything above the floor line exactly as it is.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 2048
+  },
+  {
+   "name": "f2-chevron-walnut",
+   "kind": "edit",
+   "category": "floor",
+   "image": "assets/main_menu/backgrounds/wide-background.png",
+   "prompt": "Same soft painterly cosy illustration style as the image. Repaint only the floor as dark walnut chevron parquet with crisp V-shaped rows pointing toward the far wall, a soft sheen, in the same perspective, soft warm light. Keep everything above the floor line exactly as it is.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 2048
+  },
+  {
+   "name": "f3-whitewashed",
+   "kind": "edit",
+   "category": "floor",
+   "image": "assets/main_menu/backgrounds/wide-background.png",
+   "prompt": "Same soft painterly cosy illustration style as the image. Repaint only the floor as wide whitewashed pale oak floorboards with soft grey grain and a few knots, long planks running left to right, in the same perspective, soft warm light. Keep everything above the floor line exactly as it is.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": false,
+   "resolution": 2048
+  },
+  {
+   "name": "w1-moths-moons-icon-t1",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Keep this exact rolled wallpaper icon: the same shape, the roll with its curl on the left, the chunky black outline and the same size. Replace only the brick pattern with the wallpaper from image 2: dusty sage green covered in small cream and gold moths and tiny crescent moons, an evenly repeating vintage print. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@w1-moths-moons-s1"
+   ]
+  },
+  {
+   "name": "w1-moths-moons-icon-t2",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Keep this exact rolled wallpaper icon: the same shape, the roll with its curl on the left, the chunky black outline and the same size. Replace only the brick pattern with the wallpaper from image 2: dusty sage green covered in small cream and gold moths and tiny crescent moons, an evenly repeating vintage print. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@w1-moths-moons-s2"
+   ]
+  },
+  {
+   "name": "w1-moths-moons-icon-t3",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Keep this exact rolled wallpaper icon: the same shape, the roll with its curl on the left, the chunky black outline and the same size. Replace only the brick pattern with the wallpaper from image 2: dusty sage green covered in small cream and gold moths and tiny crescent moons, an evenly repeating vintage print. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@w1-moths-moons-s3"
+   ]
+  },
+  {
+   "name": "w2-starry-night-icon-t1",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Keep this exact rolled wallpaper icon: the same shape, the roll with its curl on the left, the chunky black outline and the same size. Replace only the brick pattern with the wallpaper from image 2: deep navy blue covered in small gold constellations, tiny stars and crescent moons, an evenly repeating print. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@w2-starry-night-s1"
+   ]
+  },
+  {
+   "name": "w2-starry-night-icon-t2",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Keep this exact rolled wallpaper icon: the same shape, the roll with its curl on the left, the chunky black outline and the same size. Replace only the brick pattern with the wallpaper from image 2: deep navy blue covered in small gold constellations, tiny stars and crescent moons, an evenly repeating print. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@w2-starry-night-s2"
+   ]
+  },
+  {
+   "name": "w2-starry-night-icon-t3",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Keep this exact rolled wallpaper icon: the same shape, the roll with its curl on the left, the chunky black outline and the same size. Replace only the brick pattern with the wallpaper from image 2: deep navy blue covered in small gold constellations, tiny stars and crescent moons, an evenly repeating print. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@w2-starry-night-s3"
+   ]
+  },
+  {
+   "name": "w3-fox-fern-icon-t1",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Keep this exact rolled wallpaper icon: the same shape, the roll with its curl on the left, the chunky black outline and the same size. Replace only the brick pattern with the wallpaper from image 2: warm cream woodland print of little sleeping orange foxes curled among green ferns and tiny mushrooms, evenly repeating. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@w3-fox-fern-s1"
+   ]
+  },
+  {
+   "name": "w3-fox-fern-icon-t2",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Keep this exact rolled wallpaper icon: the same shape, the roll with its curl on the left, the chunky black outline and the same size. Replace only the brick pattern with the wallpaper from image 2: warm cream woodland print of little sleeping orange foxes curled among green ferns and tiny mushrooms, evenly repeating. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@w3-fox-fern-s2"
+   ]
+  },
+  {
+   "name": "w3-fox-fern-icon-t3",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Keep this exact rolled wallpaper icon: the same shape, the roll with its curl on the left, the chunky black outline and the same size. Replace only the brick pattern with the wallpaper from image 2: warm cream woodland print of little sleeping orange foxes curled among green ferns and tiny mushrooms, evenly repeating. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@w3-fox-fern-s3"
+   ]
+  },
+  {
+   "name": "f1-herringbone-icon-a-t1",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Turn this rolled wallpaper icon into a floor sample icon in exactly the same style: a flat rectangular swatch of the floor from image 2 (honey-coloured oak herringbone parquet, the zig-zag rows running back toward the far wall) seen from straight above, with its bottom-right corner curling up, the same chunky black outline. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@f1-herringbone-s1"
+   ]
+  },
+  {
+   "name": "f1-herringbone-icon-b-t1",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Turn this rolled wallpaper icon into a floor tile icon in exactly the same style: a small square piece of the floor from image 2 (honey-coloured oak herringbone parquet, the zig-zag rows running back toward the far wall) seen at a slight angle from above, showing its thickness at the front edge, the same chunky black outline. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@f1-herringbone-s1"
+   ]
+  },
+  {
+   "name": "f1-herringbone-icon-a-t2",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Turn this rolled wallpaper icon into a floor sample icon in exactly the same style: a flat rectangular swatch of the floor from image 2 (honey-coloured oak herringbone parquet, the zig-zag rows running back toward the far wall) seen from straight above, with its bottom-right corner curling up, the same chunky black outline. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@f1-herringbone-s2"
+   ]
+  },
+  {
+   "name": "f1-herringbone-icon-b-t2",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Turn this rolled wallpaper icon into a floor tile icon in exactly the same style: a small square piece of the floor from image 2 (honey-coloured oak herringbone parquet, the zig-zag rows running back toward the far wall) seen at a slight angle from above, showing its thickness at the front edge, the same chunky black outline. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@f1-herringbone-s2"
+   ]
+  },
+  {
+   "name": "f1-herringbone-icon-a-t3",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Turn this rolled wallpaper icon into a floor sample icon in exactly the same style: a flat rectangular swatch of the floor from image 2 (honey-coloured oak herringbone parquet, the zig-zag rows running back toward the far wall) seen from straight above, with its bottom-right corner curling up, the same chunky black outline. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@f1-herringbone-s3"
+   ]
+  },
+  {
+   "name": "f1-herringbone-icon-b-t3",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Turn this rolled wallpaper icon into a floor tile icon in exactly the same style: a small square piece of the floor from image 2 (honey-coloured oak herringbone parquet, the zig-zag rows running back toward the far wall) seen at a slight angle from above, showing its thickness at the front edge, the same chunky black outline. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@f1-herringbone-s3"
+   ]
+  },
+  {
+   "name": "f2-chevron-walnut-icon-a-t1",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Turn this rolled wallpaper icon into a floor sample icon in exactly the same style: a flat rectangular swatch of the floor from image 2 (dark walnut chevron parquet with crisp V-shaped rows pointing toward the far wall, a soft sheen) seen from straight above, with its bottom-right corner curling up, the same chunky black outline. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@f2-chevron-walnut-s1"
+   ]
+  },
+  {
+   "name": "f2-chevron-walnut-icon-b-t1",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Turn this rolled wallpaper icon into a floor tile icon in exactly the same style: a small square piece of the floor from image 2 (dark walnut chevron parquet with crisp V-shaped rows pointing toward the far wall, a soft sheen) seen at a slight angle from above, showing its thickness at the front edge, the same chunky black outline. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@f2-chevron-walnut-s1"
+   ]
+  },
+  {
+   "name": "f2-chevron-walnut-icon-a-t2",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Turn this rolled wallpaper icon into a floor sample icon in exactly the same style: a flat rectangular swatch of the floor from image 2 (dark walnut chevron parquet with crisp V-shaped rows pointing toward the far wall, a soft sheen) seen from straight above, with its bottom-right corner curling up, the same chunky black outline. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@f2-chevron-walnut-s2"
+   ]
+  },
+  {
+   "name": "f2-chevron-walnut-icon-b-t2",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Turn this rolled wallpaper icon into a floor tile icon in exactly the same style: a small square piece of the floor from image 2 (dark walnut chevron parquet with crisp V-shaped rows pointing toward the far wall, a soft sheen) seen at a slight angle from above, showing its thickness at the front edge, the same chunky black outline. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@f2-chevron-walnut-s2"
+   ]
+  },
+  {
+   "name": "f2-chevron-walnut-icon-a-t3",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Turn this rolled wallpaper icon into a floor sample icon in exactly the same style: a flat rectangular swatch of the floor from image 2 (dark walnut chevron parquet with crisp V-shaped rows pointing toward the far wall, a soft sheen) seen from straight above, with its bottom-right corner curling up, the same chunky black outline. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@f2-chevron-walnut-s3"
+   ]
+  },
+  {
+   "name": "f2-chevron-walnut-icon-b-t3",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Turn this rolled wallpaper icon into a floor tile icon in exactly the same style: a small square piece of the floor from image 2 (dark walnut chevron parquet with crisp V-shaped rows pointing toward the far wall, a soft sheen) seen at a slight angle from above, showing its thickness at the front edge, the same chunky black outline. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@f2-chevron-walnut-s3"
+   ]
+  },
+  {
+   "name": "f3-whitewashed-icon-a-t1",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Turn this rolled wallpaper icon into a floor sample icon in exactly the same style: a flat rectangular swatch of the floor from image 2 (wide whitewashed pale oak floorboards with soft grey grain and a few knots, long planks running left to right) seen from straight above, with its bottom-right corner curling up, the same chunky black outline. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@f3-whitewashed-s1"
+   ]
+  },
+  {
+   "name": "f3-whitewashed-icon-b-t1",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Turn this rolled wallpaper icon into a floor tile icon in exactly the same style: a small square piece of the floor from image 2 (wide whitewashed pale oak floorboards with soft grey grain and a few knots, long planks running left to right) seen at a slight angle from above, showing its thickness at the front edge, the same chunky black outline. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@f3-whitewashed-s1"
+   ]
+  },
+  {
+   "name": "f3-whitewashed-icon-a-t2",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Turn this rolled wallpaper icon into a floor sample icon in exactly the same style: a flat rectangular swatch of the floor from image 2 (wide whitewashed pale oak floorboards with soft grey grain and a few knots, long planks running left to right) seen from straight above, with its bottom-right corner curling up, the same chunky black outline. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@f3-whitewashed-s2"
+   ]
+  },
+  {
+   "name": "f3-whitewashed-icon-b-t2",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Turn this rolled wallpaper icon into a floor tile icon in exactly the same style: a small square piece of the floor from image 2 (wide whitewashed pale oak floorboards with soft grey grain and a few knots, long planks running left to right) seen at a slight angle from above, showing its thickness at the front edge, the same chunky black outline. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@f3-whitewashed-s2"
+   ]
+  },
+  {
+   "name": "f3-whitewashed-icon-a-t3",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Turn this rolled wallpaper icon into a floor sample icon in exactly the same style: a flat rectangular swatch of the floor from image 2 (wide whitewashed pale oak floorboards with soft grey grain and a few knots, long planks running left to right) seen from straight above, with its bottom-right corner curling up, the same chunky black outline. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@f3-whitewashed-s3"
+   ]
+  },
+  {
+   "name": "f3-whitewashed-icon-b-t3",
+   "kind": "edit",
+   "category": "icon",
+   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "prompt": "Turn this rolled wallpaper icon into a floor tile icon in exactly the same style: a small square piece of the floor from image 2 (wide whitewashed pale oak floorboards with soft grey grain and a few knots, long planks running left to right) seen at a slight angle from above, showing its thickness at the front edge, the same chunky black outline. Flat chroma green background, no text.",
+   "seeds": [
+    1
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1200,
+     800
+    ],
+    "anchor_height": 760
+   },
+   "ref": [
+    "@f3-whitewashed-s3"
+   ]
+  },
+  {
+   "name": "r1-sage-checker",
+   "kind": "edit",
+   "category": "rug",
+   "image": "art/forge/refs/room/rug-persian.png",
+   "prompt": "Replace this rug with a sage green and cream checkerboard rug with a short cream fringe at both ends, drawn at exactly the same low viewing angle, size and painterly style as image 1 and image 2. One single isolated object on a flat solid chroma green background, the whole object visible with a margin, no shadow, no text.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1000,
+     560
+    ],
+    "anchor_height": 540
+   },
+   "ref": [
+    "art/forge/refs/room/rug-modern.png"
+   ]
+  },
+  {
+   "name": "r2-round-jute",
+   "kind": "edit",
+   "category": "rug",
+   "image": "art/forge/refs/room/rug-modern.png",
+   "prompt": "Replace this rug with a round woven jute rug in natural honey and tan rings, drawn at exactly the same low viewing angle, size and painterly style as image 1 and image 2. One single isolated object on a flat solid chroma green background, the whole object visible with a margin, no shadow, no text.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1000,
+     560
+    ],
+    "anchor_height": 540
+   },
+   "ref": [
+    "art/forge/refs/room/rug-persian.png"
+   ]
+  },
+  {
+   "name": "r3-kilim-stripes",
+   "kind": "edit",
+   "category": "rug",
+   "image": "art/forge/refs/room/rug-persian.png",
+   "prompt": "Replace this rug with a kilim rug with bold rainbow stripes in rust, mustard, teal and plum, tassels at both ends, drawn at exactly the same low viewing angle, size and painterly style as image 1 and image 2. One single isolated object on a flat solid chroma green background, the whole object visible with a margin, no shadow, no text.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1000,
+     560
+    ],
+    "anchor_height": 540
+   },
+   "ref": [
+    "art/forge/refs/room/rug-modern.png"
+   ]
+  },
+  {
+   "name": "r4-mushroom",
+   "kind": "edit",
+   "category": "rug",
+   "image": "art/forge/refs/room/rug-modern.png",
+   "prompt": "Replace this rug with a cottagecore rug in cream with little red toadstools, ferns and a scalloped green border, drawn at exactly the same low viewing angle, size and painterly style as image 1 and image 2. One single isolated object on a flat solid chroma green background, the whole object visible with a margin, no shadow, no text.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1000,
+     560
+    ],
+    "anchor_height": 540
+   },
+   "ref": [
+    "art/forge/refs/room/rug-persian.png"
+   ]
+  },
+  {
+   "name": "r5-moroccan",
+   "kind": "edit",
+   "category": "rug",
+   "image": "art/forge/refs/room/rug-persian.png",
+   "prompt": "Replace this rug with a faded terracotta Moroccan rug with a cream trellis pattern and a long fringe, drawn at exactly the same low viewing angle, size and painterly style as image 1 and image 2. One single isolated object on a flat solid chroma green background, the whole object visible with a margin, no shadow, no text.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1000,
+     560
+    ],
+    "anchor_height": 540
+   },
+   "ref": [
+    "art/forge/refs/room/rug-modern.png"
+   ]
+  },
+  {
+   "name": "r6-plum-moths",
+   "kind": "edit",
+   "category": "rug",
+   "image": "art/forge/refs/room/rug-modern.png",
+   "prompt": "Replace this rug with a dark plum gothic rug with a gold border and pale moths in the corners, drawn at exactly the same low viewing angle, size and painterly style as image 1 and image 2. One single isolated object on a flat solid chroma green background, the whole object visible with a margin, no shadow, no text.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     1000,
+     560
+    ],
+    "anchor_height": 540
+   },
+   "ref": [
+    "art/forge/refs/room/rug-persian.png"
+   ]
+  },
+  {
+   "name": "x1-window-sash",
+   "kind": "edit",
+   "category": "fixture",
+   "image": "art/forge/refs/room/window-green.png",
+   "prompt": "Same soft painterly cosy illustration style as the image. Replace this with a tall old wooden sash window seen at the same angle on the same side wall, honey wood frame, four panes, a little sill, the same size and lighting. The glass panes are flat solid chroma green so the sky can show through. One single isolated object on a flat solid chroma green background, the whole object visible with a margin, no shadow, no text.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     320,
+     576
+    ],
+    "anchor_height": 540
+   }
+  },
+  {
+   "name": "x2-window-arched",
+   "kind": "edit",
+   "category": "fixture",
+   "image": "art/forge/refs/room/window-green.png",
+   "prompt": "Same soft painterly cosy illustration style as the image. Replace this with an arched window seen at the same angle on the same side wall, dark wood frame with a rounded top and small panes, the same size and lighting. The glass panes are flat solid chroma green so the sky can show through. One single isolated object on a flat solid chroma green background, the whole object visible with a margin, no shadow, no text.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     320,
+     576
+    ],
+    "anchor_height": 540
+   }
+  },
+  {
+   "name": "x3-window-round",
+   "kind": "edit",
+   "category": "fixture",
+   "image": "art/forge/refs/room/window-green.png",
+   "prompt": "Same soft painterly cosy illustration style as the image. Replace this with a round porthole window seen at the same angle on the same side wall, thick honey wood frame divided into four panes, the same size and lighting. The glass panes are flat solid chroma green so the sky can show through. One single isolated object on a flat solid chroma green background, the whole object visible with a margin, no shadow, no text.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     320,
+     576
+    ],
+    "anchor_height": 540
+   }
+  },
+  {
+   "name": "x4-shelf-plank",
+   "kind": "edit",
+   "category": "fixture",
+   "image": "art/forge/refs/room/shelf-green.png",
+   "prompt": "Same soft painterly cosy illustration style as the image. Replace this with a single rustic floating plank shelf with chunky dark iron brackets, front view, the same size and lighting. One single isolated object on a flat solid chroma green background, the whole object visible with a margin, no shadow, no text.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     352,
+     112
+    ],
+    "anchor_height": 88
+   }
+  },
+  {
+   "name": "x5-shelf-scalloped",
+   "kind": "edit",
+   "category": "fixture",
+   "image": "art/forge/refs/room/shelf-green.png",
+   "prompt": "Same soft painterly cosy illustration style as the image. Replace this with a single cream painted wooden shelf with a scalloped front edge and curly brackets, front view, the same size and lighting. One single isolated object on a flat solid chroma green background, the whole object visible with a margin, no shadow, no text.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     352,
+     112
+    ],
+    "anchor_height": 88
+   }
+  },
+  {
+   "name": "x6-shelf-walnut",
+   "kind": "edit",
+   "category": "fixture",
+   "image": "art/forge/refs/room/shelf-green.png",
+   "prompt": "Same soft painterly cosy illustration style as the image. Replace this with a single slim walnut shelf with a brass rail along its front and neat brass brackets, front view, the same size and lighting. One single isolated object on a flat solid chroma green background, the whole object visible with a margin, no shadow, no text.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     352,
+     112
+    ],
+    "anchor_height": 88
+   }
+  },
+  {
+   "name": "x7-lamp-tulip",
+   "kind": "edit",
+   "category": "fixture",
+   "image": "art/forge/refs/room/lamp-green.png",
+   "prompt": "Same soft painterly cosy illustration style as the image. Replace this with a small wall sconce with a frosted pink glass tulip shade on a brass arm, lit softly, the same size and lighting. One single isolated object on a flat solid chroma green background, the whole object visible with a margin, no shadow, no text.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     160,
+     192
+    ],
+    "anchor_height": 150
+   }
+  },
+  {
+   "name": "x8-lamp-lantern",
+   "kind": "edit",
+   "category": "fixture",
+   "image": "art/forge/refs/room/lamp-green.png",
+   "prompt": "Same soft painterly cosy illustration style as the image. Replace this with a small black iron lantern wall sconce with a warm candle glow, the same size and lighting. One single isolated object on a flat solid chroma green background, the whole object visible with a margin, no shadow, no text.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     160,
+     192
+    ],
+    "anchor_height": 150
+   }
+  },
+  {
+   "name": "x9-lamp-moon",
+   "kind": "edit",
+   "category": "fixture",
+   "image": "art/forge/refs/room/lamp-green.png",
+   "prompt": "Same soft painterly cosy illustration style as the image. Replace this with a small wall lamp shaped like a glowing crescent moon on a little brass bracket, the same size and lighting. One single isolated object on a flat solid chroma green background, the whole object visible with a margin, no shadow, no text.",
+   "seeds": [
+    1,
+    2,
+    3
+   ],
+   "reduce": {
+    "painted": true,
+    "canvas": [
+     160,
+     192
+    ],
+    "anchor_height": 150
+   }
+  }
+ ]
+}

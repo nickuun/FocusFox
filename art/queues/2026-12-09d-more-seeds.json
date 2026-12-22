@@ -1,0 +1,2476 @@
+{
+ "batch": "experiments-2026-12-09d-more-seeds",
+ "title": "Filler until 06:30: two more seeds of every fox clip, then more find and icon seeds",
+ "prefix": {
+  "wan": "Pixel art cartoon fox, side view facing left, flat solid green background, static camera, the fox stays in place, crisp flat colours, smooth natural motion. ",
+  "edit": "Pixel art game sprite in exactly the same flat cel-shaded style, thick dark outlines and limited colours as the reference, on a flat solid chroma green background, full object visible, no floor shadow, no text. "
+ },
+ "jobs": [
+  {
+   "name": "f01-run-loop",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-run.png",
+   "frames": 25,
+   "prompt": "The fox runs in place in a smooth, continuous gallop cycle, legs reaching and gathering, tail streaming behind; a seamless loop.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-run.png"
+  },
+  {
+   "name": "f02-glance",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox turns its head to look over its shoulder towards the viewer's right, holds for a moment, then turns back. Ends standing exactly as at the start.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f03-stand-to-sit",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox lowers its hindquarters and sits down neatly, tail curling around its feet.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-sit.png"
+  },
+  {
+   "name": "f04-sit-to-stand",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-sit.png",
+   "frames": 25,
+   "prompt": "The sitting fox stands up onto all four legs, tail lifting.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox",
+    "anchor_height": 186
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f05-yawn-stretch",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox stretches forward with front legs out and rear up in a play-bow stretch, yawns widely, then stands back up. Ends standing exactly as at the start.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f06-ear-scratch",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox lifts a hind leg and scratches behind its ear quickly, eyes squinting happily, then puts the leg down. Ends standing exactly as at the start.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f07-groom-paw",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox lifts one front paw and licks it a few times, grooming, then puts the paw down. Ends standing exactly as at the start.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f08-sneeze",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox scrunches its face, sneezes with a little jolt of its whole body, then shakes its head. Ends standing exactly as at the start.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f09-sniff-air",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox raises its nose and sniffs the air curiously, whiskers twitching, ears forward. Ends standing exactly as at the start.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f10-startle-hop",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox is startled, hops straight up with all four feet off the ground and ears up, lands and relaxes. Ends standing exactly as at the start.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox",
+    "fit_frame": 0
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f11-curl-to-sleep",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox turns around once, lies down and curls up into a sleeping ball with its tail over its nose, eyes closed.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-sleep.png"
+  },
+  {
+   "name": "f12-wake-up",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-sleep.png",
+   "frames": 25,
+   "prompt": "The sleeping fox wakes, lifts its head, stands up and gives a little shake.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox",
+    "fit_frame": -1
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f13-tail-chase",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox playfully chases its own tail, spinning around in a quick circle, then stops facing left. Ends standing exactly as at the start.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f14-play-bow",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox does an excited play bow, front low and tail wagging fast, bounces once. Ends standing exactly as at the start.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f15-dig",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox digs at the ground with its front paws rapidly, head down, then looks up proudly. Ends standing exactly as at the start.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f16-shake-off",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox shakes its whole body like a wet dog, fur and tail flicking, then settles. Ends standing exactly as at the start.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f17-sit-look-around",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-sit.png",
+   "frames": 25,
+   "prompt": "The sitting fox looks around slowly, blinks, ear twitch, then looks forward again; ends exactly as it began.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox",
+    "anchor_height": 186
+   },
+   "end": "art/forge/refs/fox-sit.png"
+  },
+  {
+   "name": "f18-sleep-breathe",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-sleep.png",
+   "frames": 25,
+   "prompt": "The sleeping curled fox breathes slowly, its side rising and falling, an ear twitches once; a seamless loop.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox_low"
+   },
+   "end": "art/forge/refs/fox-sleep.png"
+  },
+  {
+   "name": "f19-happy-wiggle",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox wiggles with joy, tail wagging hard, little hop on its front paws, smiling with eyes closed. Ends standing exactly as at the start.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f20-pounce-land",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox crouches low, wiggles its rear, pounces forward and lands on its front paws, then stands up. Ends standing exactly as at the start.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox",
+    "fit_frame": 0
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f21-play-noball",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@experiments-2026-12-09a-fox/f21-play-noball-key-s1",
+   "frames": 25,
+   "prompt": "The fox lies on its back and kicks its paws playfully in the air, wriggling happily; a seamless loop.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox",
+    "anchor_height": 142
+   },
+   "end": "@experiments-2026-12-09a-fox/f21-play-noball-key-s1"
+  },
+  {
+   "name": "f22-carry-walk",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@experiments-2026-12-09a-fox/f22-carry-key-s1",
+   "frames": 25,
+   "prompt": "The fox trots in place carrying the sock in its mouth, a smooth seamless walk cycle, head held high.",
+   "seeds": [
+    404,
+    505
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "@experiments-2026-12-09a-fox/f22-carry-key-s1"
+  },
+  {
+   "name": "d-bookshelf-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a tall bookshelf full of books, with a candle and a small plant on top, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 150
+   }
+  },
+  {
+   "name": "d-bookshelf-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a tall bookshelf full of books, with a candle and a small plant on top, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 150
+   }
+  },
+  {
+   "name": "d-bookshelf-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a tall bookshelf full of books, with a candle and a small plant on top, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 150
+   }
+  },
+  {
+   "name": "d-armchair-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a plump reading armchair with a folded throw blanket, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-armchair-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a plump reading armchair with a folded throw blanket, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-armchair-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a plump reading armchair with a folded throw blanket, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-floor-lamp-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a tall standing floor lamp with a fabric shade, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 160
+   }
+  },
+  {
+   "name": "d-floor-lamp-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a tall standing floor lamp with a fabric shade, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 160
+   }
+  },
+  {
+   "name": "d-floor-lamp-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a tall standing floor lamp with a fabric shade, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 160
+   }
+  },
+  {
+   "name": "d-record-player-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a record player on a small cabinet with records leaning against it, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-record-player-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a record player on a small cabinet with records leaning against it, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-record-player-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a record player on a small cabinet with records leaning against it, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-cat-tree-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a carpeted climbing tree with platforms and a cosy hidey-hole, sized for a small fox, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 150
+   }
+  },
+  {
+   "name": "d-cat-tree-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a carpeted climbing tree with platforms and a cosy hidey-hole, sized for a small fox, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 150
+   }
+  },
+  {
+   "name": "d-cat-tree-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a carpeted climbing tree with platforms and a cosy hidey-hole, sized for a small fox, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 150
+   }
+  },
+  {
+   "name": "d-side-table-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a small round side table with a teapot and two cups, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   }
+  },
+  {
+   "name": "d-side-table-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a small round side table with a teapot and two cups, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   }
+  },
+  {
+   "name": "d-side-table-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a small round side table with a teapot and two cups, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   }
+  },
+  {
+   "name": "d-writing-desk-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a writing desk with a chair, an open notebook and a little desk lamp, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 120
+   }
+  },
+  {
+   "name": "d-writing-desk-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a writing desk with a chair, an open notebook and a little desk lamp, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 120
+   }
+  },
+  {
+   "name": "d-writing-desk-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a writing desk with a chair, an open notebook and a little desk lamp, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 120
+   }
+  },
+  {
+   "name": "d-piano-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with an upright piano with sheet music and a small vase, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 140
+   }
+  },
+  {
+   "name": "d-piano-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with an upright piano with sheet music and a small vase, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 140
+   }
+  },
+  {
+   "name": "d-piano-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with an upright piano with sheet music and a small vase, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 140
+   }
+  },
+  {
+   "name": "d-grandfather-clock-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a grandfather clock with a pendulum, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 170
+   }
+  },
+  {
+   "name": "d-grandfather-clock-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a grandfather clock with a pendulum, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 170
+   }
+  },
+  {
+   "name": "d-grandfather-clock-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a grandfather clock with a pendulum, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 170
+   }
+  },
+  {
+   "name": "d-toy-chest-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a wooden toy chest, lid open, with a ball of yarn and plush toys spilling out, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   }
+  },
+  {
+   "name": "d-toy-chest-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a wooden toy chest, lid open, with a ball of yarn and plush toys spilling out, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   }
+  },
+  {
+   "name": "d-toy-chest-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a wooden toy chest, lid open, with a ball of yarn and plush toys spilling out, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   }
+  },
+  {
+   "name": "d-globe-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with an antique globe on a wooden stand, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-globe-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with an antique globe on a wooden stand, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-globe-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with an antique globe on a wooden stand, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-fox-bed-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a big round plush pet bed with a cushion, perfect for a small fox, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 60
+   }
+  },
+  {
+   "name": "d-fox-bed-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a big round plush pet bed with a cushion, perfect for a small fox, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 60
+   }
+  },
+  {
+   "name": "d-fox-bed-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a big round plush pet bed with a cushion, perfect for a small fox, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    2
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 60
+   }
+  },
+  {
+   "name": "p-monstera-sway-k2",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@experiments-2026-12-09b-den-finds/p-monstera-key-s2",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The leaves sway gently in a soft breeze. Seamless loop.",
+   "seeds": [
+    202
+   ],
+   "reduce": {
+    "character": "plant",
+    "anchor_height": 100,
+    "canvas": [
+     160,
+     144
+    ]
+   },
+   "end": "@experiments-2026-12-09b-den-finds/p-monstera-key-s2",
+   "width": 512,
+   "height": 768
+  },
+  {
+   "name": "p-pearls-sway-k2",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@experiments-2026-12-09b-den-finds/p-pearls-key-s2",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The leaves sway gently in a soft breeze. Seamless loop.",
+   "seeds": [
+    202
+   ],
+   "reduce": {
+    "character": "plant",
+    "anchor_height": 100,
+    "canvas": [
+     160,
+     144
+    ]
+   },
+   "end": "@experiments-2026-12-09b-den-finds/p-pearls-key-s2",
+   "width": 512,
+   "height": 768
+  },
+  {
+   "name": "p-lavender-sway-k2",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@experiments-2026-12-09b-den-finds/p-lavender-key-s2",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The leaves sway gently in a soft breeze. Seamless loop.",
+   "seeds": [
+    202
+   ],
+   "reduce": {
+    "character": "plant",
+    "anchor_height": 70,
+    "canvas": [
+     160,
+     144
+    ]
+   },
+   "end": "@experiments-2026-12-09b-den-finds/p-lavender-key-s2",
+   "width": 512,
+   "height": 768
+  },
+  {
+   "name": "p-bonsai-sway-k2",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@experiments-2026-12-09b-den-finds/p-bonsai-key-s2",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The leaves sway gently in a soft breeze. Seamless loop.",
+   "seeds": [
+    202
+   ],
+   "reduce": {
+    "character": "plant",
+    "anchor_height": 60,
+    "canvas": [
+     160,
+     144
+    ]
+   },
+   "end": "@experiments-2026-12-09b-den-finds/p-bonsai-key-s2",
+   "width": 512,
+   "height": 768
+  },
+  {
+   "name": "p-pothos-sway-k2",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@experiments-2026-12-09b-den-finds/p-pothos-key-s2",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The leaves sway gently in a soft breeze. Seamless loop.",
+   "seeds": [
+    202
+   ],
+   "reduce": {
+    "character": "plant",
+    "anchor_height": 100,
+    "canvas": [
+     160,
+     144
+    ]
+   },
+   "end": "@experiments-2026-12-09b-den-finds/p-pothos-key-s2",
+   "width": 512,
+   "height": 768
+  },
+  {
+   "name": "p-sunflower-sway-k2",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@experiments-2026-12-09b-den-finds/p-sunflower-key-s2",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The leaves sway gently in a soft breeze. Seamless loop.",
+   "seeds": [
+    202
+   ],
+   "reduce": {
+    "character": "plant",
+    "anchor_height": 110,
+    "canvas": [
+     160,
+     144
+    ]
+   },
+   "end": "@experiments-2026-12-09b-den-finds/p-sunflower-key-s2",
+   "width": 512,
+   "height": 768
+  },
+  {
+   "name": "i-01",
+   "kind": "edit",
+   "category": "icon",
+   "image": "art/forge/refs/icon-boop.png",
+   "prompt": "A new achievement badge in exactly the same style, frame and size as image 1 and image 2, showing a steaming coffee mug.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/icon-zoomies.png"
+   ],
+   "reduce": {
+    "character": "icon"
+   }
+  },
+  {
+   "name": "i-02",
+   "kind": "edit",
+   "category": "icon",
+   "image": "art/forge/refs/icon-boop.png",
+   "prompt": "A new achievement badge in exactly the same style, frame and size as image 1 and image 2, showing a crescent moon with stars.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/icon-zoomies.png"
+   ],
+   "reduce": {
+    "character": "icon"
+   }
+  },
+  {
+   "name": "i-03",
+   "kind": "edit",
+   "category": "icon",
+   "image": "art/forge/refs/icon-boop.png",
+   "prompt": "A new achievement badge in exactly the same style, frame and size as image 1 and image 2, showing an open book.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/icon-zoomies.png"
+   ],
+   "reduce": {
+    "character": "icon"
+   }
+  },
+  {
+   "name": "i-04",
+   "kind": "edit",
+   "category": "icon",
+   "image": "art/forge/refs/icon-boop.png",
+   "prompt": "A new achievement badge in exactly the same style, frame and size as image 1 and image 2, showing a basket of yarn balls.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/icon-zoomies.png"
+   ],
+   "reduce": {
+    "character": "icon"
+   }
+  },
+  {
+   "name": "i-05",
+   "kind": "edit",
+   "category": "icon",
+   "image": "art/forge/refs/icon-boop.png",
+   "prompt": "A new achievement badge in exactly the same style, frame and size as image 1 and image 2, showing a paw print medal on a ribbon.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/icon-zoomies.png"
+   ],
+   "reduce": {
+    "character": "icon"
+   }
+  },
+  {
+   "name": "i-06",
+   "kind": "edit",
+   "category": "icon",
+   "image": "art/forge/refs/icon-boop.png",
+   "prompt": "A new achievement badge in exactly the same style, frame and size as image 1 and image 2, showing a small flame for a streak.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/icon-zoomies.png"
+   ],
+   "reduce": {
+    "character": "icon"
+   }
+  },
+  {
+   "name": "i-07",
+   "kind": "edit",
+   "category": "icon",
+   "image": "art/forge/refs/icon-boop.png",
+   "prompt": "A new achievement badge in exactly the same style, frame and size as image 1 and image 2, showing a pine tree under snow.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/icon-zoomies.png"
+   ],
+   "reduce": {
+    "character": "icon"
+   }
+  },
+  {
+   "name": "i-08",
+   "kind": "edit",
+   "category": "icon",
+   "image": "art/forge/refs/icon-boop.png",
+   "prompt": "A new achievement badge in exactly the same style, frame and size as image 1 and image 2, showing a sleeping fox curled up.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/icon-zoomies.png"
+   ],
+   "reduce": {
+    "character": "icon"
+   }
+  },
+  {
+   "name": "i-09",
+   "kind": "edit",
+   "category": "icon",
+   "image": "art/forge/refs/icon-boop.png",
+   "prompt": "A new achievement badge in exactly the same style, frame and size as image 1 and image 2, showing a teacup with a heart.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/icon-zoomies.png"
+   ],
+   "reduce": {
+    "character": "icon"
+   }
+  },
+  {
+   "name": "i-10",
+   "kind": "edit",
+   "category": "icon",
+   "image": "art/forge/refs/icon-boop.png",
+   "prompt": "A new achievement badge in exactly the same style, frame and size as image 1 and image 2, showing a little golden trophy.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/icon-zoomies.png"
+   ],
+   "reduce": {
+    "character": "icon"
+   }
+  },
+  {
+   "name": "d-bookshelf-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a tall bookshelf full of books, with a candle and a small plant on top, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 150
+   }
+  },
+  {
+   "name": "d-bookshelf-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a tall bookshelf full of books, with a candle and a small plant on top, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 150
+   }
+  },
+  {
+   "name": "d-bookshelf-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a tall bookshelf full of books, with a candle and a small plant on top, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 150
+   }
+  },
+  {
+   "name": "d-armchair-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a plump reading armchair with a folded throw blanket, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-armchair-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a plump reading armchair with a folded throw blanket, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-armchair-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a plump reading armchair with a folded throw blanket, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-floor-lamp-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a tall standing floor lamp with a fabric shade, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 160
+   }
+  },
+  {
+   "name": "d-floor-lamp-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a tall standing floor lamp with a fabric shade, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 160
+   }
+  },
+  {
+   "name": "d-floor-lamp-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a tall standing floor lamp with a fabric shade, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 160
+   }
+  },
+  {
+   "name": "d-record-player-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a record player on a small cabinet with records leaning against it, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-record-player-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a record player on a small cabinet with records leaning against it, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-record-player-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a record player on a small cabinet with records leaning against it, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-cat-tree-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a carpeted climbing tree with platforms and a cosy hidey-hole, sized for a small fox, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 150
+   }
+  },
+  {
+   "name": "d-cat-tree-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a carpeted climbing tree with platforms and a cosy hidey-hole, sized for a small fox, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 150
+   }
+  },
+  {
+   "name": "d-cat-tree-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a carpeted climbing tree with platforms and a cosy hidey-hole, sized for a small fox, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 150
+   }
+  },
+  {
+   "name": "d-side-table-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a small round side table with a teapot and two cups, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   }
+  },
+  {
+   "name": "d-side-table-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a small round side table with a teapot and two cups, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   }
+  },
+  {
+   "name": "d-side-table-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a small round side table with a teapot and two cups, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   }
+  },
+  {
+   "name": "d-writing-desk-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a writing desk with a chair, an open notebook and a little desk lamp, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 120
+   }
+  },
+  {
+   "name": "d-writing-desk-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a writing desk with a chair, an open notebook and a little desk lamp, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 120
+   }
+  },
+  {
+   "name": "d-writing-desk-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a writing desk with a chair, an open notebook and a little desk lamp, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 120
+   }
+  },
+  {
+   "name": "d-piano-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with an upright piano with sheet music and a small vase, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 140
+   }
+  },
+  {
+   "name": "d-piano-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with an upright piano with sheet music and a small vase, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 140
+   }
+  },
+  {
+   "name": "d-piano-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with an upright piano with sheet music and a small vase, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 140
+   }
+  },
+  {
+   "name": "d-grandfather-clock-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a grandfather clock with a pendulum, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 170
+   }
+  },
+  {
+   "name": "d-grandfather-clock-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a grandfather clock with a pendulum, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 170
+   }
+  },
+  {
+   "name": "d-grandfather-clock-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a grandfather clock with a pendulum, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 170
+   }
+  },
+  {
+   "name": "d-toy-chest-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a wooden toy chest, lid open, with a ball of yarn and plush toys spilling out, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   }
+  },
+  {
+   "name": "d-toy-chest-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a wooden toy chest, lid open, with a ball of yarn and plush toys spilling out, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   }
+  },
+  {
+   "name": "d-toy-chest-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a wooden toy chest, lid open, with a ball of yarn and plush toys spilling out, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   }
+  },
+  {
+   "name": "d-globe-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with an antique globe on a wooden stand, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-globe-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with an antique globe on a wooden stand, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-globe-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with an antique globe on a wooden stand, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   }
+  },
+  {
+   "name": "d-fox-bed-cosy",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a big round plush pet bed with a cushion, perfect for a small fox, warm cosy cottage style, honey wood and knitted fabric, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 60
+   }
+  },
+  {
+   "name": "d-fox-bed-gothic",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a big round plush pet bed with a cushion, perfect for a small fox, dark academia gothic style, dark carved wood, deep burgundy and brass, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 60
+   }
+  },
+  {
+   "name": "d-fox-bed-modern",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/forge/refs/find-fireplace.png",
+   "prompt": "Replace the fireplace with a big round plush pet bed with a cushion, perfect for a small fox, clean modern minimalist style, pale wood, muted grey and sage, front view, same pixel size, palette mood and outline style as image 1 and image 2.",
+   "seeds": [
+    3
+   ],
+   "ref": [
+    "art/forge/refs/find-couch.png"
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 60
+   }
+  },
+  {
+   "name": "f01-run-loop",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-run.png",
+   "frames": 25,
+   "prompt": "The fox runs in place in a smooth, continuous gallop cycle, legs reaching and gathering, tail streaming behind; a seamless loop.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-run.png"
+  },
+  {
+   "name": "f02-glance",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox turns its head to look over its shoulder towards the viewer's right, holds for a moment, then turns back. Ends standing exactly as at the start.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f03-stand-to-sit",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox lowers its hindquarters and sits down neatly, tail curling around its feet.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-sit.png"
+  },
+  {
+   "name": "f04-sit-to-stand",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-sit.png",
+   "frames": 25,
+   "prompt": "The sitting fox stands up onto all four legs, tail lifting.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox",
+    "anchor_height": 186
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f05-yawn-stretch",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox stretches forward with front legs out and rear up in a play-bow stretch, yawns widely, then stands back up. Ends standing exactly as at the start.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f06-ear-scratch",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox lifts a hind leg and scratches behind its ear quickly, eyes squinting happily, then puts the leg down. Ends standing exactly as at the start.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f07-groom-paw",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox lifts one front paw and licks it a few times, grooming, then puts the paw down. Ends standing exactly as at the start.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f08-sneeze",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox scrunches its face, sneezes with a little jolt of its whole body, then shakes its head. Ends standing exactly as at the start.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f09-sniff-air",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox raises its nose and sniffs the air curiously, whiskers twitching, ears forward. Ends standing exactly as at the start.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f10-startle-hop",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox is startled, hops straight up with all four feet off the ground and ears up, lands and relaxes. Ends standing exactly as at the start.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox",
+    "fit_frame": 0
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f11-curl-to-sleep",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox turns around once, lies down and curls up into a sleeping ball with its tail over its nose, eyes closed.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-sleep.png"
+  },
+  {
+   "name": "f12-wake-up",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-sleep.png",
+   "frames": 25,
+   "prompt": "The sleeping fox wakes, lifts its head, stands up and gives a little shake.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox",
+    "fit_frame": -1
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f13-tail-chase",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox playfully chases its own tail, spinning around in a quick circle, then stops facing left. Ends standing exactly as at the start.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f14-play-bow",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox does an excited play bow, front low and tail wagging fast, bounces once. Ends standing exactly as at the start.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f15-dig",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox digs at the ground with its front paws rapidly, head down, then looks up proudly. Ends standing exactly as at the start.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f16-shake-off",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox shakes its whole body like a wet dog, fur and tail flicking, then settles. Ends standing exactly as at the start.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f17-sit-look-around",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-sit.png",
+   "frames": 25,
+   "prompt": "The sitting fox looks around slowly, blinks, ear twitch, then looks forward again; ends exactly as it began.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox",
+    "anchor_height": 186
+   },
+   "end": "art/forge/refs/fox-sit.png"
+  },
+  {
+   "name": "f18-sleep-breathe",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-sleep.png",
+   "frames": 25,
+   "prompt": "The sleeping curled fox breathes slowly, its side rising and falling, an ear twitches once; a seamless loop.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox_low"
+   },
+   "end": "art/forge/refs/fox-sleep.png"
+  },
+  {
+   "name": "f19-happy-wiggle",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox wiggles with joy, tail wagging hard, little hop on its front paws, smiling with eyes closed. Ends standing exactly as at the start.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f20-pounce-land",
+   "kind": "wan",
+   "category": "animation",
+   "start": "art/forge/refs/fox-idle.png",
+   "frames": 25,
+   "prompt": "The fox crouches low, wiggles its rear, pounces forward and lands on its front paws, then stands up. Ends standing exactly as at the start.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox",
+    "fit_frame": 0
+   },
+   "end": "art/forge/refs/fox-idle.png"
+  },
+  {
+   "name": "f21-play-noball",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@experiments-2026-12-09a-fox/f21-play-noball-key-s1",
+   "frames": 25,
+   "prompt": "The fox lies on its back and kicks its paws playfully in the air, wriggling happily; a seamless loop.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox",
+    "anchor_height": 142
+   },
+   "end": "@experiments-2026-12-09a-fox/f21-play-noball-key-s1"
+  },
+  {
+   "name": "f22-carry-walk",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@experiments-2026-12-09a-fox/f22-carry-key-s1",
+   "frames": 25,
+   "prompt": "The fox trots in place carrying the sock in its mouth, a smooth seamless walk cycle, head held high.",
+   "seeds": [
+    606,
+    707
+   ],
+   "reduce": {
+    "character": "fox"
+   },
+   "end": "@experiments-2026-12-09a-fox/f22-carry-key-s1"
+  },
+  {
+   "name": "x-scarf-key",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-idle.png",
+   "prompt": "The exact same fox in the exact same pose and colours, now wearing a cosy knitted striped scarf. Change nothing else.",
+   "seeds": [
+    3
+   ],
+   "reduce": {
+    "character": "fox_dressed"
+   }
+  },
+  {
+   "name": "x-beanie-key",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-idle.png",
+   "prompt": "The exact same fox in the exact same pose and colours, now wearing a little knitted beanie with a pom-pom between its ears. Change nothing else.",
+   "seeds": [
+    3
+   ],
+   "reduce": {
+    "character": "fox_dressed"
+   }
+  },
+  {
+   "name": "x-bandana-key",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-idle.png",
+   "prompt": "The exact same fox in the exact same pose and colours, now wearing a red bandana around its neck. Change nothing else.",
+   "seeds": [
+    3
+   ],
+   "reduce": {
+    "character": "fox_dressed"
+   }
+  },
+  {
+   "name": "x-bow-key",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-idle.png",
+   "prompt": "The exact same fox in the exact same pose and colours, now wearing a big ribbon bow on one ear. Change nothing else.",
+   "seeds": [
+    3
+   ],
+   "reduce": {
+    "character": "fox_dressed"
+   }
+  },
+  {
+   "name": "x-flower-crown-key",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-idle.png",
+   "prompt": "The exact same fox in the exact same pose and colours, now wearing a flower crown of small daisies. Change nothing else.",
+   "seeds": [
+    3
+   ],
+   "reduce": {
+    "character": "fox_dressed"
+   }
+  },
+  {
+   "name": "x-glasses-key",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-idle.png",
+   "prompt": "The exact same fox in the exact same pose and colours, now wearing round reading glasses. Change nothing else.",
+   "seeds": [
+    3
+   ],
+   "reduce": {
+    "character": "fox_dressed"
+   }
+  },
+  {
+   "name": "j-reading",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-sit.png",
+   "prompt": "The exact same fox, same colours and art style, sitting and reading an open book held in its front paws.",
+   "seeds": [
+    3
+   ],
+   "reduce": {
+    "character": "fox_dressed",
+    "anchor_height": 186
+   }
+  },
+  {
+   "name": "j-writing",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-sit.png",
+   "prompt": "The exact same fox, same colours and art style, sitting and holding a pencil and writing in a little journal.",
+   "seeds": [
+    3
+   ],
+   "reduce": {
+    "character": "fox_dressed",
+    "anchor_height": 186
+   }
+  },
+  {
+   "name": "j-waving",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-sit.png",
+   "prompt": "The exact same fox, same colours and art style, sitting and waving one paw hello, smiling.",
+   "seeds": [
+    3
+   ],
+   "reduce": {
+    "character": "fox_dressed",
+    "anchor_height": 186
+   }
+  },
+  {
+   "name": "j-trophy",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-sit.png",
+   "prompt": "The exact same fox, same colours and art style, sitting and proudly holding up a small golden trophy.",
+   "seeds": [
+    3
+   ],
+   "reduce": {
+    "character": "fox_dressed",
+    "anchor_height": 186
+   }
+  },
+  {
+   "name": "j-nap-book",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-sit.png",
+   "prompt": "The exact same fox, same colours and art style, sitting and napping with its head resting on an open book.",
+   "seeds": [
+    3
+   ],
+   "reduce": {
+    "character": "fox_dressed",
+    "anchor_height": 186
+   }
+  },
+  {
+   "name": "j-tea",
+   "kind": "edit",
+   "category": "character",
+   "image": "art/forge/refs/fox-sit.png",
+   "prompt": "The exact same fox, same colours and art style, sitting and holding a cup of tea with both paws, steam rising.",
+   "seeds": [
+    3
+   ],
+   "reduce": {
+    "character": "fox_dressed",
+    "anchor_height": 186
+   }
+  },
+  {
+   "name": "da-lava-lamp-loop-k3",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@experiments-2026-12-09b-den-finds/da-lava-lamp-key-s3",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The wax blobs inside the lava lamp rise and fall slowly, glowing softly. Seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 80
+   },
+   "end": "@experiments-2026-12-09b-den-finds/da-lava-lamp-key-s3",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "name": "da-aquarium-loop-k3",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@experiments-2026-12-09b-den-finds/da-aquarium-key-s3",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The fish swim slowly around the tank, plants sway, bubbles rise. Seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   },
+   "end": "@experiments-2026-12-09b-den-finds/da-aquarium-key-s3",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "name": "da-candles-loop-k3",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@experiments-2026-12-09b-den-finds/da-candles-key-s3",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The candle flames flicker and dance gently. Seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 60
+   },
+   "end": "@experiments-2026-12-09b-den-finds/da-candles-key-s3",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "name": "da-wall-clock-loop-k3",
+   "kind": "wan",
+   "category": "animation",
+   "start": "@experiments-2026-12-09b-den-finds/da-wall-clock-key-s3",
+   "frames": 17,
+   "prompt": "Pixel art game sprite, flat solid green background, static camera, the object stays exactly in place, crisp flat colours, gentle seamless looping motion. The pendulum swings smoothly side to side. Seamless loop.",
+   "seeds": [
+    101
+   ],
+   "reduce": {
+    "character": "find",
+    "anchor_height": 110
+   },
+   "end": "@experiments-2026-12-09b-den-finds/da-wall-clock-key-s3",
+   "width": 640,
+   "height": 640
+  }
+ ]
+}

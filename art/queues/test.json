@@ -1,0 +1,9 @@
+{"batch": "experiments-test-forge", "title": "Pipeline test: one fox clip, one room find",
+ "prefix": {"wan": "Pixel art cartoon fox, side view facing left, flat solid green background, static camera, the fox stays in place, crisp flat colours. ",
+            "edit": "Pixel art game sprite in exactly the same flat cel-shaded style, thick dark outlines and limited colours as the reference, on a flat solid chroma green background, full object visible, no shadow, no text. "},
+ "jobs": [
+  {"name": "t-fox-yawn", "kind": "wan", "category": "animation", "start": "art/forge/refs/fox-idle.png", "end": "art/forge/refs/fox-idle.png", "frames": 25,
+   "prompt": "The fox opens its mouth in a big sleepy yawn, eyes closing, then settles back to standing exactly as at the start.", "seeds": [1], "reduce": {"character": "fox"}},
+  {"name": "t-find-bookshelf", "kind": "edit", "category": "prop", "image": "art/forge/refs/find-fireplace.png", "ref": ["art/forge/refs/find-couch.png"],
+   "prompt": "Replace the fireplace with a cosy wooden bookshelf full of colourful books, a small potted plant and a candle on top, front view, same pixel size and outline style as image 1 and image 2.", "seeds": [1], "reduce": {"character": "find"}}
+ ]}

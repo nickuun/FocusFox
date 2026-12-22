@@ -10,3 +10,8 @@ __pycache__/
 # leave ~RF*.TMP behind when that copy is replaced.
 addons/**/~*
 .DS_Store
+# Art forge output: generated batches run to gigabytes. The forge setup (art-forge.json,
+# art/forge, art/queues) is tracked; what it makes is reviewed in the board, not in git.
+art/concepts/
+# Local Aseprite scratch (before/after copies from cleanup sessions).
+aseprite-dev/

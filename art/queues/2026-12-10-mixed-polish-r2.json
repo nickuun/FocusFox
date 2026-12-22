@@ -1,0 +1,83 @@
+{
+  "batch": "experiments-2026-12-10-mixed-focus-fox-r2",
+  "title": "Focus Fox: polish round 2",
+  "prefix": {},
+  "jobs": [
+    {
+      "name": "f-walk-to-stalk",
+      "kind": "wan",
+      "category": "animation",
+      "start": "art/forge/refs/fox-walk.png",
+      "end": "art/forge/refs/fox-stalk.png",
+      "frames": 33,
+      "width": 768,
+      "height": 512,
+      "seeds": [
+        4101,
+        4202
+      ],
+      "prompt": "Fixed side view, the SAME pixel-art fox facing LEFT on flat chroma green. Preserve its face, exact coat color roles, body size and grounded paws. No camera motion, text, second fox or new scenery. Keep toys/ball OUT of the fox sprite because the engine layers them separately. Finish the small step in place and lower into the supplied stalking pose. No horizontal travel.",
+      "reduce": {
+        "character": "fox",
+        "fit_frame": 0
+      }
+    },
+    {
+      "name": "f-stalk-to-walk",
+      "kind": "wan",
+      "category": "animation",
+      "start": "art/forge/refs/fox-stalk.png",
+      "end": "art/forge/refs/fox-walk.png",
+      "frames": 33,
+      "width": 768,
+      "height": 512,
+      "seeds": [
+        4101,
+        4202
+      ],
+      "prompt": "Fixed side view, the SAME pixel-art fox facing LEFT on flat chroma green. Preserve its face, exact coat color roles, body size and grounded paws. No camera motion, text, second fox or new scenery. Keep toys/ball OUT of the fox sprite because the engine layers them separately. Rise from stalking into the supplied first walking pose, maintaining the same body size and floor.",
+      "reduce": {
+        "character": "fox",
+        "fit_frame": -1
+      }
+    },
+    {
+      "name": "f-pickup-anticipation",
+      "kind": "wan",
+      "category": "animation",
+      "start": "art/forge/refs/fox-idle.png",
+      "end": "art/forge/refs/fox-idle.png",
+      "frames": 33,
+      "width": 768,
+      "height": 512,
+      "seeds": [
+        4101,
+        4202
+      ],
+      "prompt": "Fixed side view, the SAME pixel-art fox facing LEFT on flat chroma green. Preserve its face, exact coat color roles, body size and grounded paws. No camera motion, text, second fox or new scenery. Keep toys/ball OUT of the fox sprite because the engine layers them separately. A small nose dip and gentle jaw opening/closing as if accepting a separately layered toy, then return to idle. No visible object in its mouth.",
+      "reduce": {
+        "character": "fox",
+        "fit_frame": 0
+      }
+    },
+    {
+      "name": "f-release-anticipation",
+      "kind": "wan",
+      "category": "animation",
+      "start": "art/forge/refs/fox-idle.png",
+      "end": "art/forge/refs/fox-idle.png",
+      "frames": 33,
+      "width": 768,
+      "height": 512,
+      "seeds": [
+        4101,
+        4202
+      ],
+      "prompt": "Fixed side view, the SAME pixel-art fox facing LEFT on flat chroma green. Preserve its face, exact coat color roles, body size and grounded paws. No camera motion, text, second fox or new scenery. Keep toys/ball OUT of the fox sprite because the engine layers them separately. Lower the head slightly, open and close the mouth once as if releasing a separately layered toy, then settle back. Do not draw the toy.",
+      "reduce": {
+        "character": "fox",
+        "fit_frame": 0
+      }
+    }
+  ]
+}

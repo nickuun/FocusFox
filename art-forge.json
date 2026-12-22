@@ -1,0 +1,27 @@
+{
+ "_doc": "Settings for the local art pipeline (ComfyUI -> reduce -> review). The tools live in the Midnight Misfits repo (tools/comfy); run them with --project <this folder>. Queues: art/queues. Batches land in art/concepts (git-ignored) and are reviewed in the art forge board. Palettes in art/forge were built from this game's own sprites with make_palette.py --assets.",
+ "batch_root": "art/concepts",
+ "batch_prefix": "experiments-",
+ "queue_dir": "art/queues",
+ "native": {
+  "canvas": [320, 224],
+  "pivot": [160, 220],
+  "anchor_height": 183,
+  "palette": "art/forge/fox-palette.json",
+  "_note": "Default is the fox: faces left, ~183 px tall like idle_02, exactly the six idle_02 colours (#d67941 and #9d5021 must stay exact for the coat-colour shader), hard alpha."
+ },
+ "reduce": {
+  "stabilize": 24
+ },
+ "characters": {
+  "fox": {"palette": "art/forge/fox-palette.json", "anchor_height": 183},
+  "fox_low": {"palette": "art/forge/fox-palette.json", "anchor_height": 128, "note": "lying or curled clips: size from the last (standing) frame with fit_frame -1, or use this"},
+  "fox_dressed": {"palette": "art/forge/accessory-palette.json", "anchor_height": 183, "note": "fox colours plus rug/tapestry colours for scarves, hats and bows"},
+  "plant": {"palette": "art/forge/plant-palette.json", "anchor_height": 100, "canvas": [160, 128]},
+  "find": {"palette": "art/forge/find-palette.json", "anchor_height": 130, "canvas": [256, 160]},
+  "icon": {"palette": "art/forge/icon-palette.json", "anchor_height": 56, "canvas": [64, 64]}
+ },
+ "review": {
+  "floor_row": 220
+ }
+}
