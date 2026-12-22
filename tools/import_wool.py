@@ -3,7 +3,7 @@ from pathlib import Path
 from PIL import Image
 
 SOURCE = Path.home() / "Downloads"
-DEST = Path(__file__).resolve().parents[1] / "assets/main_menu/environment/wool"
+DEST = Path(__file__).resolve().parents[1] / "assets/den_items/wool"
 
 
 def main():

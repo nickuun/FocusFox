@@ -16,15 +16,15 @@ signal close_requested
 
 const FONT := preload("res://assets/not_sprites/pixel_operator/PixelOperator.ttf")
 
-const PLATE := preload("res://assets/journal/journal ui/Main Page/Journal_Today_Page.png")
-const TITLE_ART := preload("res://assets/journal/journal ui/Main Page/Fox_Journal-title.png")
+const PLATE := preload("res://assets/fox_journal/journal ui/Main Page/Journal_Today_Page.png")
+const TITLE_ART := preload("res://assets/fox_journal/journal ui/Main Page/Fox_Journal-title.png")
 ## The fox's photo on the Today page. Two moods, both of them the whole polaroid —
 ## border included — so they replace fox_frame.png rather than sitting inside it.
 ##
 ## Neither loops. "wave" is the greeting and plays on arriving at the page; "sway" is
 ## the calm one and turns up now and then while you stay, so the photo has some life in
 ## it without ever becoming a thing that moves the whole time you're trying to read.
-const FOX_ANIM_DIR := "res://assets/journal/journal fox/"
+const FOX_ANIM_DIR := "res://assets/fox_journal/journal fox/"
 const FOX_ANIMS := {
 	"wave": {"folder": "Idle 01", "prefix": "Idle 01 Fox Photo", "frames": 19, "fps": 12.0},
 	"sway": {"folder": "Idle 02", "prefix": "Idle 02 Fox Photo", "frames": 16, "fps": 9.0},
@@ -32,20 +32,20 @@ const FOX_ANIMS := {
 ## How long between ambient sways. Long, and randomised, because a photo that stirs on
 ## a fixed beat reads as a loading spinner.
 const FOX_IDLE_GAP := Vector2(9.0, 17.0)
-const PANEL_LARGE := preload("res://assets/journal/journal ui/Main Page/day_tab.png")
-const PANEL_MEDIUM := preload("res://assets/journal/journal ui/Main Page/medium_tab.png")
-const RULE := preload("res://assets/journal/journal ui/Main Page/tilable_line.png")
+const PANEL_LARGE := preload("res://assets/fox_journal/journal ui/Main Page/day_tab.png")
+const PANEL_MEDIUM := preload("res://assets/fox_journal/journal ui/Main Page/medium_tab.png")
+const RULE := preload("res://assets/fox_journal/journal ui/Main Page/tilable_line.png")
 ## Generated rather than drawn — see tools/make_day_cell.py. Deliberately near-neutral
 ## so the per-state tints below multiply cleanly instead of coming out muddy.
-const DAY_CELL := preload("res://assets/journal/journal ui/Main Page/day_cell.png")
-const BADGE := preload("res://assets/journal/journal ui/Main Page/badge.png")
+const DAY_CELL := preload("res://assets/fox_journal/journal ui/Main Page/day_cell.png")
+const BADGE := preload("res://assets/fox_journal/journal ui/Main Page/badge.png")
 
 const TAB_ART := [
-	preload("res://assets/journal/journal ui/Today Log_Tab.png"),
-	preload("res://assets/journal/journal ui/Journal_Extra_Tab.png"),
-	preload("res://assets/journal/journal ui/Calendar_Tab.png"),
-	preload("res://assets/journal/journal ui/Journal_Upgrades_Tab.png"),
-	preload("res://assets/journal/journal ui/Achievements_Tab.png"),
+	preload("res://assets/fox_journal/journal ui/Today Log_Tab.png"),
+	preload("res://assets/fox_journal/journal ui/Journal_Extra_Tab.png"),
+	preload("res://assets/fox_journal/journal ui/Calendar_Tab.png"),
+	preload("res://assets/fox_journal/journal ui/Journal_Upgrades_Tab.png"),
+	preload("res://assets/fox_journal/journal ui/Achievements_Tab.png"),
 ]
 
 enum Page { TODAY, LOGBOOK, HISTORY, DEN, ACHIEVEMENTS }

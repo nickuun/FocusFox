@@ -17,9 +17,9 @@ GAME = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).parent
 PREP = GAME / "art/forge/refs/room"
 GREEN = (0, 177, 64)
-PLAIN_WALL = "assets/main_menu/backgrounds/White Wall.jpeg"
-PLAIN_FLOOR = "assets/main_menu/backgrounds/wide-background.png"
-WALL_ICON = "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png"
+PLAIN_WALL = "assets/background/backgrounds/White Wall.jpeg"
+PLAIN_FLOOR = "assets/background/backgrounds/wide-background.png"
+WALL_ICON = "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png"
 S3 = [1, 2, 3]
 
 STYLE = "Same soft painterly cosy illustration style as the image. "
@@ -125,8 +125,8 @@ def jobs():
                             f"square piece of the floor from image 2 ({pattern}) seen at a slight angle from above, showing its thickness at "
                             "the front edge, the same chunky black outline. Flat chroma green background, no text.",
                             WALL_ICON, [1], "icon", ref=[f"@{key}-s{s}"], reduce=ICON))
-    persian = key_white("assets/main_menu/environment/static_src/rugs/Persian Rug Green.jpeg", "rug-persian", 1360)
-    modern = key_white("assets/main_menu/environment/static_src/rugs/Modern Rug.jpeg", "rug-modern", 1360)
+    persian = key_white("assets/den_items/static_src/rugs/Persian Rug Green.jpeg", "rug-persian", 1360)
+    modern = key_white("assets/den_items/static_src/rugs/Modern Rug.jpeg", "rug-modern", 1360)
     for i, (key, what) in enumerate(RUGS):
         out.append(edit(key, f"Replace this rug with {what}, drawn at exactly the same low viewing angle, size and painterly style as "
                         "image 1 and image 2." + CUTOUT, persian if i % 2 == 0 else modern, S3, "rug",

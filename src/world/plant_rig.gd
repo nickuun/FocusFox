@@ -15,7 +15,7 @@ class_name PlantRig
 ##
 ## --- The rig is generated ----------------------------------------------------
 ##
-## assets/main_menu/environment/plants/<name>/ is OUTPUT. The artist's parts live outside
+## assets/den_items/plants/<name>/ is OUTPUT. The artist's parts live outside
 ## the repo, and tools/plant_rig.py locates each one against her assembled reference,
 ## works out where it hinges, and writes rig.json. Re-run it to change scale or to take a
 ## new delivery; don't edit the PNGs or the json by hand.
@@ -36,7 +36,7 @@ class_name PlantRig
 ## approach earns its keep, and it costs the artist nothing further.
 
 ## Where the rigs live. See the note above — this is output, not source.
-const DIR := "res://assets/main_menu/environment/plants/"
+const DIR := "res://assets/den_items/plants/"
 
 ## How far a leaf swings, in degrees, before its own size is taken into account. Small on
 ## purpose: this is a houseplant in a room, not a palm in a gale. A big leaf moving three

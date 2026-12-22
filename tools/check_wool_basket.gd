@@ -5,7 +5,7 @@ func _initialize() -> void:
 
 func make_basket(data := {}) -> WoolBasket:
 	var basket := WoolBasket.new()
-	basket.texture = load("res://assets/main_menu/environment/wool/empty-wool-basket.png")
+	basket.texture = load("res://assets/den_items/wool/empty-wool-basket.png")
 	basket.centered = false
 	basket.offset = Vector2(-48, -64)
 	basket.position = Vector2(300, 367)

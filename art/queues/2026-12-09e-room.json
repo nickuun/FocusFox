@@ -9,7 +9,7 @@
    "name": "w1-moths-moons",
    "kind": "edit",
    "category": "wall",
-   "image": "assets/main_menu/backgrounds/White Wall.jpeg",
+   "image": "assets/background/backgrounds/White Wall.jpeg",
    "prompt": "Same soft painterly cosy illustration style as the image. Remove the window, the two wooden shelves and the small wall lamp completely. Wallpaper the whole back wall and both side walls with one continuous new patterned wallpaper: dusty sage green covered in small cream and gold moths and tiny crescent moons, an evenly repeating vintage print. The motifs are large and clearly visible, each about the size of a hand, like the bold patterned wallpapers in a cosy illustrated room, evenly lit and not dark. Where the window, shelves and lamp were there is only wallpaper now. Keep the corners, the perspective of the side walls and the soft lighting exactly as they are. The floor stays exactly as it is.",
    "seeds": [
     1,
@@ -23,7 +23,7 @@
    "name": "w2-starry-night",
    "kind": "edit",
    "category": "wall",
-   "image": "assets/main_menu/backgrounds/White Wall.jpeg",
+   "image": "assets/background/backgrounds/White Wall.jpeg",
    "prompt": "Same soft painterly cosy illustration style as the image. Remove the window, the two wooden shelves and the small wall lamp completely. Wallpaper the whole back wall and both side walls with one continuous new patterned wallpaper: deep navy blue covered in small gold constellations, tiny stars and crescent moons, an evenly repeating print. The motifs are large and clearly visible, each about the size of a hand, like the bold patterned wallpapers in a cosy illustrated room, evenly lit and not dark. Where the window, shelves and lamp were there is only wallpaper now. Keep the corners, the perspective of the side walls and the soft lighting exactly as they are. The floor stays exactly as it is.",
    "seeds": [
     1,
@@ -37,7 +37,7 @@
    "name": "w3-fox-fern",
    "kind": "edit",
    "category": "wall",
-   "image": "assets/main_menu/backgrounds/White Wall.jpeg",
+   "image": "assets/background/backgrounds/White Wall.jpeg",
    "prompt": "Same soft painterly cosy illustration style as the image. Remove the window, the two wooden shelves and the small wall lamp completely. Wallpaper the whole back wall and both side walls with one continuous new patterned wallpaper: warm cream woodland print of little sleeping orange foxes curled among green ferns and tiny mushrooms, evenly repeating. The motifs are large and clearly visible, each about the size of a hand, like the bold patterned wallpapers in a cosy illustrated room, evenly lit and not dark. Where the window, shelves and lamp were there is only wallpaper now. Keep the corners, the perspective of the side walls and the soft lighting exactly as they are. The floor stays exactly as it is.",
    "seeds": [
     1,
@@ -51,7 +51,7 @@
    "name": "f1-herringbone",
    "kind": "edit",
    "category": "floor",
-   "image": "assets/main_menu/backgrounds/wide-background.png",
+   "image": "assets/background/backgrounds/wide-background.png",
    "prompt": "Same soft painterly cosy illustration style as the image. Repaint only the floor as honey-coloured oak herringbone parquet, the zig-zag rows running back toward the far wall, in the same perspective, soft warm light. Keep everything above the floor line exactly as it is.",
    "seeds": [
     1,
@@ -65,7 +65,7 @@
    "name": "f2-chevron-walnut",
    "kind": "edit",
    "category": "floor",
-   "image": "assets/main_menu/backgrounds/wide-background.png",
+   "image": "assets/background/backgrounds/wide-background.png",
    "prompt": "Same soft painterly cosy illustration style as the image. Repaint only the floor as dark walnut chevron parquet with crisp V-shaped rows pointing toward the far wall, a soft sheen, in the same perspective, soft warm light. Keep everything above the floor line exactly as it is.",
    "seeds": [
     1,
@@ -79,7 +79,7 @@
    "name": "f3-whitewashed",
    "kind": "edit",
    "category": "floor",
-   "image": "assets/main_menu/backgrounds/wide-background.png",
+   "image": "assets/background/backgrounds/wide-background.png",
    "prompt": "Same soft painterly cosy illustration style as the image. Repaint only the floor as wide whitewashed pale oak floorboards with soft grey grain and a few knots, long planks running left to right, in the same perspective, soft warm light. Keep everything above the floor line exactly as it is.",
    "seeds": [
     1,
@@ -93,7 +93,7 @@
    "name": "w1-moths-moons-icon-t1",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Keep this exact rolled wallpaper icon: the same shape, the roll with its curl on the left, the chunky black outline and the same size. Replace only the brick pattern with the wallpaper from image 2: dusty sage green covered in small cream and gold moths and tiny crescent moons, an evenly repeating vintage print. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -114,7 +114,7 @@
    "name": "w1-moths-moons-icon-t2",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Keep this exact rolled wallpaper icon: the same shape, the roll with its curl on the left, the chunky black outline and the same size. Replace only the brick pattern with the wallpaper from image 2: dusty sage green covered in small cream and gold moths and tiny crescent moons, an evenly repeating vintage print. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -135,7 +135,7 @@
    "name": "w1-moths-moons-icon-t3",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Keep this exact rolled wallpaper icon: the same shape, the roll with its curl on the left, the chunky black outline and the same size. Replace only the brick pattern with the wallpaper from image 2: dusty sage green covered in small cream and gold moths and tiny crescent moons, an evenly repeating vintage print. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -156,7 +156,7 @@
    "name": "w2-starry-night-icon-t1",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Keep this exact rolled wallpaper icon: the same shape, the roll with its curl on the left, the chunky black outline and the same size. Replace only the brick pattern with the wallpaper from image 2: deep navy blue covered in small gold constellations, tiny stars and crescent moons, an evenly repeating print. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -177,7 +177,7 @@
    "name": "w2-starry-night-icon-t2",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Keep this exact rolled wallpaper icon: the same shape, the roll with its curl on the left, the chunky black outline and the same size. Replace only the brick pattern with the wallpaper from image 2: deep navy blue covered in small gold constellations, tiny stars and crescent moons, an evenly repeating print. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -198,7 +198,7 @@
    "name": "w2-starry-night-icon-t3",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Keep this exact rolled wallpaper icon: the same shape, the roll with its curl on the left, the chunky black outline and the same size. Replace only the brick pattern with the wallpaper from image 2: deep navy blue covered in small gold constellations, tiny stars and crescent moons, an evenly repeating print. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -219,7 +219,7 @@
    "name": "w3-fox-fern-icon-t1",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Keep this exact rolled wallpaper icon: the same shape, the roll with its curl on the left, the chunky black outline and the same size. Replace only the brick pattern with the wallpaper from image 2: warm cream woodland print of little sleeping orange foxes curled among green ferns and tiny mushrooms, evenly repeating. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -240,7 +240,7 @@
    "name": "w3-fox-fern-icon-t2",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Keep this exact rolled wallpaper icon: the same shape, the roll with its curl on the left, the chunky black outline and the same size. Replace only the brick pattern with the wallpaper from image 2: warm cream woodland print of little sleeping orange foxes curled among green ferns and tiny mushrooms, evenly repeating. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -261,7 +261,7 @@
    "name": "w3-fox-fern-icon-t3",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Keep this exact rolled wallpaper icon: the same shape, the roll with its curl on the left, the chunky black outline and the same size. Replace only the brick pattern with the wallpaper from image 2: warm cream woodland print of little sleeping orange foxes curled among green ferns and tiny mushrooms, evenly repeating. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -282,7 +282,7 @@
    "name": "f1-herringbone-icon-a-t1",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Turn this rolled wallpaper icon into a floor sample icon in exactly the same style: a flat rectangular swatch of the floor from image 2 (honey-coloured oak herringbone parquet, the zig-zag rows running back toward the far wall) seen from straight above, with its bottom-right corner curling up, the same chunky black outline. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -303,7 +303,7 @@
    "name": "f1-herringbone-icon-b-t1",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Turn this rolled wallpaper icon into a floor tile icon in exactly the same style: a small square piece of the floor from image 2 (honey-coloured oak herringbone parquet, the zig-zag rows running back toward the far wall) seen at a slight angle from above, showing its thickness at the front edge, the same chunky black outline. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -324,7 +324,7 @@
    "name": "f1-herringbone-icon-a-t2",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Turn this rolled wallpaper icon into a floor sample icon in exactly the same style: a flat rectangular swatch of the floor from image 2 (honey-coloured oak herringbone parquet, the zig-zag rows running back toward the far wall) seen from straight above, with its bottom-right corner curling up, the same chunky black outline. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -345,7 +345,7 @@
    "name": "f1-herringbone-icon-b-t2",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Turn this rolled wallpaper icon into a floor tile icon in exactly the same style: a small square piece of the floor from image 2 (honey-coloured oak herringbone parquet, the zig-zag rows running back toward the far wall) seen at a slight angle from above, showing its thickness at the front edge, the same chunky black outline. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -366,7 +366,7 @@
    "name": "f1-herringbone-icon-a-t3",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Turn this rolled wallpaper icon into a floor sample icon in exactly the same style: a flat rectangular swatch of the floor from image 2 (honey-coloured oak herringbone parquet, the zig-zag rows running back toward the far wall) seen from straight above, with its bottom-right corner curling up, the same chunky black outline. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -387,7 +387,7 @@
    "name": "f1-herringbone-icon-b-t3",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Turn this rolled wallpaper icon into a floor tile icon in exactly the same style: a small square piece of the floor from image 2 (honey-coloured oak herringbone parquet, the zig-zag rows running back toward the far wall) seen at a slight angle from above, showing its thickness at the front edge, the same chunky black outline. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -408,7 +408,7 @@
    "name": "f2-chevron-walnut-icon-a-t1",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Turn this rolled wallpaper icon into a floor sample icon in exactly the same style: a flat rectangular swatch of the floor from image 2 (dark walnut chevron parquet with crisp V-shaped rows pointing toward the far wall, a soft sheen) seen from straight above, with its bottom-right corner curling up, the same chunky black outline. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -429,7 +429,7 @@
    "name": "f2-chevron-walnut-icon-b-t1",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Turn this rolled wallpaper icon into a floor tile icon in exactly the same style: a small square piece of the floor from image 2 (dark walnut chevron parquet with crisp V-shaped rows pointing toward the far wall, a soft sheen) seen at a slight angle from above, showing its thickness at the front edge, the same chunky black outline. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -450,7 +450,7 @@
    "name": "f2-chevron-walnut-icon-a-t2",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Turn this rolled wallpaper icon into a floor sample icon in exactly the same style: a flat rectangular swatch of the floor from image 2 (dark walnut chevron parquet with crisp V-shaped rows pointing toward the far wall, a soft sheen) seen from straight above, with its bottom-right corner curling up, the same chunky black outline. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -471,7 +471,7 @@
    "name": "f2-chevron-walnut-icon-b-t2",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Turn this rolled wallpaper icon into a floor tile icon in exactly the same style: a small square piece of the floor from image 2 (dark walnut chevron parquet with crisp V-shaped rows pointing toward the far wall, a soft sheen) seen at a slight angle from above, showing its thickness at the front edge, the same chunky black outline. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -492,7 +492,7 @@
    "name": "f2-chevron-walnut-icon-a-t3",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Turn this rolled wallpaper icon into a floor sample icon in exactly the same style: a flat rectangular swatch of the floor from image 2 (dark walnut chevron parquet with crisp V-shaped rows pointing toward the far wall, a soft sheen) seen from straight above, with its bottom-right corner curling up, the same chunky black outline. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -513,7 +513,7 @@
    "name": "f2-chevron-walnut-icon-b-t3",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Turn this rolled wallpaper icon into a floor tile icon in exactly the same style: a small square piece of the floor from image 2 (dark walnut chevron parquet with crisp V-shaped rows pointing toward the far wall, a soft sheen) seen at a slight angle from above, showing its thickness at the front edge, the same chunky black outline. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -534,7 +534,7 @@
    "name": "f3-whitewashed-icon-a-t1",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Turn this rolled wallpaper icon into a floor sample icon in exactly the same style: a flat rectangular swatch of the floor from image 2 (wide whitewashed pale oak floorboards with soft grey grain and a few knots, long planks running left to right) seen from straight above, with its bottom-right corner curling up, the same chunky black outline. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -555,7 +555,7 @@
    "name": "f3-whitewashed-icon-b-t1",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Turn this rolled wallpaper icon into a floor tile icon in exactly the same style: a small square piece of the floor from image 2 (wide whitewashed pale oak floorboards with soft grey grain and a few knots, long planks running left to right) seen at a slight angle from above, showing its thickness at the front edge, the same chunky black outline. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -576,7 +576,7 @@
    "name": "f3-whitewashed-icon-a-t2",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Turn this rolled wallpaper icon into a floor sample icon in exactly the same style: a flat rectangular swatch of the floor from image 2 (wide whitewashed pale oak floorboards with soft grey grain and a few knots, long planks running left to right) seen from straight above, with its bottom-right corner curling up, the same chunky black outline. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -597,7 +597,7 @@
    "name": "f3-whitewashed-icon-b-t2",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Turn this rolled wallpaper icon into a floor tile icon in exactly the same style: a small square piece of the floor from image 2 (wide whitewashed pale oak floorboards with soft grey grain and a few knots, long planks running left to right) seen at a slight angle from above, showing its thickness at the front edge, the same chunky black outline. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -618,7 +618,7 @@
    "name": "f3-whitewashed-icon-a-t3",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Turn this rolled wallpaper icon into a floor sample icon in exactly the same style: a flat rectangular swatch of the floor from image 2 (wide whitewashed pale oak floorboards with soft grey grain and a few knots, long planks running left to right) seen from straight above, with its bottom-right corner curling up, the same chunky black outline. Flat chroma green background, no text.",
    "seeds": [
     1
@@ -639,7 +639,7 @@
    "name": "f3-whitewashed-icon-b-t3",
    "kind": "edit",
    "category": "icon",
-   "image": "assets/main_menu/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
+   "image": "assets/background/Background and Floor Icons/BG Icons/Red Brick Wall Icon.png",
    "prompt": "Turn this rolled wallpaper icon into a floor tile icon in exactly the same style: a small square piece of the floor from image 2 (wide whitewashed pale oak floorboards with soft grey grain and a few knots, long planks running left to right) seen at a slight angle from above, showing its thickness at the front edge, the same chunky black outline. Flat chroma green background, no text.",
    "seeds": [
     1

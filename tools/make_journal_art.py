@@ -24,7 +24,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 SS = 8  # supersample factor; everything is drawn at SS and downsampled
 
-OUT_DIR = "assets/journal/journal ui/Main Page"
+OUT_DIR = "assets/fox_journal/journal ui/Main Page"
 
 PANEL_BORDER = (205, 188, 165, 255)  # day_tab.png's own border
 

@@ -4,7 +4,7 @@
     "rather than a folder of frames. Run with:",
     "  python tools/den_static_import.py --manifest tools/den_statics.json",
     "",
-    "Everything it writes under assets/main_menu/environment/static/ is OUTPUT. The",
+    "Everything it writes under assets/den_items/static/ is OUTPUT. The",
     "delivery in src_root is never modified. Same arrangement as tools/den_items.json",
     "and tools/fox_clips.json.",
     "",
@@ -38,7 +38,7 @@
     {
       "id": "paintings_small",
       "src": "Paintings",
-      "out": "assets/main_menu/environment/static/paintings_small",
+      "out": "assets/den_items/static/paintings_small",
       "scale": 0.5,
       "mount": "wall",
       "category": "art",
@@ -48,7 +48,7 @@
     {
       "id": "paintings_large",
       "src": "Paintings",
-      "out": "assets/main_menu/environment/static/paintings_large",
+      "out": "assets/den_items/static/paintings_large",
       "scale": 0.3333333333333333,
       "mount": "wall",
       "category": "art",
@@ -58,7 +58,7 @@
     {
       "id": "posters",
       "src": "Posters-Tapestries",
-      "out": "assets/main_menu/environment/static/posters",
+      "out": "assets/den_items/static/posters",
       "scale": 1.0,
       "mount": "wall",
       "category": "poster",
@@ -67,7 +67,7 @@
     {
       "id": "couches",
       "src": "C:/Users/Nicholas/Downloads",
-      "out": "assets/main_menu/environment/static/couches",
+      "out": "assets/den_items/static/couches",
       "scale": 0.1,
       "mount": "floor",
       "category": "furniture",
@@ -82,14 +82,14 @@
     },
     {
       "id": "rugs",
-      "src": "assets/main_menu/environment/static_src/rugs",
+      "src": "assets/den_items/static_src/rugs",
       "src_in_repo": true,
       "extensions": [
         "jpeg",
         "jpg",
         "png"
       ],
-      "out": "assets/main_menu/environment/static/rugs",
+      "out": "assets/den_items/static/rugs",
       "scale": 1.0,
       "resample": "box",
       "matte": {
@@ -115,7 +115,7 @@
     },
     {
       "id": "rugs_large",
-      "src": "assets/main_menu/environment/static_src/rugs",
+      "src": "assets/den_items/static_src/rugs",
       "src_in_repo": true,
       "extensions": [
         "jpeg",
@@ -124,7 +124,7 @@
       ],
       "min_source_width": 1000,
       "max_source_width": 3000,
-      "out": "assets/main_menu/environment/static/rugs_large",
+      "out": "assets/den_items/static/rugs_large",
       "scale": 0.1,
       "resample": "box",
       "matte": {
@@ -152,12 +152,12 @@
     },
     {
       "id": "rugs_mandala",
-      "src": "assets/main_menu/environment/static_src/rugs_mandala",
+      "src": "assets/den_items/static_src/rugs_mandala",
       "src_in_repo": true,
       "extensions": [
         "png"
       ],
-      "out": "assets/main_menu/environment/static/rugs_mandala",
+      "out": "assets/den_items/static/rugs_mandala",
       "scale": 0.25,
       "resample": "box",
       "matte": {
@@ -182,14 +182,14 @@
     },
     {
       "id": "tapestries",
-      "src": "assets/main_menu/environment/static_src/tapestries",
+      "src": "assets/den_items/static_src/tapestries",
       "src_in_repo": true,
       "extensions": [
         "jpeg",
         "jpg",
         "png"
       ],
-      "out": "assets/main_menu/environment/static/tapestries",
+      "out": "assets/den_items/static/tapestries",
       "scale": 0.3333333333333333,
       "resample": "box",
       "matte": {
@@ -203,12 +203,12 @@
     },
     {
       "id": "finds_2026_12_09",
-      "src": "assets/main_menu/environment/static_src/finds_2026_12_09",
+      "src": "assets/den_items/static_src/finds_2026_12_09",
       "src_in_repo": true,
       "extensions": [
         "png"
       ],
-      "out": "assets/main_menu/environment/static/finds_2026_12_09",
+      "out": "assets/den_items/static/finds_2026_12_09",
       "scale": 1.0,
       "mount": "floor",
       "category": "furniture",

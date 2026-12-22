@@ -103,8 +103,8 @@ const SCRIM_SHADER := preload("res://src/world/settings_scrim.gdshader")
 const SCRIM_Z := 110
 const SCRIM_FADE := 0.16
 
-const JOURNAL_ICON := preload("res://assets/main_menu/icons/journal-icon.png")
-const HOME_ICON := preload("res://assets/main_menu/icons/home-icon.png")
+const JOURNAL_ICON := preload("res://assets/background/icons/journal-icon.png")
+const HOME_ICON := preload("res://assets/background/icons/home-icon.png")
 ## What the den fades to when the launcher has something else to say. The room is the
 ## backdrop to the whole menu rather than a screen of its own, so it stays on show —
 ## but a lamp at full strength competes with the status line and the task field.
@@ -122,8 +122,8 @@ const ROOM_WHEEL_GLIDE := 14.0
 ## carried. Without it there is no way to take something from one screenful to the next.
 const ROOM_EDGE_ZONE := 90.0
 const ROOM_EDGE_SPEED := 620.0
-const BTN_NORMAL := preload("res://assets/main_menu/default_button.png")
-const BTN_HILITE := preload("res://assets/main_menu/default_button - hovered.png")
+const BTN_NORMAL := preload("res://assets/ui_assets/default_button.png")
+const BTN_HILITE := preload("res://assets/ui_assets/default_button - hovered.png")
 const WELCOME_OVERLAY := preload("res://src/world/welcome_overlay.gd")
 ## The first-time callouts. The copy points at the taskbar rather than the tray because
 ## Windows 11 files new tray icons under the ^ overflow, where a new player won't look;

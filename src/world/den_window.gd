@@ -12,7 +12,7 @@ extends Sprite2D
 ## The den is tinted for the time of day and a child inherits that; a sky is the light,
 ## not something lit by it, so this divides the tint back out.
 
-const DIR := "res://assets/main_menu/environment/static/windows/"
+const DIR := "res://assets/den_items/static/windows/"
 
 ## Finds that are windows, and their glass masks.
 const FINDS := {

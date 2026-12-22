@@ -13,10 +13,10 @@
     "'skip' keeps an entry listed, with the reason, without importing it.",
     "Template measured 2026-11-21 off wide-background.png and the floors drawn on black."
   ],
-  "walls_src": "assets/main_menu/backgrounds",
-  "floors_src": "assets/main_menu/Floors",
-  "walls_out": "assets/main_menu/room/walls",
-  "floors_out": "assets/main_menu/room/floors",
+  "walls_src": "assets/background/backgrounds",
+  "floors_src": "assets/background/Floors",
+  "walls_out": "assets/background/room/walls",
+  "floors_out": "assets/background/room/floors",
   "catalog": "src/world/room_catalog.gd",
   "default_wall": "plain",
   "default_floor": "honey_oak",
@@ -31,10 +31,10 @@
     "glass": {"box": [90, 0, 320, 520], "min_area": 4000, "rim": 16, "grow": 1, "soften": 0.8},
     "_fixtures_note": "The window, both shelves and the lamp as separate pieces, cut from White Wall.jpeg with their shadows; 'at' is where each came from (top-left, source pixels). A wall with \"empty\": true is painted without them and gets these put back. They are also the pieces placeable shelves and windows will use.",
     "fixtures": [
-      {"id": "window", "src": "assets/main_menu/room/fixtures/window.png", "at": [65, 0]},
-      {"id": "shelf_top", "src": "assets/main_menu/room/fixtures/shelf_top.png", "at": [374, 139]},
-      {"id": "shelf_bottom", "src": "assets/main_menu/room/fixtures/shelf_bottom.png", "at": [374, 324]},
-      {"id": "lamp", "src": "assets/main_menu/room/fixtures/lamp.png", "at": [3592, 218]}
+      {"id": "window", "src": "assets/den_items/fixtures/window.png", "at": [65, 0]},
+      {"id": "shelf_top", "src": "assets/den_items/fixtures/shelf_top.png", "at": [374, 139]},
+      {"id": "shelf_bottom", "src": "assets/den_items/fixtures/shelf_bottom.png", "at": [374, 324]},
+      {"id": "lamp", "src": "assets/den_items/fixtures/lamp.png", "at": [3592, 218]}
     ]
   },
   "walls": [

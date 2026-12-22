@@ -21,11 +21,11 @@ signal place_requested(id: String, at: Vector2)
 signal opened_changed(is_open: bool)
 
 const FONT := preload("res://assets/not_sprites/pixel_operator/PixelOperator.ttf")
-const BODY_BG := preload("res://assets/inventory/den inventory ui/tiltable-background.png")
-const TAB_BG := preload("res://assets/inventory/den inventory ui/category-tab.png")
-const CELL_BG := preload("res://assets/inventory/den inventory ui/item-cell.png")
-const CELL_BG_HOVER := preload("res://assets/inventory/den inventory ui/item-cell-highlighted.png")
-const ARROW := preload("res://assets/inventory/den inventory ui/side-buttons.png")
+const BODY_BG := preload("res://assets/ui_assets/den inventory ui/tiltable-background.png")
+const TAB_BG := preload("res://assets/ui_assets/den inventory ui/category-tab.png")
+const CELL_BG := preload("res://assets/ui_assets/den inventory ui/item-cell.png")
+const CELL_BG_HOVER := preload("res://assets/ui_assets/den inventory ui/item-cell-highlighted.png")
+const ARROW := preload("res://assets/ui_assets/den inventory ui/side-buttons.png")
 
 # Sampled off the art so the body reads as one piece with the tab and the cells.
 const BORDER := Color("7c5130")
