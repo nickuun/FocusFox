@@ -25,12 +25,12 @@ const ACTIVE_CHANCE := 0.4
 const EXTRA_SESSION_MIN := Vector2i(20, 45)
 const DAY := 86400
 
-const TODAY_TASKS := ["inventory drawer", "den sprites", "journal polish"]
+const TODAY_TASKS := ["essay draft", "inbox zero", "chapter 4 notes"]
 
 ## Task labels for the seeded logbook rows, so the page has something to read.
 const SEED_TASKS := [
-	"inventory drawer", "den sprites", "journal polish", "wire up the calendar",
-	"fox idle animation", "settings panel pass", "achievement icons", "bug triage",
+	"essay draft", "inbox zero", "chapter 4 notes", "portfolio update",
+	"spanish practice", "tax paperwork", "sketchbook", "lab report",
 ]
 
 

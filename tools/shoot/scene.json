@@ -1,0 +1,15 @@
+{
+  "_comment": [
+    "What dress.py puts on the desktop before a shoot. Windows open as Chrome 'app' windows",
+    "(no tabs, bookmarks or profile picture) from a throwaway Chrome profile in build/shoot/,",
+    "so nothing personal shows. Rects are physical pixels on the 2560x1600 primary screen.",
+    "youtube: a video id you have the rights to show (your own, public domain, the game's",
+    "trailer). It plays muted and looped via the no-cookie embed. null = no video window."
+  ],
+  "youtube": null,
+  "windows": [
+    {"name": "notes", "page": "pages/notes.html", "title": "Notes · Why we take breaks", "rect": [120, 110, 1180, 1250]},
+    {"name": "tasks", "page": "pages/tasks.html", "title": "Today", "rect": [1500, 700, 800, 790]},
+    {"name": "video", "youtube": true, "title": "YouTube", "rect": [1380, 110, 1120, 630]}
+  ]
+}

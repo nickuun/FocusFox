@@ -450,6 +450,10 @@ var _steam: Object = null
 func _steam_init() -> void:
 	if not Engine.has_singleton("Steam"):
 		return
+	# Filming aid: `-- --no-steam` keeps a debug run off Steam entirely, so no overlay
+	# toasts (friends' names included) pop up over trailer footage.
+	if OS.is_debug_build() and "--no-steam" in OS.get_cmdline_user_args():
+		return
 	var steam := Engine.get_singleton("Steam")
 	# Passing the id sets SteamAppId for us, so there's no steam_appid.txt to forget to
 	# ship or forget to remove. true = GodotSteam pumps its own callbacks.

@@ -14,6 +14,17 @@ var _paused := false
 var session_id := ""
 var session_label := ""
 var total_seconds := 0.0
+## Filming aid: launched with `-- --clock-speed=30`, every session runs 30x fast, so the
+## dial can be filmed filling. Debug builds only, so it can never reach a player.
+var speed := 1.0
+
+
+func _ready() -> void:
+	if not OS.is_debug_build():
+		return
+	for arg in OS.get_cmdline_user_args():
+		if arg.begins_with("--clock-speed="):
+			speed = maxf(0.01, arg.get_slice("=", 1).to_float())
 
 
 func start(seconds: float, id: String, label: String) -> void:
@@ -58,7 +69,7 @@ func remaining() -> float:
 func _process(delta: float) -> void:
 	if not _running or _paused:
 		return
-	_remaining -= delta
+	_remaining -= delta * speed
 	if _remaining <= 0.0:
 		_remaining = 0.0
 		_running = false
