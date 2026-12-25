@@ -72,7 +72,11 @@
     {"id": "thin_wood", "label": "Thin Wood", "src": "Thin Wood Wallpaper_Clean.png", "empty": true},
     {"id": "tropical", "label": "Tropical", "src": "Tropical Wallpaper_Clean.png", "empty": true},
     {"id": "white", "label": "White", "src": "White Wall.jpeg"},
-    {"id": "mandala", "label": "Mandala", "src": "Mandala Wallpaper.png", "empty": true}
+    {"id": "mandala", "label": "Mandala", "src": "Mandala Wallpaper.png", "empty": true},
+    {"id": "autumn_leaves", "label": "Autumn Leaves", "src": "Autumn Leaves_Clean.png", "empty": true},
+    {"id": "cloud_sky", "label": "Cloudy Sky", "src": "Cloudy Sky_Clean.png", "empty": true},
+    {"id": "ivy", "label": "Ivy & Eucalyptus", "src": "Ivy & Eucalyptus_Clean.png", "empty": true},
+    {"id": "retro_seventies", "label": "Retro Seventies", "src": "Retro Seventies_Clean.png", "empty": true}
   ],
   "floors": [
     {"id": "honey_oak", "label": "Honey Oak", "src": "../backgrounds/wide-background.png"},
@@ -81,6 +85,9 @@
     {"id": "planks_oak", "label": "Oak Planks", "src": "Revamped Oak Brown Wooden Floors.png"},
     {"id": "planks_dark", "label": "Dark Planks", "src": "Revamped Dark Wooden Floors.png"},
     {"id": "planks_black", "label": "Black Planks", "src": "Revamped Black Wooden Floors.png"},
+    {"id": "herringbone", "label": "Herringbone Oak", "src": "Herringbone Oak.png"},
+    {"id": "chevron_walnut", "label": "Chevron Walnut", "src": "Chevron Walnut.png"},
+    {"id": "whitewashed", "label": "Whitewashed Boards", "src": "Whitewashed Boards.png"},
     {"id": "black_carpet", "label": "Black Carpet", "src": "Black Carpet.jpeg"},
     {"id": "black_shag", "label": "Black Shag", "src": "Black Fluffy Carpet.jpeg"},
     {"id": "black_shag_2", "label": "Black Shag 2", "src": "Black Fluffy Carpet 02.jpeg"},

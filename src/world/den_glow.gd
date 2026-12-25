@@ -16,6 +16,9 @@ extends PointLight2D
 ## flicker.
 const FINDS := {
 	"lamp": {"at": Vector2(0.0, -122.0), "kind": "lamp"},
+	"lantern_wall_lamp": {"at": Vector2(-2.0, -31.0), "kind": "sconce"},
+	"tulip_wall_lamp": {"at": Vector2(-9.0, -47.0), "kind": "sconce"},
+	"moon_wall_lamp": {"at": Vector2(-4.0, -49.0), "kind": "sconce"},
 	"fireplace_brick": {"at": Vector2(-3.0, -45.0), "kind": "fire"},
 	"fireplace_concrete": {"at": Vector2(-2.0, -48.0), "kind": "fire"},
 	"fireplace_darkwood": {"at": Vector2(-3.0, -42.0), "kind": "fire"},
@@ -33,6 +36,8 @@ const FINDS := {
 ## lamp coming on is a moment, not a slope.
 const KINDS := {
 	"lamp": {"colour": Color(1.0, 0.7, 0.4), "radius": 220.0, "day": 0.0, "night": 1.1,
+		"switch_at": 0.35, "fade": 0.7, "flicker": 0.0},
+	"sconce": {"colour": Color(1.0, 0.74, 0.46), "radius": 170.0, "day": 0.0, "night": 0.95,
 		"switch_at": 0.35, "fade": 0.7, "flicker": 0.0},
 	"fire": {"colour": Color(1.0, 0.58, 0.28), "radius": 210.0, "day": 0.18, "night": 0.85,
 		"switch_at": -1.0, "fade": 0.0, "flicker": 0.14},

@@ -153,6 +153,12 @@ def fit_to_template(im: Image.Image, size: tuple[int, int], name: str, problems:
     if abs(im.width / im.height - w / h) < 0.002:
         print(f"  {name}: {im.width}x{im.height}, scaled to {w}x{h} (same room, other size)")
         return im.resize((w, h), Image.LANCZOS)
+    # Art forge rooms: the generator only makes widths in steps of 32, so the template goes
+    # in squeezed to 3872 and comes out that way. Checked against the window, shelves and
+    # lamp: stretching back lines up, cropping or padding doesn't.
+    if im.size == (w - 32, h):
+        print(f"  {name}: {im.width}x{im.height}, stretched to {w}x{h} (art forge width)")
+        return im.resize((w, h), Image.LANCZOS)
     problems.append(f"{name}: {im.width}x{im.height}, the room is {w}x{h}")
     return None
 

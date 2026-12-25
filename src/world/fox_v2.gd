@@ -70,6 +70,18 @@ const CLIPS := {
 	"sleep": {
 		"frames": 20, "fps": 8.0, "art_scale": 1.0,
 		"playback": Playback.LOOP, "anchor": Vector2(89.0, 132.0),
+		"specials": ["sleep_ear_flick", "sleep_tail_adjust"],
+		"special_every": Vector2i(6, 14),
+	},
+	# The sleep loop's specials (see idle_02 below for how those work): small stirs that
+	# start and end on her sleep frame 1. Anchors are measured by lining up those frames.
+	"sleep_ear_flick": {
+		"frames": 33, "fps": 12.0, "art_scale": 1.0,
+		"playback": Playback.ONESHOT, "anchor": Vector2(90.0, 134.0),
+	},
+	"sleep_tail_adjust": {
+		"frames": 33, "fps": 12.0, "art_scale": 1.0,
+		"playback": Playback.ONESHOT, "anchor": Vector2(91.0, 130.0),
 	},
 	# Sitting idle: a tail sweep with a blink in it. Despite the folder name it is not a
 	# stand-to-sit transition — the fox is already seated in frame 1 and still seated in

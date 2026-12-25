@@ -226,16 +226,6 @@
         "Pendulum Clock": {
           "mount": "wall",
           "category": "comfort"
-        },
-        "Lavender Pot": {
-          "category": "plant"
-        },
-        "Sunflower Pot": {
-          "category": "plant"
-        },
-        "Hanging Pothos": {
-          "mount": "wall",
-          "category": "plant"
         }
       }
     },
@@ -256,6 +246,134 @@
       "pieces": {
         "Golden Pothos": {
           "mount": "wall"
+        }
+      }
+    },
+    {
+      "id": "plants_2026_12_25",
+      "src": "assets/den_items/static_src/plants_2026_12_25",
+      "src_in_repo": true,
+      "extensions": [
+        "png"
+      ],
+      "out": "assets/den_items/static/plants_2026_12_25",
+      "scale": 1.0,
+      "resample": "box",
+      "colours": 64,
+      "mount": "floor",
+      "category": "plant",
+      "_note": "Art forge pieces kept in the 2026-12-25 review, cut from the full-size frame by tools/greenscreen_cut.py (the untouched frames are in static_src/green_originals_2026_12_25). Clean up the PNG in this folder and re-run the import; each scale is den pixels / source pixels. Sunflower, lavender and pothos replace the 2026-12-09 cuts, which had lost leaves to the green screen.",
+      "pieces": {
+        "ZZ Plant": {
+          "scale": 0.11982
+        },
+        "Peace Lily": {
+          "scale": 0.11682
+        },
+        "Rubber Plant": {
+          "scale": 0.12792
+        },
+        "Bird of Paradise": {
+          "scale": 0.13477
+        },
+        "Chinese Money Plant": {
+          "scale": 0.10767
+        },
+        "Olive Tree": {
+          "scale": 0.14505
+        },
+        "Bonsai": {
+          "scale": 0.15748
+        },
+        "Sunflower Pot": {
+          "scale": 0.15873
+        },
+        "Lavender Pot": {
+          "scale": 0.11024
+        },
+        "Hanging Pothos": {
+          "scale": 0.10858,
+          "mount": "wall"
+        }
+      }
+    },
+    {
+      "id": "rugs_2026_12_25",
+      "src": "assets/den_items/static_src/rugs_2026_12_25",
+      "src_in_repo": true,
+      "extensions": [
+        "png"
+      ],
+      "out": "assets/den_items/static/rugs_2026_12_25",
+      "scale": 1.0,
+      "resample": "box",
+      "colours": 64,
+      "mount": "floor",
+      "category": "furniture",
+      "flat": true,
+      "_note": "Art forge pieces kept in the 2026-12-25 review, cut from the full-size frame by tools/greenscreen_cut.py (the untouched frames are in static_src/green_originals_2026_12_25). Clean up the PNG in this folder and re-run the import; each scale is den pixels / source pixels.",
+      "pieces": {
+        "Cream Botanical Rug": {
+          "scale": 0.12822
+        },
+        "Cream Floral Rug": {
+          "scale": 0.12993
+        },
+        "Kilim Stripes Rug": {
+          "scale": 0.13118
+        },
+        "Moroccan Border Rug": {
+          "scale": 0.13533
+        },
+        "Moroccan Diamond Rug": {
+          "scale": 0.12924
+        },
+        "Plum Moth Rug": {
+          "scale": 0.12822
+        },
+        "Plum Vine Rug": {
+          "scale": 0.12629
+        },
+        "Round Jute Rug": {
+          "scale": 0.16522
+        },
+        "Sage Checker Rug": {
+          "scale": 0.13312
+        }
+      }
+    },
+    {
+      "id": "wall_2026_12_25",
+      "src": "assets/den_items/static_src/wall_2026_12_25",
+      "src_in_repo": true,
+      "extensions": [
+        "png"
+      ],
+      "out": "assets/den_items/static/wall_2026_12_25",
+      "scale": 1.0,
+      "resample": "box",
+      "colours": 64,
+      "mount": "wall",
+      "category": "furniture",
+      "_note": "Art forge pieces kept in the 2026-12-25 review, cut from the full-size frame by tools/greenscreen_cut.py (the untouched frames are in static_src/green_originals_2026_12_25). Clean up the PNG in this folder and re-run the import; each scale is den pixels / source pixels.",
+      "pieces": {
+        "Plank Shelf": {
+          "scale": 0.13206
+        },
+        "Scalloped Shelf": {
+          "scale": 0.13043
+        },
+        "Walnut Shelf": {
+          "scale": 0.13514
+        },
+        "Lantern Wall Lamp": {
+          "scale": 0.14925
+        },
+        "Tulip Wall Lamp": {
+          "scale": 0.15184
+        },
+        "Moon Wall Lamp": {
+          "scale": 0.16408
         }
       }
     }

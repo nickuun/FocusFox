@@ -229,7 +229,9 @@ func refresh(focus_seconds: float, allow_reveal: bool) -> void:
 	var focus_min := int(focus_seconds / 60.0)
 	for item in ITEMS:
 		var id: String = item["id"]
-		if focus_min < int(item["unlock_min"]):
+		# Once home, always home: adding finds to the catalog re-times the ladder, and a
+		# find the player already has mustn't vanish because its rung moved later.
+		if focus_min < int(item["unlock_min"]) and not bool(_earned.get(id, false)):
 			continue
 		if not DenCatalog.has_art(item):
 			continue  # promised by the journal, but there's no sprite to place yet

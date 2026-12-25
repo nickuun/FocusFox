@@ -53,6 +53,24 @@ WINDOWS = {
     "planter_window": "Pretty Plant Window",
     "stained_glass_window": "Stained Glass Window",
     "bay_window_seat": "Window Seat Window",
+    # Art forge windows, kept 2026-12-25. Front views only so far: the side walls show the
+    # front until an _Angle.png is added beside it (then add its keys to den_catalog.gd).
+    "porthole_window": "Round Porthole Window",
+    "gothic_dormer_window": "Gothic Dormer Window",
+    "triangle_dormer_window": "Triangle Dormer Window",
+    "shoji_window": "Shoji Window",
+    "victorian_sash_window": "Victorian Sash Window",
+}
+
+# Height in the den for windows that aren't on Kayleigh's 1728x2304 canvas, where SCALE
+# would be wrong. (id, view) -> pixels.
+HEIGHTS = {
+    ("porthole_window", "Front"): 108,
+    ("gothic_dormer_window", "Front"): 138,
+    ("triangle_dormer_window", "Front"): 92,
+    ("shoji_window", "Front"): 136,
+    ("victorian_sash_window", "Front"): 160,
+    ("stained_glass_window", "Angle"): 175,
 }
 
 
@@ -76,10 +94,10 @@ def glass_mask(alpha: np.ndarray) -> np.ndarray:
     return glass | np.isin(labels, holes)
 
 
-def shrink(art: Image.Image, glass: np.ndarray, box: tuple) -> tuple[Image.Image, Image.Image | None]:
+def shrink(art: Image.Image, glass: np.ndarray, box: tuple, scale: float = SCALE) -> tuple[Image.Image, Image.Image | None]:
     """Crop to the drawing, scale, harden every edge but the glass."""
     art = art.crop(box)
-    size = (max(1, round(art.width * SCALE)), max(1, round(art.height * SCALE)))
+    size = (max(1, round(art.width * scale)), max(1, round(art.height * scale)))
     small = art.resize(size, Image.BOX)  # Pillow premultiplies RGBA, so no dark fringe
     a = np.asarray(small).copy()
     if glass.any():
@@ -116,11 +134,16 @@ def main() -> None:
         old.unlink()
     for wid, name in WINDOWS.items():
         for view, suffix in (("Front", ""), ("Angle", "_edge")):
+            if not (SRC / f"{name}_{view}.png").exists():
+                print(f"  {wid}{suffix}: no {view} drawing yet")
+                continue
             art = Image.open(SRC / f"{name}_{view}.png").convert("RGBA")
             alpha = np.asarray(art)[..., 3]
             glass = glass_mask(alpha)
             box = Image.fromarray(((alpha >= 128) | glass).astype(np.uint8) * 255).getbbox()
-            small, mask = shrink(art, glass, box)
+            height = HEIGHTS.get((wid, view))
+            scale = height / (box[3] - box[1]) if height else SCALE
+            small, mask = shrink(art, glass, box, scale)
             small.save(OUT / f"{wid}{suffix}.png")
             if mask is not None:
                 mask.save(OUT / f"{wid}{suffix}_glass.png")

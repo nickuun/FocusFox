@@ -32,6 +32,10 @@ const WALLS := [
 	{"id": "tropical", "label": "Tropical", "texture": "res://assets/background/room/walls/tropical.webp"},
 	{"id": "white", "label": "White", "texture": "res://assets/background/room/walls/white.webp"},
 	{"id": "mandala", "label": "Mandala", "texture": "res://assets/background/room/walls/mandala.webp"},
+	{"id": "autumn_leaves", "label": "Autumn Leaves", "texture": "res://assets/background/room/walls/autumn_leaves.webp"},
+	{"id": "cloud_sky", "label": "Cloudy Sky", "texture": "res://assets/background/room/walls/cloud_sky.webp"},
+	{"id": "ivy", "label": "Ivy & Eucalyptus", "texture": "res://assets/background/room/walls/ivy.webp"},
+	{"id": "retro_seventies", "label": "Retro Seventies", "texture": "res://assets/background/room/walls/retro_seventies.webp"},
 ]
 
 const FLOORS := [
@@ -41,6 +45,9 @@ const FLOORS := [
 	{"id": "planks_oak", "label": "Oak Planks", "texture": "res://assets/background/room/floors/planks_oak.webp"},
 	{"id": "planks_dark", "label": "Dark Planks", "texture": "res://assets/background/room/floors/planks_dark.webp"},
 	{"id": "planks_black", "label": "Black Planks", "texture": "res://assets/background/room/floors/planks_black.webp"},
+	{"id": "herringbone", "label": "Herringbone Oak", "texture": "res://assets/background/room/floors/herringbone.webp"},
+	{"id": "chevron_walnut", "label": "Chevron Walnut", "texture": "res://assets/background/room/floors/chevron_walnut.webp"},
+	{"id": "whitewashed", "label": "Whitewashed Boards", "texture": "res://assets/background/room/floors/whitewashed.webp"},
 	{"id": "black_carpet", "label": "Black Carpet", "texture": "res://assets/background/room/floors/black_carpet.webp"},
 	{"id": "black_shag", "label": "Black Shag", "texture": "res://assets/background/room/floors/black_shag.webp"},
 	{"id": "black_shag_2", "label": "Black Shag 2", "texture": "res://assets/background/room/floors/black_shag_2.webp"},

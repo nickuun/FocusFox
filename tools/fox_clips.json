@@ -415,6 +415,34 @@
         "A generated gallop loop, kept as a ready spare: the game keeps Kayleigh's run.",
         "Generated 2026-12-09 from your idle, sit and sleep frames and kept in review; exactly the idle's six colours at its size. Starts (and, for the moments, ends) on idle frame 1."
       ]
+    },
+    {
+      "name": "sleep_ear_flick",
+      "src": "assets/fox/animations/v2/sleep_ear_flick/source",
+      "src_in_repo": true,
+      "scale": 1.0,
+      "out": "assets/fox/animations/v2/sleep_ear_flick",
+      "planted": true,
+      "loops": false,
+      "pack_group": "generated",
+      "cleanup": [
+        "One ear flicks while asleep; a special from the sleep loop.",
+        "Generated 2026-12-10 from your sleep frame 1, which it starts and ends on; same colours and size."
+      ]
+    },
+    {
+      "name": "sleep_tail_adjust",
+      "src": "assets/fox/animations/v2/sleep_tail_adjust/source",
+      "src_in_repo": true,
+      "scale": 1.0,
+      "out": "assets/fox/animations/v2/sleep_tail_adjust",
+      "planted": false,
+      "loops": false,
+      "pack_group": "generated",
+      "cleanup": [
+        "The tail lifts over the nose and settles back; a special from the sleep loop.",
+        "Generated 2026-12-10 from your sleep frame 1, which it starts and ends on; same colours and size."
+      ]
     }
   ]
 }

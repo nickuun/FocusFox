@@ -11,12 +11,28 @@
     {
       "id": "golden_pothos",
       "src": "assets/den_items/plants_drafts/Animated Plants/Golden Pothos_Animated.gif",
-      "matte": {"colour": [249, 251, 249], "threshold": 14, "hole_min": 40},
+      "matte": {
+        "colour": [
+          249,
+          251,
+          249
+        ],
+        "threshold": 14,
+        "hole_min": 40
+      },
       "height": 113,
       "colours": 64,
       "fps": 10.0,
       "loop": "pingpong",
       "_note": "Kayleigh's 2026-12-22 GIF on off-white (the _Checker one has a checkerboard painted in and can't be keyed). Its last frame doesn't meet its first, so it ping-pongs."
+    },
+    {
+      "id": "fiddle_leaf_fig",
+      "src": "assets/den_items/static_src/animated/fiddle_leaf_fig",
+      "height": 107,
+      "colours": 64,
+      "fps": 10.0,
+      "_note": "Art forge sway kept 2026-12-25, start and end on Kayleigh's still, cut by greenscreen_cut.py. Its 33rd frame repeated the first and is left out, so it loops straight."
     }
   ]
 }
