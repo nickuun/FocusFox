@@ -73,7 +73,7 @@ viewport; panning is what there is to see in it.
 
 ## The room, measured
 
-`assets/main_menu/backgrounds/wide-background.png` — 3904 × 1088, RGBA, fully opaque,
+`assets/background/backgrounds/wide-background.png` — 3904 × 1088, RGBA, fully opaque,
 lossless import.
 
 **It's authored at 2× design scale.** At `scale = 0.5` it becomes **1952 × 544** design

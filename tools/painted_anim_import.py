@@ -23,7 +23,7 @@ What it does per find, in order:
   6. "loop": "pingpong" plays it forward then back. A generated sway rarely ends where it
      started, and a forward-only loop then snaps once a cycle; a sway reversed is still a
      sway, and the seam disappears.
-  7. Writes 001.png ... and frames.json into assets/main_menu/environment/animated/<id>/,
+  7. Writes 001.png ... and frames.json into assets/den_items/animated/<id>/,
      which AnimatedProp loads. That folder is output: re-run rather than hand-edit.
 """
 from __future__ import annotations
@@ -42,7 +42,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 from den_static_import import key_out_matte, box_resize  # noqa: E402
 
-OUT_DIR = ROOT / "assets/main_menu/environment/animated"
+OUT_DIR = ROOT / "assets/den_items/animated"
 
 
 def natural_key(path: Path):

@@ -7,9 +7,9 @@ an ANGLE view for the side walls, drawn for the left wall (near edge on the left
 right wall uses the angle view mirrored, so one drawing covers both corners. The den
 swaps between them as the window is dragged (den.gd, _apply_window_view).
 
-Deliveries: assets/main_menu/Windows/<Name>_Front.png and <Name>_Angle.png, painted on a
+Deliveries: assets/background/Windows/<Name>_Front.png and <Name>_Angle.png, painted on a
 1728x2304 transparent canvas, behind a .gdignore. Output, regenerated every run, in
-assets/main_menu/environment/static/windows_2026_12_22/:
+assets/den_items/static/windows_2026_12_22/:
 
     <id>.png              front view, base-anchored like every find
     <id>_edge.png         angle view
@@ -40,8 +40,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 from den_static_import import _components  # noqa: E402
 
-SRC = ROOT / "assets/main_menu/Windows"
-OUT = ROOT / "assets/main_menu/environment/static/windows_2026_12_22"
+SRC = ROOT / "assets/background/Windows"
+OUT = ROOT / "assets/den_items/static/windows_2026_12_22"
 SCALE = 0.08
 GLASS_LO, GLASS_HI = 6, 215
 PANE_MIN = 4000  # source pixels; a pane is thousands, an antialiased edge run is not

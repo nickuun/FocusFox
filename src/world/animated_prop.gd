@@ -2,7 +2,7 @@ extends AnimatedSprite2D
 class_name AnimatedProp
 
 ## A den find that moves: Kayleigh's fireplaces and plants, each a folder of numbered
-## frames under assets/main_menu/environment/animated/.
+## frames under assets/den_items/animated/.
 ##
 ## The animated twin of throwable_prop.gd. Both are the same prop to the player — you
 ## pick it up, fling it, it settles — and both run that behaviour out of prop_motion.gd
@@ -21,7 +21,7 @@ class_name AnimatedProp
 ## says which folder becomes which find and tools/den_import.py crops, halves and
 ## renumbers them. Change a size or a frame count there and re-run — editing these PNGs
 ## by hand means the next import silently throws the edit away.
-const DIR := "res://assets/main_menu/environment/animated/"
+const DIR := "res://assets/den_items/animated/"
 
 ## AnimatedSprite2D needs *some* animation name, and "default" is the one SpriteFrames
 ## ships with and that we drop.

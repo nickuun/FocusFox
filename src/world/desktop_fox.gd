@@ -2,10 +2,10 @@ extends Node
 class_name DesktopFox
 
 const FOX_SCENE: PackedScene = preload("res://src/planetoid/planetoid.tscn")
-# The break-time toy: a ball of yarn (assets/extras/balls/src/yarn-ball.aseprite). The PNG is
+# The break-time toy: a ball of yarn (assets/den_items/balls/src/yarn-ball.aseprite). The PNG is
 # padded so the round part sits dead centre, with the loose strand trailing off to the right;
 # BALL_SPRITE_PX is that round part's diameter, which is all the physics sees.
-const BALL_TEXTURE: Texture2D = preload("res://assets/extras/balls/yarn-ball.png")
+const BALL_TEXTURE: Texture2D = preload("res://assets/den_items/balls/yarn-ball.png")
 const BALL_SPRITE_PX := 22.0
 
 @export var fox_window_size := Vector2i(320, 320)

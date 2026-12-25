@@ -22,7 +22,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 SS = 8  # supersample factor; drawn at SS and downsampled
 
-OUT_PATH = "assets/main_menu/environment/find-shadow.png"
+OUT_PATH = "assets/den_items/find-shadow.png"
 
 # Sized for the narrowest find (the 34px clock) and scaled up from there, so the common
 # case scales down. Scaling a blurred gradient up is where softness turns to mush.

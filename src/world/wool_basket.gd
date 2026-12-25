@@ -9,12 +9,12 @@ signal contents_changed
 
 const COLOURS := ["white", "blue", "red", "green"]
 const WOOL := [
-	preload("res://assets/main_menu/environment/wool/white-wool.png"),
-	preload("res://assets/main_menu/environment/wool/blue-wool.png"),
-	preload("res://assets/main_menu/environment/wool/red-wool.png"),
-	preload("res://assets/main_menu/environment/wool/green-wool.png"),
+	preload("res://assets/den_items/wool/white-wool.png"),
+	preload("res://assets/den_items/wool/blue-wool.png"),
+	preload("res://assets/den_items/wool/red-wool.png"),
+	preload("res://assets/den_items/wool/green-wool.png"),
 ]
-const FRONT := preload("res://assets/main_menu/environment/wool/basket-front.png")
+const FRONT := preload("res://assets/den_items/wool/basket-front.png")
 const SLOTS := [Vector2(-18, -37), Vector2(6, -40), Vector2(-7, -25), Vector2(23, -27)]
 const LOOSE_Z := 12 # Den's floor props are at 10; loose wool sits above them.
 

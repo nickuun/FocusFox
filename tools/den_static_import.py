@@ -6,7 +6,7 @@ the paintings and the punk posters, and whatever still sets come next.
 
 Same arrangement as the others. The delivery lives outside the repo and is never
 touched, tools/den_statics.json says which folder becomes which set, and everything
-under assets/main_menu/environment/static/ is output the next run overwrites.
+under assets/den_items/static/ is output the next run overwrites.
 
 What it does per set:
 

@@ -24,7 +24,7 @@ What it does:
      default wall. The shelf check is by eye, on purpose: matching a shelf against a
      busy wallpaper by computer is unreliable, and a person spots it in a second.
 
-The deliveries sit in assets/main_menu/backgrounds/ and assets/main_menu/Floors/, each
+The deliveries sit in assets/background/backgrounds/ and assets/background/Floors/, each
 with a .gdignore so Godot doesn't import 40-odd full-size images into the build. The
 game only loads what this writes.
 """

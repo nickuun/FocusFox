@@ -3,7 +3,7 @@
   "Which delivered frame folders become which den find. Run with:",
   "  python tools/den_import.py --manifest tools/den_items.json",
   "",
-  "Everything under assets/main_menu/environment/animated/ is OUTPUT, not source.",
+  "Everything under assets/den_items/animated/ is OUTPUT, not source.",
   "The delivery in src_root is never modified. Same arrangement as the fox --",
   "see tools/fox_clips.json and the header of tools/den_import.py.",
   "",
@@ -29,7 +29,7 @@
   {
    "id": "fireplace",
    "_note": "Ten fireplace designs. Each becomes its own find; the grouping here is only so they share one folder and one scale.",
-   "out": "assets/main_menu/environment/animated/fireplace",
+   "out": "assets/den_items/animated/fireplace",
    "scale": 0.5,
    "fps": 12.0,
    "variants": [
@@ -80,7 +80,7 @@
   {
    "id": "hanging_plant",
    "_note": "Hangs rather than stands -- the first animated wall find. Imported at full size, unlike everything else here: it was delivered much smaller than the fireplaces (87x101 against ~320x250), so the half that right-sized them left this reading as a sprig. At 1.0 it lands at 87x101 -- still small next to a 150px bookshelf, which is what a hanging plant should be -- and the pixels are the artist's own, untouched.",
-   "out": "assets/main_menu/environment/animated/hanging_plant",
+   "out": "assets/den_items/animated/hanging_plant",
    "src": "Hanging Plant 01",
    "scale": 1.0,
    "fps": 8.0
@@ -88,7 +88,7 @@
   {
    "id": "fiddle_plant",
    "_note": "Floor-standing potted fig.",
-   "out": "assets/main_menu/environment/animated/fiddle_plant",
+   "out": "assets/den_items/animated/fiddle_plant",
    "src": "Plant 02",
    "scale": 0.5,
    "fps": 8.0
@@ -96,9 +96,9 @@
   {
    "id": "lava_lamp",
    "_note": "Generated 2026-12-09 and kept in review: 17 frames already den-sized on the den's furniture palette, so scale 1. src_in_repo: the frames are committed under static_src/animated.",
-   "src": "assets/main_menu/environment/static_src/animated/lava_lamp",
+   "src": "assets/den_items/static_src/animated/lava_lamp",
    "src_in_repo": true,
-   "out": "assets/main_menu/environment/animated/lava_lamp",
+   "out": "assets/den_items/animated/lava_lamp",
    "scale": 1.0,
    "fps": 16.0
   }

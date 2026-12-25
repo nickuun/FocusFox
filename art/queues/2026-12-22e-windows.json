@@ -9,7 +9,7 @@
    "name": "w01-round-porthole-front",
    "kind": "edit",
    "category": "prop",
-   "image": "assets/main_menu/Windows/Classic Arched Window_Front.png",
+   "image": "assets/background/Windows/Classic Arched Window_Front.png",
    "prompt": "Same painterly pixel art style, outline and lighting as the window in the image, seen straight on from the front. Replace it with a round porthole-style window: a thick circular honey-wood frame with four panes divided by a cross, and a small wooden sill. The glass panes are flat solid chroma green so the sky can show through. One single isolated window, the whole window visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
    "seeds": [
     1,
@@ -22,7 +22,7 @@
    "name": "w02-cottage-shutters-front",
    "kind": "edit",
    "category": "prop",
-   "image": "assets/main_menu/Windows/Pretty Plant Window_Front.png",
+   "image": "assets/background/Windows/Pretty Plant Window_Front.png",
    "prompt": "Same painterly pixel art style, outline and lighting as the window in the image, seen straight on from the front. Replace it with a cottage window with two open sage green wooden shutters either side, a white frame with six small panes and a little window box of lavender. The glass panes are flat solid chroma green so the sky can show through. One single isolated window, the whole window visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
    "seeds": [
     1,
@@ -35,7 +35,7 @@
    "name": "w03-attic-dormer-front",
    "kind": "edit",
    "category": "prop",
-   "image": "assets/main_menu/Windows/Classic Arched Window_Front.png",
+   "image": "assets/background/Windows/Classic Arched Window_Front.png",
    "prompt": "Same painterly pixel art style, outline and lighting as the window in the image, seen straight on from the front. Replace it with a small triangular attic gable window: a pointed peak frame in dark wood with diamond-shaped panes. The glass panes are flat solid chroma green so the sky can show through. One single isolated window, the whole window visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
    "seeds": [
     1,
@@ -48,7 +48,7 @@
    "name": "w04-art-deco-front",
    "kind": "edit",
    "category": "prop",
-   "image": "assets/main_menu/Windows/Modern Window_Front.png",
+   "image": "assets/background/Windows/Modern Window_Front.png",
    "prompt": "Same painterly pixel art style, outline and lighting as the window in the image, seen straight on from the front. Replace it with an art deco window: a tall black and brass frame with a sunburst fan of panes across the top and narrow vertical panes below. The glass panes are flat solid chroma green so the sky can show through. One single isolated window, the whole window visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
    "seeds": [
     1,
@@ -61,7 +61,7 @@
    "name": "w05-shoji-front",
    "kind": "edit",
    "category": "prop",
-   "image": "assets/main_menu/Windows/Modern Window_Front.png",
+   "image": "assets/background/Windows/Modern Window_Front.png",
    "prompt": "Same painterly pixel art style, outline and lighting as the window in the image, seen straight on from the front. Replace it with a Japanese-style window: a light pale wood grid frame with many small square panes and a low wooden sill. The glass panes are flat solid chroma green so the sky can show through. One single isolated window, the whole window visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
    "seeds": [
     1,
@@ -74,7 +74,7 @@
    "name": "w06-victorian-sash-front",
    "kind": "edit",
    "category": "prop",
-   "image": "assets/main_menu/Windows/Classic Arched Window_Front.png",
+   "image": "assets/background/Windows/Classic Arched Window_Front.png",
    "prompt": "Same painterly pixel art style, outline and lighting as the window in the image, seen straight on from the front. Replace it with a tall Victorian double sash window: white painted frame, two-over-two panes, decorative carved cornice on top and a deep sill. The glass panes are flat solid chroma green so the sky can show through. One single isolated window, the whole window visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
    "seeds": [
     1,
@@ -89,7 +89,7 @@
    "category": "prop",
    "image": "@w01-round-porthole-front",
    "ref": [
-    "assets/main_menu/Windows/Modern Window_Angle.png"
+    "assets/background/Windows/Modern Window_Angle.png"
    ],
    "prompt": "Redraw the window from the first image seen at an angle, hung on a left side wall that recedes to the right, exactly like the angled window in the second image: the left edge nearer and taller, the right edge further away and shorter, the frame depth and the sill showing in perspective. Same window design, colours and style. The glass panes are flat solid chroma green so the sky can show through. One single isolated window, the whole window visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
    "seeds": [
@@ -105,7 +105,7 @@
    "category": "prop",
    "image": "@w02-cottage-shutters-front",
    "ref": [
-    "assets/main_menu/Windows/Modern Window_Angle.png"
+    "assets/background/Windows/Modern Window_Angle.png"
    ],
    "prompt": "Redraw the window from the first image seen at an angle, hung on a left side wall that recedes to the right, exactly like the angled window in the second image: the left edge nearer and taller, the right edge further away and shorter, the frame depth and the sill showing in perspective. Same window design, colours and style. The glass panes are flat solid chroma green so the sky can show through. One single isolated window, the whole window visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
    "seeds": [
@@ -121,7 +121,7 @@
    "category": "prop",
    "image": "@w03-attic-dormer-front",
    "ref": [
-    "assets/main_menu/Windows/Modern Window_Angle.png"
+    "assets/background/Windows/Modern Window_Angle.png"
    ],
    "prompt": "Redraw the window from the first image seen at an angle, hung on a left side wall that recedes to the right, exactly like the angled window in the second image: the left edge nearer and taller, the right edge further away and shorter, the frame depth and the sill showing in perspective. Same window design, colours and style. The glass panes are flat solid chroma green so the sky can show through. One single isolated window, the whole window visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
    "seeds": [
@@ -137,7 +137,7 @@
    "category": "prop",
    "image": "@w04-art-deco-front",
    "ref": [
-    "assets/main_menu/Windows/Modern Window_Angle.png"
+    "assets/background/Windows/Modern Window_Angle.png"
    ],
    "prompt": "Redraw the window from the first image seen at an angle, hung on a left side wall that recedes to the right, exactly like the angled window in the second image: the left edge nearer and taller, the right edge further away and shorter, the frame depth and the sill showing in perspective. Same window design, colours and style. The glass panes are flat solid chroma green so the sky can show through. One single isolated window, the whole window visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
    "seeds": [
@@ -153,7 +153,7 @@
    "category": "prop",
    "image": "@w05-shoji-front",
    "ref": [
-    "assets/main_menu/Windows/Modern Window_Angle.png"
+    "assets/background/Windows/Modern Window_Angle.png"
    ],
    "prompt": "Redraw the window from the first image seen at an angle, hung on a left side wall that recedes to the right, exactly like the angled window in the second image: the left edge nearer and taller, the right edge further away and shorter, the frame depth and the sill showing in perspective. Same window design, colours and style. The glass panes are flat solid chroma green so the sky can show through. One single isolated window, the whole window visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
    "seeds": [
@@ -169,7 +169,7 @@
    "category": "prop",
    "image": "@w06-victorian-sash-front",
    "ref": [
-    "assets/main_menu/Windows/Modern Window_Angle.png"
+    "assets/background/Windows/Modern Window_Angle.png"
    ],
    "prompt": "Redraw the window from the first image seen at an angle, hung on a left side wall that recedes to the right, exactly like the angled window in the second image: the left edge nearer and taller, the right edge further away and shorter, the frame depth and the sill showing in perspective. Same window design, colours and style. The glass panes are flat solid chroma green so the sky can show through. One single isolated window, the whole window visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
    "seeds": [
@@ -183,9 +183,9 @@
    "name": "w00-stained-glass-angle",
    "kind": "edit",
    "category": "prop",
-   "image": "assets/main_menu/Windows/Stained Glass Window_Front.png",
+   "image": "assets/background/Windows/Stained Glass Window_Front.png",
    "ref": [
-    "assets/main_menu/Windows/Classic Arched Window_Angle.png"
+    "assets/background/Windows/Classic Arched Window_Angle.png"
    ],
    "prompt": "Redraw the window from the first image seen at an angle, hung on a left side wall that recedes to the right, exactly like the angled window in the second image: the left edge nearer and taller, the right edge further away and shorter, the frame depth and the sill showing in perspective. Same window design, colours and style. Keep the stained glass exactly as it is. One single isolated window, the whole window visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
    "seeds": [

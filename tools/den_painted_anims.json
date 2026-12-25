@@ -3,14 +3,14 @@
     "Painted animations -> animated den finds. Run with:",
     "  python tools/painted_anim_import.py --manifest tools/den_painted_anims.json",
     "Sources stay as delivered (behind a .gdignore); the output under",
-    "assets/main_menu/environment/animated/<id>/ is regenerated each run.",
+    "assets/den_items/animated/<id>/ is regenerated each run.",
     "height matches the find's still in static/plants_2026_12_22, so swapping a still",
     "for its animation doesn't change its size in the room."
   ],
   "finds": [
     {
       "id": "golden_pothos",
-      "src": "assets/main_menu/Plants/Animated Plants/Golden Pothos_Animated.gif",
+      "src": "assets/den_items/plants_drafts/Animated Plants/Golden Pothos_Animated.gif",
       "matte": {"colour": [249, 251, 249], "threshold": 14, "hole_min": 40},
       "height": 113,
       "colours": 64,

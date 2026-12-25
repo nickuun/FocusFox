@@ -1,30 +1,30 @@
 {
-  "name": "aloe",
+  "name": "snake_plant",
   "scale": 1.0,
-  "source": "assets\\main_menu\\environment\\plants_src\\aloe\\parts",
+  "source": "assets\\den_items\\plants_src\\snake_plant\\parts",
   "pot_size": [
-    44,
-    28
+    34,
+    34
   ],
   "parts": [
     {
       "file": "00.png",
       "at": [
         7,
-        41
+        48
       ],
       "source": "Leaf 1.png",
       "offset": [
-        -13,
-        -14
+        -6,
+        -41
       ],
       "pivot": [
-        28,
-        14
+        20,
+        41
       ],
       "size": [
-        29,
-        16
+        21,
+        43
       ],
       "pot": false,
       "match_error": 0.0
@@ -32,21 +32,21 @@
     {
       "file": "01.png",
       "at": [
-        47,
-        39
+        32,
+        52
       ],
       "source": "Leaf 2.png",
       "offset": [
-        27,
-        -16
+        19,
+        -37
       ],
       "pivot": [
         0,
-        16
+        37
       ],
       "size": [
-        30,
-        18
+        21,
+        39
       ],
       "pot": false,
       "match_error": 0.0
@@ -54,21 +54,21 @@
     {
       "file": "02.png",
       "at": [
-        14,
-        19
+        11,
+        20
       ],
       "source": "Leaf 3.png",
       "offset": [
-        -6,
-        -36
+        -2,
+        -69
       ],
       "pivot": [
-        25,
-        36
+        15,
+        69
       ],
       "size": [
-        26,
-        38
+        17,
+        71
       ],
       "pot": false,
       "match_error": 0.0
@@ -76,21 +76,21 @@
     {
       "file": "03.png",
       "at": [
-        43,
-        17
+        33,
+        26
       ],
       "source": "Leaf 4.png",
       "offset": [
-        23,
-        -38
+        20,
+        -63
       ],
       "pivot": [
         1,
-        38
+        64
       ],
       "size": [
-        26,
-        40
+        18,
+        65
       ],
       "pot": false,
       "match_error": 0.0
@@ -98,21 +98,21 @@
     {
       "file": "04.png",
       "at": [
-        30,
-        8
+        19,
+        5
       ],
       "source": "Leaf 5.png",
       "offset": [
-        10,
-        -47
+        6,
+        -84
       ],
       "pivot": [
         11,
-        48
+        85
       ],
       "size": [
-        15,
-        49
+        14,
+        86
       ],
       "pot": false,
       "match_error": 0.0
@@ -120,21 +120,21 @@
     {
       "file": "05.png",
       "at": [
-        40,
-        9
+        28,
+        11
       ],
       "source": "Leaf 6.png",
       "offset": [
-        20,
-        -46
+        15,
+        -78
       ],
       "pivot": [
         2,
-        47
+        79
       ],
       "size": [
-        15,
-        48
+        14,
+        80
       ],
       "pot": false,
       "match_error": 0.0
@@ -142,30 +142,8 @@
     {
       "file": "06.png",
       "at": [
-        36,
-        21
-      ],
-      "source": "Leaf 7.png",
-      "offset": [
-        16,
-        -34
-      ],
-      "pivot": [
-        6,
-        35
-      ],
-      "size": [
-        11,
-        36
-      ],
-      "pot": false,
-      "match_error": 0.0
-    },
-    {
-      "file": "07.png",
-      "at": [
-        20,
-        55
+        13,
+        89
       ],
       "source": "Pot.png",
       "offset": [
@@ -177,8 +155,8 @@
         0
       ],
       "size": [
-        44,
-        28
+        34,
+        34
       ],
       "pot": true,
       "match_error": 0.0

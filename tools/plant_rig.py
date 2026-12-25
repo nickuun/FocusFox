@@ -55,7 +55,7 @@ arbitrarily. Nothing here detects that; check the rebuild.
     python tools/plant_rig.py --src "C:/path/to/Plant 06 Sprites" --name plant_06
     python tools/plant_rig.py --src ... --name plant_06 --scale 0.5 --dry-run
 
-Writes assets/main_menu/environment/plants/<name>/ and a rebuild preview to
+Writes assets/den_items/plants/<name>/ and a rebuild preview to
 build/plant_rigs/<name>.png — check that against the artist's reference before shipping.
 
 Needs Pillow and numpy.
@@ -206,7 +206,7 @@ def build(src: Path, name: str, scale: float, root: Path, dry_run: bool) -> None
     pot_h, pot_w = pot_opaque.shape
     soil = np.array([pot_x + pot_w * 0.5, pot_y + pot_h * SOIL_DEPTH])
 
-    out_dir = root / "assets/main_menu/environment/plants" / name
+    out_dir = root / "assets/den_items/plants" / name
     entries = []
     rebuilt = Image.new("RGBA", Image.open(reference_path).size, (0, 0, 0, 0))
 

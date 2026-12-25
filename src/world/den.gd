@@ -16,7 +16,7 @@ class_name Den
 
 const THROWABLE := preload("res://src/world/throwable_prop.gd")
 const FONT := preload("res://assets/not_sprites/pixel_operator/PixelOperator.ttf")
-const SHADOW := preload("res://assets/main_menu/environment/find-shadow.png")
+const SHADOW := preload("res://assets/den_items/find-shadow.png")
 const PATH := "user://focus_fox_den.cfg"
 
 ## Bumped when a saved position means something different than it used to, so _load

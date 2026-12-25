@@ -2,7 +2,7 @@
 
 The sibling of tools/fox_import.py, and the same arrangement: the delivery lives
 outside the repo and is never touched, tools/den_items.json says which folder becomes
-which find, and everything under assets/main_menu/environment/animated/ is output that
+which find, and everything under assets/den_items/animated/ is output that
 the next run overwrites. Edit the manifest and re-run; don't hand-edit the PNGs.
 
 What it does per find, in order:

@@ -74,8 +74,8 @@ in, but the forest would make a great wallpaper of its own if you paint it as on
 
 1. Paint it at **3904 × 1088** to the template.
 2. Save it as a JPEG (or PNG) in the same folder as the others:
-   - wallpapers: `assets/main_menu/backgrounds/`
-   - floors: `assets/main_menu/Floors/`
+   - wallpapers: `assets/background/backgrounds/`
+   - floors: `assets/background/Floors/`
 3. Commit, push, and tell Nicholas. He adds it to the list and runs the import, which
    checks it and makes the game's copy.
 
@@ -96,7 +96,7 @@ about this yet; there'll be a proper note when it's time.
 
 - `tools/room_styles.json` lists every wall and floor (id, label, source file, or
   `skip` with a reason). `python tools/room_import.py --manifest tools/room_styles.json`
-  writes the game's copies to `assets/main_menu/room/{walls,floors}/` as WebP, the floor
+  writes the game's copies to `assets/background/room/{walls,floors}/` as WebP, the floor
   cut to the outline with transparency, and regenerates `src/world/room_catalog.gd`.
 - Review sheets land in `build/room_sheets/`: `walls_shelves.png` (check the shelves by
   eye: matching a shelf against a busy wallpaper by computer is unreliable),
