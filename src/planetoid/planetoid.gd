@@ -91,7 +91,6 @@ const STYLE_BODY_SCALE := {
 @export var pulse_seconds := 0.22
 
 @onready var _sprite: AnimatedSprite2D = $FoxSprite
-@onready var _collision_shape: CollisionShape2D = $CollisionShape2D
 
 signal oneshot_finished(anim: String)
 
@@ -452,23 +451,57 @@ func get_sprite_pixel_size() -> Vector2:
 	return base * _sprite.scale.abs()
 
 
-func get_pick_radius() -> float:
-	var scale_max := maxf(absf(global_scale.x), absf(global_scale.y))
+## How far the feet are below the body's origin, before the body's own scale.
+func get_feet_offset() -> float:
+	if _style == Style.DRAWN and _drawn_holder != null:
+		return _drawn_holder.position.y
+	return FOX_SPRITE_SIZE.y * 0.5 * _base_sprite_scale.y
+
+
+## The standing fox's drawn size, before the body's scale. Unlike get_sprite_pixel_size()
+## this leaves out the frame's empty margin and the clips that are bigger than the idle.
+func get_standing_size() -> Vector2:
+	return Vector2(214.0, 184.0) if _style == Style.DRAWN else Vector2(100.0, 75.0)
+
+
+## The shadow under the paws, before the body's scale: x is how far ahead of the origin its
+## middle is (the tail pulls the origin backwards), y is its width.
+func get_contact_shadow() -> Vector2:
+	return Vector2(19.0, 124.0) if _style == Style.DRAWN else Vector2(3.0, 70.0)
+
+
+func get_body_speed() -> float:
+	return _body_speed_multiplier
+
+
+## True on the first frames of the resting loop, the pose the walk cuts from best.
+func at_loop_start() -> bool:
 	if _style == Style.DRAWN and _fox_v2 != null:
-		# The collision circle is sized for the classic fox, which is much the smaller of
-		# the two; using it for the drawn one would leave most of the fox unclickable.
-		var drawn := get_sprite_pixel_size()
-		return maxf(drawn.x, drawn.y) * 0.5 * scale_max
+		return String(_fox_v2.animation) == _fox_v2.current_clip() and _fox_v2.frame <= 1
+	return _transient == "" and _sprite.frame == 0
 
-	if _collision_shape.shape is CircleShape2D:
-		return (_collision_shape.shape as CircleShape2D).radius * scale_max
 
-	var texture := _sprite.sprite_frames.get_frame_texture(_sprite.animation, _sprite.frame)
-	if texture != null:
-		var size := texture.get_size() * Vector2(absf(_sprite.global_scale.x), absf(_sprite.global_scale.y))
-		return maxf(size.x, size.y) * 0.5
-
-	return 64.0
+## Whether a global point is on the fox as drawn, give or take a few pixels.
+func hit_test(at: Vector2) -> bool:
+	var sprite := _drawing_node() as AnimatedSprite2D
+	if sprite == null or sprite.sprite_frames == null:
+		return false
+	var texture := sprite.sprite_frames.get_frame_texture(sprite.animation, sprite.frame)
+	var image := texture.get_image() if texture != null else null
+	if image == null:
+		return false
+	if image.is_compressed():
+		image.decompress()
+	var size := image.get_size()
+	var pixel := sprite.to_local(at) - sprite.offset
+	if sprite.centered:
+		pixel += Vector2(size) * 0.5
+	if sprite.flip_h:
+		pixel.x = size.x - pixel.x
+	var slack := 6 if _style == Style.DRAWN else 1
+	var near := Rect2i(Vector2i(pixel.floor()) - Vector2i.ONE * slack, Vector2i.ONE * (slack * 2 + 1))
+	near = near.intersection(Rect2i(Vector2i.ZERO, size))
+	return near.has_area() and image.get_region(near).get_used_rect().has_area()
 
 
 func _build_fox_sprite_frames() -> SpriteFrames:

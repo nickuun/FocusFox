@@ -6,8 +6,8 @@ extends Sprite2D
 ## glass as its texture: the sky shader keeps only where the glass is.
 ##
 ## DenSky paints it every frame from the room's one sky, sampled where this window
-## hangs, so its clouds and stars carry on from the corner window's and the sun crosses
-## the back wall's windows in turn. See DenSky.paint_window().
+## hangs, so clouds, stars and hills carry on from window to window and the sun crosses
+## them in turn. See DenSky.paint_window(). It also throws this glass's light on the floor.
 ##
 ## The den is tinted for the time of day and a child inherits that; a sky is the light,
 ## not something lit by it, so this divides the tint back out.
@@ -39,7 +39,7 @@ static func attach(find_id: String, to: Node2D) -> void:
 	var art := to as Sprite2D
 	var sky := DenWindow.new()
 	sky.name = "Sky"
-	sky.texture = load(glass)
+	sky.texture = DenCatalog.art(glass)
 	sky.centered = art.centered
 	sky.offset = art.offset
 	to.add_child(sky)
@@ -52,12 +52,13 @@ static func follow(art: Sprite2D, glass_path: String) -> void:
 	if sky == null:
 		return
 	if glass_path != "":
-		sky.texture = load(glass_path)
+		sky.texture = DenCatalog.art(glass_path)
 	sky.offset = art.offset
 	sky.flip_h = art.flip_h
 
 
 func _ready() -> void:
+	add_to_group(DenSky.WINDOWS)
 	show_behind_parent = true
 	light_mask = 0
 	_mat = ShaderMaterial.new()

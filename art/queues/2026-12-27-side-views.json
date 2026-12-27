@@ -1,0 +1,243 @@
+{
+ "batch": "experiments-2026-12-27-side-views",
+ "title": "Side-wall views for the windows and shelves, plus front views for the lamps and the room's own window",
+ "prefix": {
+  "edit": ""
+ },
+ "jobs": [
+  {
+   "name": "s1-sash-side",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/queues/guides_2026-12-27/sash.png",
+   "prompt": "Redraw this tall sash window as a solid three-dimensional object fixed to a wall on the left that recedes away to the right. Keep its exact design, outline shape, perspective and position from the image: the left edge is nearer and taller, the right edge is further away and shorter. Give the frame real thickness: the inside face of the frame on the right shows, and the sill sticks out from the wall. The glass panes stay flat solid chroma green so the sky can show through. Same painterly storybook pixel art style, dark brown outline, colours and lighting as the image. One single isolated tall sash window, all of it visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "s1-arched-side",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/queues/guides_2026-12-27/arched.png",
+   "prompt": "Redraw this arched window as a solid three-dimensional object fixed to a wall on the left that recedes away to the right. Keep its exact design, outline shape, perspective and position from the image: the left edge is nearer and taller, the right edge is further away and shorter. Give the frame real thickness: the inside face of the frame on the right shows, and the sill sticks out from the wall. The glass panes stay flat solid chroma green so the sky can show through. Same painterly storybook pixel art style, dark brown outline, colours and lighting as the image. One single isolated arched window, all of it visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "s1-round-side",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/queues/guides_2026-12-27/round.png",
+   "prompt": "Redraw this round window as a solid three-dimensional object fixed to a wall on the left that recedes away to the right. Keep its exact design, outline shape, perspective and position from the image: the left edge is nearer and taller, the right edge is further away and shorter. Give the frame real thickness: the inside face of the frame on the right shows, and the sill sticks out from the wall. The glass panes stay flat solid chroma green so the sky can show through. Same painterly storybook pixel art style, dark brown outline, colours and lighting as the image. One single isolated round window, all of it visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "s1-porthole-side",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/queues/guides_2026-12-27/porthole.png",
+   "prompt": "Redraw this round wooden porthole window as a solid three-dimensional object fixed to a wall on the left that recedes away to the right. Keep its exact design, outline shape, perspective and position from the image: the left edge is nearer and taller, the right edge is further away and shorter. Give the frame real thickness: the inside face of the frame on the right shows, and the sill sticks out from the wall. The glass panes stay flat solid chroma green so the sky can show through. Same painterly storybook pixel art style, dark brown outline, colours and lighting as the image. One single isolated round wooden porthole window, all of it visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "s1-gothic-dormer-side",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/queues/guides_2026-12-27/gothic-dormer.png",
+   "prompt": "Redraw this gothic dormer window as a solid three-dimensional object fixed to a wall on the left that recedes away to the right. Keep its exact design, outline shape, perspective and position from the image: the left edge is nearer and taller, the right edge is further away and shorter. Give the frame real thickness: the inside face of the frame on the right shows, and the sill sticks out from the wall. The glass panes stay flat solid chroma green so the sky can show through. Same painterly storybook pixel art style, dark brown outline, colours and lighting as the image. One single isolated gothic dormer window, all of it visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "s1-triangle-dormer-side",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/queues/guides_2026-12-27/triangle-dormer.png",
+   "prompt": "Redraw this triangular attic window as a solid three-dimensional object fixed to a wall on the left that recedes away to the right. Keep its exact design, outline shape, perspective and position from the image: the left edge is nearer and taller, the right edge is further away and shorter. Give the frame real thickness: the inside face of the frame on the right shows, and the sill sticks out from the wall. The glass panes stay flat solid chroma green so the sky can show through. Same painterly storybook pixel art style, dark brown outline, colours and lighting as the image. One single isolated triangular attic window, all of it visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "s1-shoji-side",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/queues/guides_2026-12-27/shoji.png",
+   "prompt": "Redraw this shoji window as a solid three-dimensional object fixed to a wall on the left that recedes away to the right. Keep its exact design, outline shape, perspective and position from the image: the left edge is nearer and taller, the right edge is further away and shorter. Give the frame real thickness: the inside face of the frame on the right shows, and the sill sticks out from the wall. The glass panes stay flat solid chroma green so the sky can show through. Same painterly storybook pixel art style, dark brown outline, colours and lighting as the image. One single isolated shoji window, all of it visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "s1-victorian-sash-side",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/queues/guides_2026-12-27/victorian-sash.png",
+   "prompt": "Redraw this Victorian sash window as a solid three-dimensional object fixed to a wall on the left that recedes away to the right. Keep its exact design, outline shape, perspective and position from the image: the left edge is nearer and taller, the right edge is further away and shorter. Give the frame real thickness: the inside face of the frame on the right shows, and the sill sticks out from the wall. The glass panes stay flat solid chroma green so the sky can show through. Same painterly storybook pixel art style, dark brown outline, colours and lighting as the image. One single isolated Victorian sash window, all of it visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "s1-stained-glass-side",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/queues/guides_2026-12-27/stained-glass.png",
+   "prompt": "Redraw this stained glass window as a solid three-dimensional object fixed to a wall on the left that recedes away to the right. Keep its exact design, outline shape, perspective and position from the image: the left edge is nearer and taller, the right edge is further away and shorter. Give the frame real thickness: the inside face of the frame on the right shows, and the sill sticks out from the wall. Keep the coloured glass exactly as it is. Same painterly storybook pixel art style, dark brown outline, colours and lighting as the image. One single isolated stained glass window, all of it visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "s2-plank-shelf-side",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/queues/guides_2026-12-27/plank-shelf.png",
+   "prompt": "Redraw this wooden plank wall shelf as a solid three-dimensional object fixed to a wall on the left that recedes away to the right. Keep its exact design, outline shape, perspective and position from the image: the left edge is nearer and taller, the right edge is further away and shorter. The shelf sticks out from the wall towards the right: its short near end faces us on the left, its long front edge runs away to the right, and its flat top shows as a thin strip. The brackets go back to the wall.  Same painterly storybook pixel art style, dark brown outline, colours and lighting as the image. One single isolated wooden plank wall shelf, all of it visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "s2-scalloped-shelf-side",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/queues/guides_2026-12-27/scalloped-shelf.png",
+   "prompt": "Redraw this scalloped wall shelf as a solid three-dimensional object fixed to a wall on the left that recedes away to the right. Keep its exact design, outline shape, perspective and position from the image: the left edge is nearer and taller, the right edge is further away and shorter. The shelf sticks out from the wall towards the right: its short near end faces us on the left, its long front edge runs away to the right, and its flat top shows as a thin strip. The brackets go back to the wall.  Same painterly storybook pixel art style, dark brown outline, colours and lighting as the image. One single isolated scalloped wall shelf, all of it visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "s2-walnut-shelf-side",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/queues/guides_2026-12-27/walnut-shelf.png",
+   "prompt": "Redraw this walnut wall shelf as a solid three-dimensional object fixed to a wall on the left that recedes away to the right. Keep its exact design, outline shape, perspective and position from the image: the left edge is nearer and taller, the right edge is further away and shorter. The shelf sticks out from the wall towards the right: its short near end faces us on the left, its long front edge runs away to the right, and its flat top shows as a thin strip. The brackets go back to the wall.  Same painterly storybook pixel art style, dark brown outline, colours and lighting as the image. One single isolated walnut wall shelf, all of it visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "s2-room-shelf-side",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/queues/guides_2026-12-27/room-shelf.png",
+   "prompt": "Redraw this wooden wall shelf with two brackets as a solid three-dimensional object fixed to a wall on the left that recedes away to the right. Keep its exact design, outline shape, perspective and position from the image: the left edge is nearer and taller, the right edge is further away and shorter. The shelf sticks out from the wall towards the right: its short near end faces us on the left, its long front edge runs away to the right, and its flat top shows as a thin strip. The brackets go back to the wall.  Same painterly storybook pixel art style, dark brown outline, colours and lighting as the image. One single isolated wooden wall shelf with two brackets, all of it visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "f3-lantern-lamp-front",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/queues/guides_2026-12-27/lantern-lamp.png",
+   "prompt": "Redraw this lantern wall lamp seen perfectly straight on from the front, symmetrical, fixed to the wall behind it: the same shade in the middle, the wall plate directly behind it and centred, the arm pointing at us and mostly hidden. Same design, colours and size.  Same painterly storybook pixel art style, dark brown outline, colours and lighting as the image. One single isolated lantern wall lamp, all of it visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "f3-tulip-lamp-front",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/queues/guides_2026-12-27/tulip-lamp.png",
+   "prompt": "Redraw this tulip wall lamp seen perfectly straight on from the front, symmetrical, fixed to the wall behind it: the same shade in the middle, the wall plate directly behind it and centred, the arm pointing at us and mostly hidden. Same design, colours and size.  Same painterly storybook pixel art style, dark brown outline, colours and lighting as the image. One single isolated tulip wall lamp, all of it visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "f3-moon-lamp-front",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/queues/guides_2026-12-27/moon-lamp.png",
+   "prompt": "Redraw this moon wall lamp seen perfectly straight on from the front, symmetrical, fixed to the wall behind it: the same shade in the middle, the wall plate directly behind it and centred, the arm pointing at us and mostly hidden. Same design, colours and size.  Same painterly storybook pixel art style, dark brown outline, colours and lighting as the image. One single isolated moon wall lamp, all of it visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "f1-corner-window-front",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/queues/guides_2026-12-27/corner-window.png",
+   "prompt": "Redraw this wooden window seen perfectly straight on from the front, symmetrical: a tall plain brown wooden frame with a top rail, one horizontal bar across the middle and a simple bottom rail, two glass panes. Add the missing top rail so the frame is complete on all four sides. The glass panes are flat solid chroma green so the sky can show through.  Same painterly storybook pixel art style, dark brown outline, colours and lighting as the image. One single isolated window, all of it visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  },
+  {
+   "name": "f2-room-lamp-front",
+   "kind": "edit",
+   "category": "prop",
+   "image": "art/queues/guides_2026-12-27/room-lamp.png",
+   "prompt": "Redraw this wall lamp seen perfectly straight on from the front, symmetrical, fixed to the wall behind it: the same cream glass cup shade in the middle, the same round brown wooden wall plate directly behind and below it, the short arm hidden. The lamp is switched off, no glow.  Same painterly storybook pixel art style, dark brown outline, colours and lighting as the image. One single isolated wall lamp, all of it visible with a margin, on a flat solid chroma green background, no wall, no shadow, no text.",
+   "seeds": [
+    1,
+    2
+   ],
+   "reduce": false,
+   "resolution": 1024
+  }
+ ]
+}

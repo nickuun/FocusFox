@@ -265,6 +265,12 @@ func spawn_fox(spawn_position: Vector2) -> void:
 	fox_spawned_changed.emit(true)
 
 
+## Turn the fox that's out, so it lands on the desktop facing the way it was in the room.
+func face(direction: float) -> void:
+	if is_instance_valid(_fox):
+		_fox.call("set_facing", direction)
+
+
 func spawn_at_screen_center() -> void:
 	var screen_rect := _get_target_screen_rect()
 	spawn_fox(Vector2(screen_rect.get_center()))
@@ -743,18 +749,6 @@ func reset_fox_position() -> void:
 
 func is_spawned() -> bool:
 	return is_instance_valid(_fox)
-
-
-func get_fox_radius(preview_fox: RigidBody2D) -> float:
-	if is_instance_valid(_fox):
-		var radius: Variant = _fox.call("get_pick_radius")
-		if typeof(radius) == TYPE_FLOAT or typeof(radius) == TYPE_INT:
-			return float(radius)
-	if is_instance_valid(preview_fox):
-		var preview_radius: Variant = preview_fox.call("get_pick_radius")
-		if typeof(preview_radius) == TYPE_FLOAT or typeof(preview_radius) == TYPE_INT:
-			return float(preview_radius)
-	return 64.0
 
 
 func get_preview_screen_position(preview_fox: RigidBody2D) -> Vector2:

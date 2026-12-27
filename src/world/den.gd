@@ -28,11 +28,6 @@ const LAYOUT_VERSION := 3
 ## different heights — a 40px rug and a 200px bookshelf — share one floor line
 ## instead of each sinking to its own.
 ##
-## 367 isn't arbitrary: the menu's preview fox is 320px tall (a 32px frame at 5x
-## sprite scale, then 2x body scale) centred at y=207, so its feet land here. The
-## finds standing on the same line the fox stands on is the one alignment in this
-## room a player would notice being wrong.
-##
 ## The room art puts the wall/floor junction at 348.5, so this sits 18px in front of
 ## the wall — enough that a find reads as standing on the floor rather than pressed
 ## flat against it.
@@ -59,6 +54,17 @@ const FLOOR_Y := 367.0
 ## time.
 const FLOOR_FAR := 358.0
 const FLOOR_NEAR := 450.0
+
+## Rugs are limited by their *top* edge instead. A standing find rises in front of the
+## wall, but a rug lies down, so all of it has to be on the floor: its back edge stops at
+## the wall (the floor art starts at y 350) and its sides stop where the side walls start.
+## In return it may come much nearer than a standing find, past the menu's buttons, or the
+## taller rugs would have nowhere to go. See _flat_spot.
+const FLAT_TOP_FAR := 351.0
+const FLAT_TOP_NEAR := 440.0
+const FLAT_NEAR := 530.0
+## How far off the wall a rug lies before it's ever been moved.
+const FLAT_DEFAULT_GAP := 12.0
 
 ## The find list itself lives in DenCatalog, which is plain data plus static
 ## helpers so the journal and the tools/ scripts can read it too. This node owns
@@ -108,19 +114,6 @@ const SIDE_WALL_PAD := 4.0
 ## pushing art flush into the corner.
 const WALL_BOTTOM := 340.0
 const WALL_TOP := 26.0
-
-## The two shelves painted into the wallpaper. They're room furniture rather than
-## finds, so nothing at runtime can derive them — these are the plank tops, measured
-## off the art. Every wallpaper paints them in the same place (that's the room
-## template, tools/room_styles.json), so these hold whichever one is up.
-##
-## The upper one sits behind the menu's stats panel (y 9-81), so whatever you stand on
-## it is only visible from inside the den. That's a composition call to make with the
-## art on screen, not a bug to code around.
-const BAKED_SHELVES := [
-	{"x": 190.0, "width": 152.0, "top": 72.5},
-	{"x": 190.0, "width": 152.0, "top": 165.5},
-]
 
 ## How far above a surface a find may be let go and still land on it rather than
 ## beside it. Generous on purpose: a 3px miss shouldn't drop the mug on the floor.
@@ -198,6 +191,8 @@ var _stack_next := 1
 ## floor band and saved with the layout, so a room arranged in depth stays arranged.
 ## Absent means the find has never been placed deliberately and uses FLOOR_Y.
 var _depth := {}
+var _flat_shapes := {}  # rug id -> its outline, see _flat_shape
+var _carrying := {}     # shelf id -> {"riders": {id: offset}, "left": seconds to settle}
 var _contents := {}     # composite find id -> saved parts
 var _banner: Label
 
@@ -209,6 +204,8 @@ func _ready() -> void:
 	# find *used* to be on top rather than the one drawn there now. Sorted, picking walks
 	# z and then tree order, which is exactly what _restack_items arranges.
 	get_viewport().physics_object_picking_sort = true
+	# After the finds have moved this frame, so what's on a shelf never trails behind it.
+	process_priority = 1
 	_load()
 	_banner = Label.new()
 	_banner.add_theme_font_override("font", FONT)
@@ -227,7 +224,8 @@ func _ready() -> void:
 ## player left out is put back where it was.
 func refresh(focus_seconds: float, allow_reveal: bool) -> void:
 	var focus_min := int(focus_seconds / 60.0)
-	for item in ITEMS:
+	# The room's own pieces first, so there are shelves for the finds to land on.
+	for item in DenCatalog.FIXTURES + ITEMS:
 		var id: String = item["id"]
 		# Once home, always home: adding finds to the catalog re-times the ladder, and a
 		# find the player already has mustn't vanish because its rung moved later.
@@ -242,9 +240,9 @@ func refresh(focus_seconds: float, allow_reveal: bool) -> void:
 			_earned[id] = true
 			_placed[id] = true
 		if _placed.get(id, false) and not _items.has(id):
-			_create_item(item, allow_reveal and first_time)
-	if not _earned.is_empty():
-		Achievements.on_item_unlocked(_earned.size())
+			_create_item(item, allow_reveal and first_time and not DenCatalog.is_fixture(id))
+	if found_count() > 0:
+		Achievements.on_item_unlocked(found_count())
 	_save()
 	placement_changed.emit()
 
@@ -259,6 +257,7 @@ func reset_layout() -> void:
 	_positions.clear()
 	_interacting.clear()
 	_held.clear()
+	_carrying.clear()
 	_placed.clear()
 	_earned.clear()
 	_stack.clear()
@@ -293,7 +292,7 @@ func set_room_style(wall: String, floor_style: String) -> void:
 ## lay out: {id, name, texture, placed}.
 func unlocked_entries() -> Array:
 	var out := []
-	for item in ITEMS:
+	for item in ITEMS + DenCatalog.FIXTURES:
 		var id: String = item["id"]
 		if not _earned.get(id, false):
 			continue
@@ -315,6 +314,34 @@ func is_dragging() -> bool:
 	return not _held.is_empty()
 
 
+## The floor's edges at a given depth, in room pixels: the side walls recede, so the floor
+## widens towards the camera. Measured off the floor art, which every floor shares.
+func floor_left(y: float) -> float:
+	return maxf(0.0, 183.0 - (y - 350.0) * 2.24)
+
+
+func floor_right(y: float) -> float:
+	return minf(room_width, room_width - 227.0 + (y - 350.0) * 2.24)
+
+
+## The finds standing on the floor, for the fox to walk among (room_fox.gd): the node, the
+## rect it draws in, and the line it stands on. One in the cursor's grip counts as nearest,
+## since it's being carried in front of everything.
+func floor_finds() -> Array[Dictionary]:
+	var out: Array[Dictionary] = []
+	for id in _items:
+		var spr := _items[id] as Node2D
+		if not is_instance_valid(spr) or spr.z_index != FLOOR_Z:
+			continue
+		var size := _prop_size(spr)
+		out.append({
+			"node": spr,
+			"rect": Rect2(spr.position - Vector2(size.x * 0.5, size.y), size),
+			"floor": INF if _held.has(id) else spr.position.y,
+		})
+	return out
+
+
 func is_placed(id: String) -> bool:
 	return _placed.get(id, false)
 
@@ -328,16 +355,21 @@ func catalog_size() -> int:
 	return DenCatalog.size()
 
 
-## How many finds have actually made it home.
+## How many finds have actually made it home. The room's own window, shelves and lamp were
+## always there, so they aren't finds here or below.
 func found_count() -> int:
-	return _earned.size()
+	var out := 0
+	for id in _earned:
+		if not DenCatalog.is_fixture(id):
+			out += 1
+	return out
 
 
 ## How many of those are out in the room rather than sitting in the drawer.
 func placed_count() -> int:
 	var out := 0
 	for id in _earned:
-		if _placed.get(id, false):
+		if _placed.get(id, false) and not DenCatalog.is_fixture(id):
 			out += 1
 	return out
 
@@ -371,7 +403,7 @@ func ladder(focus_seconds: float) -> Array:
 ## delete the den rather than straighten it.
 func restore_defaults() -> void:
 	_positions.clear()
-	for item in ITEMS:
+	for item in DenCatalog.FIXTURES + ITEMS:
 		var id: String = item["id"]
 		if not _items.has(id):
 			continue
@@ -399,6 +431,8 @@ func place(id: String, at: Vector2) -> void:
 	if bool(item.get("wool_basket", false)) and not _items.has(id):
 		_contents.erase(id)
 	_positions[id] = spot
+	if DenCatalog.is_flat(item):
+		_depth[id] = spot.y  # laid where you let go of it; there's nothing to fall from
 	_placed[id] = true
 	# Straight to the front of its band. Taking a picture out of the drawer and having it
 	# land behind the wall you already arranged would read as the game ignoring you, and
@@ -464,7 +498,7 @@ func _texture_for(item: Dictionary) -> Texture2D:
 		elif DenCatalog.is_animated(item):
 			_textures[id] = load(DenCatalog.first_frame(item))
 		else:
-			_textures[id] = load(item.get("icon", item["texture"]))
+			_textures[id] = DenCatalog.art(str(item.get("icon", item["texture"])))
 	return _textures[id]
 
 
@@ -476,16 +510,59 @@ func _texture_for(item: Dictionary) -> Texture2D:
 ## flat art on a receding plane reads as a mistake.
 func _clamp_to_room(item: Dictionary, at: Vector2) -> Vector2:
 	var right := room_width - ROOM_MARGIN_RIGHT
+	if DenCatalog.is_flat(item):
+		return _flat_spot(at, item["id"])
 	if not DenCatalog.is_wall(item):
 		# Only the letting-go point is clamped. Where it lands is gravity's business.
 		return Vector2(clampf(at.x, FLOOR_MARGIN_LEFT, right), clampf(at.y, ROOM_TOP, ROOM_BOTTOM))
-	if _views.has(item["id"]):
+	if DenCatalog.has_edge_view(item):
 		return _clamp_two_view(item, at)
 	var tex := _texture_for(item)
 	var height := tex.get_size().y if tex != null else 48.0
 	var highest := WALL_TOP + height  # the base can't go above this without the top clipping
-	return Vector2(clampf(at.x, WALL_MARGIN_LEFT, room_width - WALL_MARGIN_RIGHT),
-		clampf(at.y, highest, maxf(highest, WALL_BOTTOM)))
+	var from := WALL_MARGIN_LEFT
+	var to := room_width - WALL_MARGIN_RIGHT
+	if DenCatalog.is_surface(item) and tex != null:
+		# All of a shelf stays on the back wall: things stand right out to its ends.
+		var half := tex.get_size().x * 0.5
+		from = maxf(from, SIDE_WALL_LEFT + 2.0 + half)
+		to = minf(to, room_width - SIDE_WALL_RIGHT_INSET - 2.0 - half)
+	return Vector2(clampf(at.x, from, to), clampf(at.y, highest, maxf(highest, WALL_BOTTOM)))
+
+
+## The nearest place to `at` (the middle of its bottom edge) where all of a rug is on the
+## floor. Handed to rugs as their flat_area, so it holds while one is being dragged too.
+func _flat_spot(at: Vector2, id: String) -> Vector2:
+	var shape := _flat_shape(id)
+	var size: Vector2 = shape["size"]
+	var y := clampf(at.y, FLAT_TOP_FAR + size.y, minf(FLAT_TOP_NEAR + size.y, FLAT_NEAR))
+	var half := roundf(size.x * 0.5)
+	var left := 0.0
+	var right := room_width
+	# Row by row, since rugs are drawn narrower at the back and so is the floor.
+	for row: Vector3 in shape["rows"]:
+		var row_y := y - size.y + row.x
+		left = maxf(left, floor_left(row_y) + half - row.y)
+		right = minf(right, floor_right(row_y) + half - row.z)
+	return Vector2(clampf(at.x, ceilf(left), floorf(right)), y)
+
+
+## A rug's outline: its size, and for every row (y, first drawn x, last drawn x).
+func _flat_shape(id: String) -> Dictionary:
+	if _flat_shapes.has(id):
+		return _flat_shapes[id]
+	var tex: Texture2D = load(str(DenCatalog.find(id)["texture"]))
+	var rows: Array[Vector3] = []
+	var image := tex.get_image()
+	if image != null and image.is_compressed():
+		image.decompress()
+	if image != null:
+		for y in image.get_height():
+			var drawn := image.get_region(Rect2i(0, y, image.get_width(), 1)).get_used_rect()
+			if drawn.has_area():
+				rows.append(Vector3(y, drawn.position.x, drawn.end.x))
+	_flat_shapes[id] = {"size": tex.get_size(), "rows": rows}
+	return _flat_shapes[id]
 
 
 ## Which wall a two-view find at `x` hangs on: -1 the left side wall, 1 the right, 0 the
@@ -505,15 +582,16 @@ func _apply_wall_view(id: String) -> void:
 	var spr := _items.get(id) as Sprite2D
 	if spr == null:
 		return
+	var item := DenCatalog.find(id)
 	var side := _wall_side(spr.position.x)
 	if int(_views.get(id, 2)) == side:
 		return
 	_views[id] = side
-	var item := DenCatalog.find(id)
 	var edge := side != 0
-	var tex: Texture2D = load(str(item["edge_texture"] if edge else item["texture"]))
+	var tex := DenCatalog.art(str(item["edge_texture"] if edge else item["texture"]))
 	spr.texture = tex
-	spr.flip_h = side == 1
+	# Drawn for one side wall and mirrored on the other.
+	spr.flip_h = side == (-1 if bool(item.get("edge_drawn_right", false)) else 1)
 	var size := tex.get_size()
 	spr.offset = Vector2(-roundf(size.x * 0.5), -size.y)
 	var col := spr.get_node_or_null("Area2D/CollisionShape2D") as CollisionShape2D
@@ -521,32 +599,40 @@ func _apply_wall_view(id: String) -> void:
 		(col.shape as RectangleShape2D).size = size
 		col.position = spr.offset + size * 0.5
 	DenWindow.follow(spr, str(item.get("edge_glass" if edge else "glass", "")))
+	DenStainedGlass.follow(spr, str(item.get("edge_panes" if edge else "panes", "")))
+	DenGlow.follow(id, spr, edge)
 
 
 ## _clamp_to_room for a two-view find: kept whole on the wall it's on, so a window on a
 ## side wall can't hang across the corner, and the usual band top to bottom.
 func _clamp_two_view(item: Dictionary, at: Vector2) -> Vector2:
-	var id: String = item["id"]
-	var spr := _items.get(id) as Sprite2D
-	var size := spr.texture.get_size() if spr != null and spr.texture != null else Vector2(48, 48)
+	# Measured from the art for the wall it's going to. The sprite may still be wearing the
+	# other wall's view, or be in the drawer and not exist yet.
+	var side := _wall_side(at.x)
+	var size := DenCatalog.art(str(item["texture"] if side == 0 else item["edge_texture"])).get_size()
 	var half := size.x * 0.5
 	var x := at.x
-	match _wall_side(at.x):
+	match side:
 		-1:
 			x = clampf(x, SIDE_WALL_PAD + half, maxf(SIDE_WALL_PAD + half, SIDE_WALL_LEFT - SIDE_WALL_PAD - half))
 		1:
 			var corner := room_width - SIDE_WALL_RIGHT_INSET
 			x = clampf(x, minf(corner + SIDE_WALL_PAD + half, room_width - SIDE_WALL_PAD - half), room_width - SIDE_WALL_PAD - half)
 		_:
-			x = clampf(x, WALL_MARGIN_LEFT, room_width - WALL_MARGIN_RIGHT)
-	var highest := WALL_TOP + size.y
+			# All of it on the back wall, or a wide one hangs round the corner.
+			var gap := 2.0 if DenCatalog.is_surface(item) else SIDE_WALL_PAD
+			x = clampf(x, maxf(WALL_MARGIN_LEFT, SIDE_WALL_LEFT + gap + half),
+				minf(room_width - WALL_MARGIN_RIGHT, room_width - SIDE_WALL_RIGHT_INSET - gap - half))
+	# Only the corner window's side view may reach above the room, where it started.
+	var highest := float(item.get("wall_top", WALL_TOP) if side != 0 else WALL_TOP) + size.y
 	return Vector2(x, clampf(at.y, highest, maxf(highest, WALL_BOTTOM)))
 
 
 ## Two-view finds turn the corner while they're carried, not only when they land.
-func _process(_delta: float) -> void:
+func _process(delta: float) -> void:
 	for id in _views:
 		_apply_wall_view(id)
+	_carry_riders(delta)
 
 
 ## Where a find standing at `x` and falling from `from_y` comes to rest: the top of the
@@ -561,15 +647,9 @@ func _process(_delta: float) -> void:
 func floor_for(x: float, from_y: float, asking_id: String) -> float:
 	# The find's own depth in the band, not one shared floor line — see FLOOR_FAR.
 	var best: float = float(_depth.get(asking_id, FLOOR_Y))
+	if DenCatalog.is_flat(DenCatalog.find(asking_id)):
+		return best  # a rug lies on the floor, never on a shelf or a table
 	var cutoff := from_y - SUPPORT_TOLERANCE
-
-	for shelf in BAKED_SHELVES:
-		var top: float = float(shelf["top"])
-		if top < cutoff or top >= best:
-			continue
-		if x < float(shelf["x"]) or x > float(shelf["x"]) + float(shelf["width"]):
-			continue
-		best = top
 
 	for id in _items:
 		if id == asking_id:
@@ -581,7 +661,7 @@ func floor_for(x: float, from_y: float, asking_id: String) -> float:
 		var size := _prop_size(spr)
 		if size == Vector2.ZERO:
 			continue
-		var top := spr.position.y - size.y
+		var top := _surface_top(id, x)
 		if top < cutoff or top >= best:
 			continue
 		if absf(x - spr.position.x) > size.x * 0.5:
@@ -589,6 +669,73 @@ func floor_for(x: float, from_y: float, asking_id: String) -> float:
 		best = top
 
 	return best
+
+
+## The y things stand at on a surface find, at `x` along it. Only a shelf on a side wall
+## cares about `x`: it's seen running away into the corner, so its top climbs as it goes.
+func _surface_top(id: String, x := 0.0) -> float:
+	var spr := _items[id] as Node2D
+	var item := DenCatalog.find(id)
+	var size := _prop_size(spr)
+	var inset := float(item.get("surface_inset", 0))
+	if item.has("edge_surface") and int(_views.get(id, 0)) in [-1, 1]:
+		var ends: Vector2 = item["edge_surface"]
+		var along := clampf((x - spr.position.x) / size.x + 0.5, 0.0, 1.0)
+		inset = lerpf(ends.x, ends.y, 1.0 - along if (spr as Sprite2D).flip_h else along)
+	return spr.position.y - size.y + inset
+
+
+## What's standing on a find, and what's standing on that.
+func _riders_on(id: String) -> Array:
+	var out := []
+	if not DenCatalog.is_surface(DenCatalog.find(id)):
+		return out
+	var at := (_items[id] as Node2D).position
+	var half := _prop_size(_items[id]).x * 0.5
+	for other in _items:
+		var spr := _items[other] as Node2D
+		if other == id or spr.z_index != FLOOR_Z or not spr.call("is_resting"):
+			continue
+		if absf(spr.position.y - _surface_top(id, spr.position.x)) <= 1.5 and absf(spr.position.x - at.x) <= half:
+			out.append(other)
+			out.append_array(_riders_on(other))
+	return out
+
+
+## Keeps things on a shelf while it's moved. They're placed from here every frame rather
+## than parented to it, so they stay finds like any other the moment it stops.
+func _carry_riders(delta: float) -> void:
+	for id in _carrying.keys():
+		if not _items.has(id):
+			_carrying.erase(id)  # put away: what was on it falls
+			continue
+		var load_: Dictionary = _carrying[id]
+		var shelf := (_items[id] as Node2D).position
+		var width := _prop_size(_items[id]).x
+		for rider in load_["riders"]:
+			var spr := _items.get(rider) as Node2D
+			if spr == null or _held.has(rider):
+				continue
+			# Kept as how far along and how far above, so they close up and follow the slope
+			# when the shelf turns the corner onto a side wall.
+			var spot: Vector2 = load_["riders"][rider]
+			var x := shelf.x + spot.x * width
+			spr.position = Vector2(x, _surface_top(id, x) + spot.y)
+			spr.motion.velocity = Vector2.ZERO
+			spr.motion.resting = true
+			spr.call("refresh_floor")
+			if spr.has_method("_update_shadow"):
+				spr.call("_update_shadow")
+		if _held.has(id):
+			continue
+		# Let go: a hung find rocks on its nail for a moment, and they rock with it.
+		load_["left"] -= delta
+		if load_["left"] <= 0.0:
+			for rider in load_["riders"]:
+				if _items.has(rider):
+					_positions[rider] = (_items[rider] as Node2D).position
+			_carrying.erase(id)
+			_save()
 
 
 ## The drawn size of a live prop, whichever node type it is. Zero for one with no art,
@@ -702,7 +849,7 @@ func _create_item(item: Dictionary, reveal: bool) -> void:
 		# A find with its own drawer icon (the wool basket's full one, a window's with sky
 		# painted in) stands in the room as its real art.
 		if item.has("icon"):
-			tex = load(item["texture"])
+			tex = DenCatalog.art(str(item["texture"]))
 		size = tex.get_size() if tex != null else Vector2(48, 48)
 		still.texture = tex
 		if bool(item.get("wool_basket", false)):
@@ -730,10 +877,21 @@ func _create_item(item: Dictionary, reveal: bool) -> void:
 			still.bound_left = SIDE_WALL_PAD
 			still.bound_right = room_width - SIDE_WALL_PAD
 		still.drag_floor = 0.0 if wall else FLOOR_NEAR
+		if DenCatalog.is_flat(item):
+			still.bound_left = 0.0
+			still.bound_right = room_width
+			still.motion.flat_area = _flat_spot.bind(id)
+			still.light_mask |= DenSky.FLOOR_LIGHT
 		spr = still
 
 	var default_y: float = float(item.get("default_y", FLOOR_Y)) if wall else FLOOR_Y
+	if DenCatalog.is_flat(item):
+		default_y = FLAT_TOP_FAR + size.y + FLAT_DEFAULT_GAP
 	spr.position = _positions.get(id, Vector2(item["default_x"], default_y))
+	if DenCatalog.is_flat(item):
+		# Also what moves a rug saved partway up the wall, from before rugs had a limit.
+		spr.position = _flat_spot(spr.position, id)
+		_depth[id] = spr.position.y
 
 	# A hung find has nothing underneath it to cast onto, and a rug is already on the floor.
 	if not wall and not DenCatalog.is_flat(item):
@@ -759,6 +917,8 @@ func _create_item(item: Dictionary, reveal: bool) -> void:
 	DenGlow.attach(id, spr)
 	# Windows show the sky through their glass. See den_window.gd.
 	DenWindow.attach(id, spr)
+	# Stained glass is lit from outside instead. See den_stained_glass.gd.
+	DenStainedGlass.attach(id, spr)
 
 	_items[id] = spr
 	if DenCatalog.has_edge_view(item):
@@ -832,6 +992,14 @@ func _on_item_grabbed(id: String) -> void:
 	# Picking one up brings it forward, so a picture buried under three others comes out
 	# on top the moment you touch it — and stays there when you let go.
 	_raise(id)
+	if DenCatalog.is_wall(DenCatalog.find(id)):
+		var riders := {}
+		var shelf := _items[id] as Node2D
+		for rider in _riders_on(id):
+			var at := (_items[rider] as Node2D).position
+			riders[rider] = Vector2((at.x - shelf.position.x) / _prop_size(shelf).x, at.y - _surface_top(id, at.x))
+		if not riders.is_empty():
+			_carrying[id] = {"riders": riders, "left": 1.2}
 	Audio.play("grab")
 
 
@@ -893,7 +1061,10 @@ func _record_depth(id: String, at: Vector2) -> void:
 	# behave like throwing rather than silently re-standing it at the back of the room.
 	if at.y < FLOOR_FAR - SUPPORT_TOLERANCE:
 		return
-	_depth[id] = clampf(at.y, FLOOR_FAR, FLOOR_NEAR)
+	if DenCatalog.is_flat(DenCatalog.find(id)):
+		_depth[id] = _flat_spot(at, id).y
+	else:
+		_depth[id] = clampf(at.y, FLOOR_FAR, FLOOR_NEAR)
 	# The prop caches its floor each frame in step(), so the new line has to be pushed in
 	# before the next one runs — otherwise it spends a frame measured against the old
 	# depth, which is long enough to snap it back.
@@ -969,7 +1140,8 @@ func _load() -> void:
 	# a layout whose floor sat 61px lower would stand everything in the wrong place.
 	if version >= LAYOUT_VERSION and cfg.has_section("depth"):
 		for id in cfg.get_section_keys("depth"):
-			_depth[id] = clampf(float(cfg.get_value("depth", id, FLOOR_Y)), FLOOR_FAR, FLOOR_NEAR)
+			var near := FLAT_NEAR if DenCatalog.is_flat(DenCatalog.find(id)) else FLOOR_NEAR
+			_depth[id] = clampf(float(cfg.get_value("depth", id, FLOOR_Y)), FLOOR_FAR, near)
 	if cfg.has_section("stack"):
 		for id in cfg.get_section_keys("stack"):
 			var order := int(cfg.get_value("stack", id, 0))

@@ -22,10 +22,20 @@ class_name DenCatalog
 ## a rug is flat and 40px tall, so treating every find as a surface would leave a
 ## mug resting 40px up in the air on top of it instead of on the floor over it.
 ##
+## surface_inset is how far below the art's top edge things stand on it, for a shelf drawn
+## with its top showing. Things on a wall-mounted surface move with it (Den._carry_riders).
+##
 ## edge_texture is a wall find's second view, drawn for the LEFT side wall (near edge on
 ## the left): a window hung in either corner shows it, mirrored on the right, and the front
 ## `texture` everywhere along the back wall. glass / edge_glass are the matching sky masks
 ## for DenWindow. See Den._apply_wall_view() and tools/window_import.py.
+##
+## edge_drawn_right says the edge view was drawn for the RIGHT wall instead: the lamps, whose
+## wall plate is on the right. It's mirrored on the left.
+##
+## edge_surface is a shelf's surface_inset for its edge view, which climbs away into the
+## corner: how far below the top of the picture things stand at the near end, and at the far
+## one. tools/side_views_import.py measures it.
 ##
 ## flat marks a floor find that lies on the floor rather than standing on it: the rugs.
 ## It draws in its own band behind every standing find (Den.FLAT_Z) and casts no
@@ -109,8 +119,9 @@ const ITEMS := [
 	{"id": "monstera_deliciosa", "name": "a Monstera deliciosa", "unlock_min": 703, "default_x": 1530.0,
 		"texture": "res://assets/den_items/static/plants_2026_12_22/monstera_deliciosa.png", "category": "plant"},
 	{"id": "sash_window", "name": "a tall sash window", "unlock_min": 750, "default_x": 760.0,
-		"texture": "res://assets/den_items/static/windows/sash_window.png",
+		"texture": "res://assets/den_items/static/windows/sash_window.png", "edge_texture": "res://assets/den_items/static/windows/sash_window_edge.png",
 		"icon": "res://assets/den_items/static/windows/sash_window_icon.png",
+		"glass": "res://assets/den_items/static/windows/sash_window_glass.png", "edge_glass": "res://assets/den_items/static/windows/sash_window_edge_glass.png",
 		"mount": "wall", "default_y": 290.0, "category": "furniture"},
 	{"id": "antique_globe", "name": "an antique globe", "unlock_min": 799, "default_x": 200.0,
 		"texture": "res://assets/den_items/static/finds_2026_12_09/antique_globe.png",
@@ -146,8 +157,8 @@ const ITEMS := [
 		"texture": "res://assets/den_items/static/paintings_small/abstract_flowing_lines.png",
 		"mount": "wall", "default_y": 190.0, "category": "art"},
 	{"id": "porthole_window", "name": "a wooden porthole window", "unlock_min": 1380, "default_x": 720.0,
-		"texture": "res://assets/den_items/static/windows_2026_12_22/porthole_window.png",
-		"icon": "res://assets/den_items/static/windows_2026_12_22/porthole_window_icon.png", "glass": "res://assets/den_items/static/windows_2026_12_22/porthole_window_glass.png",
+		"texture": "res://assets/den_items/static/windows_2026_12_22/porthole_window.png", "edge_texture": "res://assets/den_items/static/windows_2026_12_22/porthole_window_edge.png",
+		"icon": "res://assets/den_items/static/windows_2026_12_22/porthole_window_icon.png", "glass": "res://assets/den_items/static/windows_2026_12_22/porthole_window_glass.png", "edge_glass": "res://assets/den_items/static/windows_2026_12_22/porthole_window_edge_glass.png",
 		"mount": "wall", "default_y": 260.0, "category": "furniture"},
 	{"id": "hanging_pothos", "name": "a hanging pothos", "unlock_min": 1437, "default_x": 200.0,
 		"texture": "res://assets/den_items/static/plants_2026_12_25/hanging_pothos.png",
@@ -165,7 +176,7 @@ const ITEMS := [
 		"texture": "res://assets/den_items/static/rugs/celestial_moon_stars_rug.png",
 		"category": "furniture", "flat": true},
 	{"id": "lantern_wall_lamp", "name": "a lantern wall lamp", "unlock_min": 1733, "default_x": 600.0,
-		"texture": "res://assets/den_items/static/wall_2026_12_25/lantern_wall_lamp.png",
+		"texture": "res://assets/den_items/static/wall_2026_12_25/lantern_wall_lamp_front.png", "edge_texture": "res://assets/den_items/static/wall_2026_12_25/lantern_wall_lamp.png", "edge_drawn_right": true,
 		"mount": "wall", "default_y": 210.0, "category": "furniture"},
 	{"id": "barrel_cactus", "name": "a flowering cactus", "unlock_min": 1794, "default_x": 560.0,
 		"texture": "res://assets/den_items/static/plants/barrel_cactus.png", "category": "plant"},
@@ -211,8 +222,8 @@ const ITEMS := [
 		"texture": "res://assets/den_items/static/paintings_small/bohemian_dot_art.png",
 		"mount": "wall", "default_y": 190.0, "category": "art"},
 	{"id": "gothic_dormer_window", "name": "a gothic dormer window", "unlock_min": 2776, "default_x": 1020.0,
-		"texture": "res://assets/den_items/static/windows_2026_12_22/gothic_dormer_window.png",
-		"icon": "res://assets/den_items/static/windows_2026_12_22/gothic_dormer_window_icon.png", "glass": "res://assets/den_items/static/windows_2026_12_22/gothic_dormer_window_glass.png",
+		"texture": "res://assets/den_items/static/windows_2026_12_22/gothic_dormer_window.png", "edge_texture": "res://assets/den_items/static/windows_2026_12_22/gothic_dormer_window_edge.png",
+		"icon": "res://assets/den_items/static/windows_2026_12_22/gothic_dormer_window_icon.png", "glass": "res://assets/den_items/static/windows_2026_12_22/gothic_dormer_window_glass.png", "edge_glass": "res://assets/den_items/static/windows_2026_12_22/gothic_dormer_window_edge_glass.png",
 		"mount": "wall", "default_y": 270.0, "category": "furniture"},
 	{"id": "boston_fern", "name": "a Boston fern", "unlock_min": 2845, "default_x": 1180.0,
 		"texture": "res://assets/den_items/static/plants_2026_12_22/boston_fern.png", "category": "plant"},
@@ -226,16 +237,17 @@ const ITEMS := [
 		"texture": "res://assets/den_items/static/finds_2026_12_09/floor_lamp.png",
 		"category": "furniture"},
 	{"id": "plank_shelf", "name": "a plank shelf", "unlock_min": 3129, "default_x": 1240.0,
-		"texture": "res://assets/den_items/static/wall_2026_12_25/plank_shelf.png",
-		"mount": "wall", "default_y": 180.0, "category": "furniture"},
+		"texture": "res://assets/den_items/static/wall_2026_12_25/plank_shelf.png", "edge_texture": "res://assets/den_items/static/wall_2026_12_25/plank_shelf_edge.png", "edge_surface": Vector2(12.5, 1.5),
+		"mount": "wall", "default_y": 180.0, "surface": true, "surface_inset": 2, "category": "furniture"},
 	{"id": "mandala_rug_hide", "name": "a mandala hide rug", "unlock_min": 3201, "default_x": 687.0,
 		"texture": "res://assets/den_items/static/rugs_mandala/mandala_rug_hide.png",
 		"category": "furniture", "flat": true},
 	{"id": "snake_plant", "name": "a snake plant", "unlock_min": 3273, "default_x": 980.0,
 		"rig": "snake_plant", "category": "plant"},
 	{"id": "round_window", "name": "a round window", "unlock_min": 3346, "default_x": 1480.0,
-		"texture": "res://assets/den_items/static/windows/round_window.png",
+		"texture": "res://assets/den_items/static/windows/round_window.png", "edge_texture": "res://assets/den_items/static/windows/round_window_edge.png",
 		"icon": "res://assets/den_items/static/windows/round_window_icon.png",
+		"glass": "res://assets/den_items/static/windows/round_window_glass.png", "edge_glass": "res://assets/den_items/static/windows/round_window_edge_glass.png",
 		"mount": "wall", "default_y": 180.0, "category": "furniture"},
 	{"id": "african_abstract_painting", "name": "an African abstract painting", "unlock_min": 3419, "default_x": 750.0,
 		"texture": "res://assets/den_items/static/paintings_large/african_abstract_painting.png",
@@ -269,8 +281,8 @@ const ITEMS := [
 		"texture": "res://assets/den_items/static/paintings_large/egyptian_painting.png",
 		"mount": "wall", "default_y": 230.0, "category": "art"},
 	{"id": "triangle_dormer_window", "name": "a triangular attic window", "unlock_min": 4178, "default_x": 1340.0,
-		"texture": "res://assets/den_items/static/windows_2026_12_22/triangle_dormer_window.png",
-		"icon": "res://assets/den_items/static/windows_2026_12_22/triangle_dormer_window_icon.png", "glass": "res://assets/den_items/static/windows_2026_12_22/triangle_dormer_window_glass.png",
+		"texture": "res://assets/den_items/static/windows_2026_12_22/triangle_dormer_window.png", "edge_texture": "res://assets/den_items/static/windows_2026_12_22/triangle_dormer_window_edge.png",
+		"icon": "res://assets/den_items/static/windows_2026_12_22/triangle_dormer_window_icon.png", "glass": "res://assets/den_items/static/windows_2026_12_22/triangle_dormer_window_glass.png", "edge_glass": "res://assets/den_items/static/windows_2026_12_22/triangle_dormer_window_edge_glass.png",
 		"mount": "wall", "default_y": 240.0, "category": "furniture"},
 	{"id": "fireplace_stove", "name": "a wood-burning stove", "unlock_min": 4256, "default_x": 300.0,
 		"anim": "fireplace/stove", "fps": 12.0, "surface": true, "category": "furniture"},
@@ -284,7 +296,7 @@ const ITEMS := [
 		"texture": "res://assets/den_items/static/finds_2026_12_09/fox_bed.png",
 		"category": "furniture"},
 	{"id": "moon_wall_lamp", "name": "a moon wall lamp", "unlock_min": 4573, "default_x": 940.0,
-		"texture": "res://assets/den_items/static/wall_2026_12_25/moon_wall_lamp.png",
+		"texture": "res://assets/den_items/static/wall_2026_12_25/moon_wall_lamp_front.png", "edge_texture": "res://assets/den_items/static/wall_2026_12_25/moon_wall_lamp.png", "edge_drawn_right": true,
 		"mount": "wall", "default_y": 200.0, "category": "furniture"},
 	{"id": "minimalistic_painting_abstract", "name": "a minimalist abstract", "unlock_min": 4653, "default_x": 420.0,
 		"texture": "res://assets/den_items/static/paintings_large/minimalistic_painting_abstract.png",
@@ -323,8 +335,8 @@ const ITEMS := [
 		"texture": "res://assets/den_items/static/finds_2026_12_09/tea_table.png",
 		"category": "furniture"},
 	{"id": "shoji_window", "name": "a shoji window", "unlock_min": 5731, "default_x": 880.0,
-		"texture": "res://assets/den_items/static/windows_2026_12_22/shoji_window.png",
-		"icon": "res://assets/den_items/static/windows_2026_12_22/shoji_window_icon.png", "glass": "res://assets/den_items/static/windows_2026_12_22/shoji_window_glass.png",
+		"texture": "res://assets/den_items/static/windows_2026_12_22/shoji_window.png", "edge_texture": "res://assets/den_items/static/windows_2026_12_22/shoji_window_edge.png",
+		"icon": "res://assets/den_items/static/windows_2026_12_22/shoji_window_icon.png", "glass": "res://assets/den_items/static/windows_2026_12_22/shoji_window_glass.png", "edge_glass": "res://assets/den_items/static/windows_2026_12_22/shoji_window_edge_glass.png",
 		"mount": "wall", "default_y": 275.0, "category": "furniture"},
 	{"id": "minimalistic_painting_fox_01", "name": "a minimalist fox painting", "unlock_min": 5817, "default_x": 750.0,
 		"texture": "res://assets/den_items/static/paintings_large/minimalistic_painting_fox_01.png",
@@ -354,14 +366,15 @@ const ITEMS := [
 		"texture": "res://assets/den_items/static/posters/punk_riot_grrrl_poster.png",
 		"mount": "wall", "default_y": 230.0, "category": "poster"},
 	{"id": "scalloped_shelf", "name": "a scalloped shelf", "unlock_min": 6603, "default_x": 800.0,
-		"texture": "res://assets/den_items/static/wall_2026_12_25/scalloped_shelf.png",
-		"mount": "wall", "default_y": 180.0, "category": "furniture"},
+		"texture": "res://assets/den_items/static/wall_2026_12_25/scalloped_shelf.png", "edge_texture": "res://assets/den_items/static/wall_2026_12_25/scalloped_shelf_edge.png", "edge_surface": Vector2(12.5, 1.5),
+		"mount": "wall", "default_y": 180.0, "surface": true, "surface_inset": 2, "category": "furniture"},
 	{"id": "minimalistic_painting_geometric_face", "name": "a minimalist geometric face", "unlock_min": 6692, "default_x": 200.0,
 		"texture": "res://assets/den_items/static/paintings_large/minimalistic_painting_geometric_face.png",
 		"mount": "wall", "default_y": 150.0, "category": "art"},
 	{"id": "arched_window", "name": "an arched window", "unlock_min": 6781, "default_x": 1120.0,
-		"texture": "res://assets/den_items/static/windows/arched_window.png",
+		"texture": "res://assets/den_items/static/windows/arched_window.png", "edge_texture": "res://assets/den_items/static/windows/arched_window_edge.png",
 		"icon": "res://assets/den_items/static/windows/arched_window_icon.png",
+		"glass": "res://assets/den_items/static/windows/arched_window_glass.png", "edge_glass": "res://assets/den_items/static/windows/arched_window_edge_glass.png",
 		"mount": "wall", "default_y": 270.0, "category": "furniture"},
 	{"id": "hanging_plant", "name": "a hanging plant", "unlock_min": 6871, "default_x": 620.0,
 		"anim": "hanging_plant", "fps": 8.0, "mount": "wall", "default_y": 196.0, "category": "plant"},
@@ -395,8 +408,8 @@ const ITEMS := [
 		"texture": "res://assets/den_items/static/paintings_large/minimalistic_painting_landscape.png",
 		"mount": "wall", "default_y": 150.0, "category": "art"},
 	{"id": "victorian_sash_window", "name": "a Victorian sash window", "unlock_min": 7786, "default_x": 1160.0,
-		"texture": "res://assets/den_items/static/windows_2026_12_22/victorian_sash_window.png",
-		"icon": "res://assets/den_items/static/windows_2026_12_22/victorian_sash_window_icon.png", "glass": "res://assets/den_items/static/windows_2026_12_22/victorian_sash_window_glass.png",
+		"texture": "res://assets/den_items/static/windows_2026_12_22/victorian_sash_window.png", "edge_texture": "res://assets/den_items/static/windows_2026_12_22/victorian_sash_window_edge.png",
+		"icon": "res://assets/den_items/static/windows_2026_12_22/victorian_sash_window_icon.png", "glass": "res://assets/den_items/static/windows_2026_12_22/victorian_sash_window_glass.png", "edge_glass": "res://assets/den_items/static/windows_2026_12_22/victorian_sash_window_edge_glass.png",
 		"mount": "wall", "default_y": 290.0, "category": "furniture"},
 	{"id": "punk_skull_poster_skull_krusher", "name": "a Skull Krusher punk poster", "unlock_min": 7880, "default_x": 200.0,
 		"texture": "res://assets/den_items/static/posters/punk_skull_poster_skull_krusher.png",
@@ -412,7 +425,7 @@ const ITEMS := [
 		"texture": "res://assets/den_items/wool/empty-wool-basket.png", "category": "comfort", "wool_basket": true,
 		"icon": "res://assets/den_items/wool/icon.png"},
 	{"id": "tulip_wall_lamp", "name": "a tulip wall lamp", "unlock_min": 8351, "default_x": 1440.0,
-		"texture": "res://assets/den_items/static/wall_2026_12_25/tulip_wall_lamp.png",
+		"texture": "res://assets/den_items/static/wall_2026_12_25/tulip_wall_lamp_front.png", "edge_texture": "res://assets/den_items/static/wall_2026_12_25/tulip_wall_lamp.png", "edge_drawn_right": true,
 		"mount": "wall", "default_y": 200.0, "category": "furniture"},
 	{"id": "minimalistic_painting_pottery", "name": "a minimalist pottery painting", "unlock_min": 8446, "default_x": 750.0,
 		"texture": "res://assets/den_items/static/paintings_large/minimalistic_painting_pottery.png",
@@ -420,6 +433,7 @@ const ITEMS := [
 	{"id": "stained_glass_window", "name": "a stained glass window", "unlock_min": 8542, "default_x": 700.0,
 		"texture": "res://assets/den_items/static/windows_2026_12_22/stained_glass_window.png", "edge_texture": "res://assets/den_items/static/windows_2026_12_22/stained_glass_window_edge.png",
 		"icon": "res://assets/den_items/static/windows_2026_12_22/stained_glass_window_icon.png",
+		"panes": "res://assets/den_items/static/windows_2026_12_22/stained_glass_window_panes.png", "edge_panes": "res://assets/den_items/static/windows_2026_12_22/stained_glass_window_edge_panes.png",
 		"mount": "wall", "default_y": 300.0, "category": "furniture"},
 	{"id": "pastel_splattered_rug", "name": "a pastel splatter rug", "unlock_min": 8638, "default_x": 728.0,
 		"texture": "res://assets/den_items/static/rugs_large/pastel_splattered_rug.png",
@@ -455,8 +469,8 @@ const ITEMS := [
 		"texture": "res://assets/den_items/static/paintings_large/minimalistic_painting_rock_pile.png",
 		"mount": "wall", "default_y": 190.0, "category": "art"},
 	{"id": "walnut_shelf", "name": "a walnut shelf", "unlock_min": 9712, "default_x": 1080.0,
-		"texture": "res://assets/den_items/static/wall_2026_12_25/walnut_shelf.png",
-		"mount": "wall", "default_y": 180.0, "category": "furniture"},
+		"texture": "res://assets/den_items/static/wall_2026_12_25/walnut_shelf.png", "edge_texture": "res://assets/den_items/static/wall_2026_12_25/walnut_shelf_edge.png", "edge_surface": Vector2(15.0, 1.5),
+		"mount": "wall", "default_y": 180.0, "surface": true, "surface_inset": 5, "category": "furniture"},
 	{"id": "minimalistic_painting_cat", "name": "a minimalist cat painting", "unlock_min": 9811, "default_x": 310.0,
 		"texture": "res://assets/den_items/static/paintings_large/minimalistic_painting_cat.png",
 		"mount": "wall", "default_y": 230.0, "category": "art"},
@@ -523,6 +537,31 @@ const ITEMS := [
 ]
 
 
+## What the room comes with: its own window, two shelves and lamp, which used to be painted
+## into every wallpaper. They're finds like any other to move or put away, but nobody earned
+## them, so they're not in ITEMS: the journal's ladder, the achievements and "N of M" don't
+## count them. They start where they were painted. Made by tools/room_fixtures.py.
+##
+## wall_top: how high its top edge may go on a side wall, for the window whose top starts
+## out of sight.
+const FIXTURES := [
+	{"id": "room_window", "name": "the corner window", "unlock_min": 0, "default_x": 106.0,
+		"texture": "res://assets/den_items/fixtures/window_front_2x.png", "edge_texture": "res://assets/den_items/fixtures/window_side_2x.png",
+		"icon": "res://assets/den_items/fixtures/window_side_icon_2x.png",
+		"glass": "res://assets/den_items/fixtures/window_front_glass_2x.png", "edge_glass": "res://assets/den_items/fixtures/window_side_glass_2x.png",
+		"mount": "wall", "default_y": 282.0, "wall_top": -31.0, "category": "furniture"},
+	{"id": "room_shelf_top", "name": "the top shelf", "unlock_min": 0, "default_x": 266.0,
+		"texture": "res://assets/den_items/fixtures/shelf_2x.png", "edge_texture": "res://assets/den_items/fixtures/shelf_side_2x.png", "edge_surface": Vector2(11.0, 0.5),
+		"mount": "wall", "default_y": 120.0, "surface": true, "surface_inset": 3.5, "category": "furniture"},
+	{"id": "room_shelf_bottom", "name": "the bottom shelf", "unlock_min": 0, "default_x": 266.0,
+		"texture": "res://assets/den_items/fixtures/shelf_2x.png", "edge_texture": "res://assets/den_items/fixtures/shelf_side_2x.png", "edge_surface": Vector2(11.0, 0.5),
+		"mount": "wall", "default_y": 213.0, "surface": true, "surface_inset": 3.5, "category": "furniture"},
+	{"id": "room_lamp", "name": "the room's lamp", "unlock_min": 0, "default_x": 1828.0,
+		"texture": "res://assets/den_items/fixtures/lamp_front_2x.png", "edge_texture": "res://assets/den_items/fixtures/lamp_side_2x.png",
+		"edge_drawn_right": true, "mount": "wall", "default_y": 199.0, "category": "furniture"},
+]
+
+
 ## The drawer's tabs, in the order they're shown. Each is {id, label}.
 ##
 ## Ordered widest-use first rather than alphabetically: furniture and art are where the
@@ -560,7 +599,37 @@ static func find(id: String) -> Dictionary:
 	for item in ITEMS:
 		if item["id"] == id:
 			return item
+	for item in FIXTURES:
+		if item["id"] == id:
+			return item
 	return {}
+
+
+## Came with the room rather than being brought home.
+static func is_fixture(id: String) -> bool:
+	return FIXTURES.any(func(item: Dictionary) -> bool: return item["id"] == id)
+
+
+## A find's picture. One named _2x has two pixels to each of the room's, like the wallpaper,
+## and comes back reporting half its size, so everything that measures it needn't know.
+static func art(path: String) -> Texture2D:
+	var tex: Texture2D = load(path)
+	if tex == null or not path.get_basename().ends_with("_2x"):
+		return tex
+	if not _fine.has(path):
+		var fine := ImageTexture.create_from_image(tex.get_image())
+		fine.set_size_override(Vector2i(tex.get_size()) / 2)
+		_fine[path] = weakref(fine)
+		return fine
+	var kept: Texture2D = (_fine[path] as WeakRef).get_ref()
+	if kept == null:
+		_fine.erase(path)
+		return art(path)
+	return kept
+
+
+## Weak, so nothing outlives the renderer at quit (see DenGlow.falloff).
+static var _fine := {}
 
 
 ## Where an animated find's frames live. Empty for a still one.

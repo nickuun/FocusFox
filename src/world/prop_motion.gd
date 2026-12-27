@@ -42,6 +42,11 @@ var floor_provider := Callable()
 ## `func() -> float` — how far above `position` the art reaches. See the class note.
 var top_extent := Callable()
 
+## `func(at: Vector2) -> Vector2` — the nearest place to `at` a flat find may lie. Set for
+## rugs only: every part of one has to stay on the floor, so it's held there while it's
+## dragged and it slides when thrown instead of flying. See Den._flat_spot.
+var flat_area := Callable()
+
 var velocity := Vector2.ZERO
 var resting := false
 
@@ -113,6 +118,9 @@ var drag_floor := 0.0
 ## down the band toward the camera — that is how its depth is chosen. A hung one follows
 ## freely and the den clamps it once it's let go.
 func drag_to(at: Vector2) -> void:
+	if flat_area.is_valid():
+		_node.position = flat_area.call(at)
+		return
 	_node.position = at
 	clamp_horizontal()
 	if not wall_mounted:
@@ -146,6 +154,12 @@ func step(delta: float) -> void:
 		_node.position.x = _max_x
 		velocity.x = -absf(velocity.x) * bounce
 
+	if flat_area.is_valid():
+		var x := _node.position.x
+		_node.position.x = (flat_area.call(Vector2(x, _floor_y)) as Vector2).x
+		if not is_equal_approx(x, _node.position.x):
+			velocity.x = 0.0
+
 	if _node.position.y < _ceil_y:
 		_node.position.y = _ceil_y
 		velocity.y = absf(velocity.y) * bounce
@@ -157,7 +171,10 @@ func step(delta: float) -> void:
 		# horizontal speed through every bounce and only began to slow down after it had
 		# settled — which is what made finds skate across the room like a puck.
 		velocity.x = move_toward(velocity.x, 0.0, floor_friction * 100.0 * delta)
-		if absf(velocity.y) <= rest_velocity_threshold:
+		# One frame of gravity counts as still. At 60fps that alone is 47, past the
+		# threshold, so a find on the floor re-bounced forever and never came to rest,
+		# and a find that isn't at rest doesn't get its spot saved.
+		if absf(velocity.y) <= maxf(rest_velocity_threshold, gravity * delta):
 			velocity.y = 0.0
 			if absf(velocity.x) <= rest_velocity_threshold:
 				velocity = Vector2.ZERO
@@ -180,6 +197,8 @@ func begin_drag() -> void:
 func end_drag(mouse_velocity: Vector2) -> float:
 	velocity = (mouse_velocity * throw_boost).limit_length(max_throw_speed)
 	resting = false
+	if flat_area.is_valid():
+		velocity.y = 0.0
 	if not wall_mounted:
 		return 0.0
 	# Back on the nail where you left it — no flight, just a rock that damps out. How

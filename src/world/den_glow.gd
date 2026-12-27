@@ -16,14 +16,15 @@ extends PointLight2D
 ## flicker.
 const FINDS := {
 	"lamp": {"at": Vector2(0.0, -122.0), "kind": "lamp"},
-	"lantern_wall_lamp": {"at": Vector2(-2.0, -31.0), "kind": "sconce"},
-	"tulip_wall_lamp": {"at": Vector2(-9.0, -47.0), "kind": "sconce"},
-	"moon_wall_lamp": {"at": Vector2(-4.0, -49.0), "kind": "sconce"},
+	"room_lamp": {"at": Vector2(-9.0, -67.0), "front": Vector2(0.0, -50.0), "kind": "sconce"},
+	"lantern_wall_lamp": {"at": Vector2(-2.0, -31.0), "front": Vector2(0.0, -32.0), "kind": "sconce"},
+	"tulip_wall_lamp": {"at": Vector2(-9.0, -47.0), "front": Vector2(0.0, -45.0), "kind": "sconce"},
+	"moon_wall_lamp": {"at": Vector2(-4.0, -49.0), "front": Vector2(4.0, -50.0), "kind": "sconce"},
 	"fireplace_brick": {"at": Vector2(-3.0, -45.0), "kind": "fire"},
 	"fireplace_concrete": {"at": Vector2(-2.0, -48.0), "kind": "fire"},
 	"fireplace_darkwood": {"at": Vector2(-3.0, -42.0), "kind": "fire"},
 	"fireplace_gothic": {"at": Vector2(-1.0, -64.0), "kind": "fire"},
-	"fireplace_industrial": {"at": Vector2(0.0, -71.0), "kind": "fire"},
+	"fireplace_industrial": {"at": Vector2(0.0, -62.0), "kind": "fire"},
 	"fireplace_marble": {"at": Vector2(-1.0, -50.0), "kind": "fire"},
 	"fireplace_modern": {"at": Vector2(-1.0, -46.0), "kind": "fire"},
 	"fireplace_stone": {"at": Vector2(-2.0, -60.0), "kind": "fire"},
@@ -61,6 +62,16 @@ static func attach(find_id: String, to: Node2D) -> void:
 	glow.position = spec.at
 	glow._kind = KINDS[spec.kind]
 	to.add_child(glow)
+
+
+## Follows a lamp that's swapped view or been mirrored for the other side wall. `at` is for
+## the side view; `front` is the same spot on the front view, for lamps that have one.
+static func follow(find_id: String, art: Sprite2D, edge: bool) -> void:
+	var glow := art.get_node_or_null("Glow") as DenGlow
+	if glow != null:
+		var spec: Dictionary = FINDS[find_id]
+		var at: Vector2 = spec.at if edge else spec.get("front", spec.at)
+		glow.position = Vector2(-at.x, at.y) if art.flip_h else at
 
 
 ## A light only reaches the canvas layers in its range, 0 to 0 unless told otherwise,

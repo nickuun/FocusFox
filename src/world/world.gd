@@ -204,6 +204,7 @@ var _boot_skip := false
 ## style from settings — F9 still swaps it in to flick through the clips the game
 ## never plays (sit, stalk) and to check one against the other.
 var _room_pan := 0.0
+var _room_fox: RoomFox
 var _room_dragging := false
 var _room_drag_from := 0.0
 var _room_drag_pan := 0.0
@@ -366,6 +367,9 @@ func _unhandled_key_input(event: InputEvent) -> void:
 		# F10 sends a leaf gust or a shooting star now.
 		if event.keycode == KEY_F9:
 			_sky.time_scale = 0.0 if _sky.time_scale > 0.0 else 1.0
+			# Carries on from a --sky-hour pin rather than staying stuck on it, so a day can
+			# be filmed from a chosen hour.
+			_sky.hour_override = -1.0
 			get_viewport().set_input_as_handled()
 			return
 		if event.keycode == KEY_F10:
@@ -387,10 +391,12 @@ func _unhandled_input(event: InputEvent) -> void:
 	if _mode != Mode.HOME or not is_instance_valid(_preview_fox) or not _room_fox_present():
 		return
 	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
-		# get_fox_radius() accounts for both the body scale cosmetics apply and the fact
-		# that the two art styles are different sizes.
-		if _preview_fox.global_position.distance_to(get_global_mouse_position()) <= _desktop_fox.get_fox_radius(_preview_fox):
+		if _room_fox.is_hit((event as InputEventMouseButton).position):
+			_room_fox.stand()
 			_preview_fox.call("pulse_click")
+			# The click was the fox's, so it mustn't also pick up a find behind it.
+			_room_dragging = false
+			get_viewport().set_input_as_handled()
 
 
 func _setup_clock() -> void:
@@ -590,6 +596,7 @@ func _setup_den() -> void:
 	_floor.name = "Floor"
 	_floor.position = _background.position
 	_floor.scale = _background.scale
+	_floor.light_mask |= DenSky.FLOOR_LIGHT
 	_room.add_child(_floor)
 	_room.move_child(_floor, _background.get_index() + 1)
 
@@ -597,14 +604,14 @@ func _setup_den() -> void:
 	_den.name = "Den"
 	_room.add_child(_den)
 
-	# Behind everything in the room: the wall's window glass is cut out, and this is
-	# what shows through it.
+	# Draws nothing itself: every window shows its piece of this one sky.
 	_sky = DenSky.new()
 	_sky.name = "Sky"
 	_sky.mode = _sky_mode
 	_room.add_child(_sky)
 	_room.move_child(_sky, 0)
-	_sky.tint_targets = [_background, _floor, _den, _preview_fox]
+	# The fox lives inside the den (below), so the den's tint reaches it too.
+	_sky.tint_targets = [_background, _floor, _den]
 	_sky.room_width = _room_width()
 	_apply_sky_debug_args()
 	_apply_room_style()
@@ -616,6 +623,11 @@ func _setup_den() -> void:
 	_den.placement_changed.connect(_on_den_placement_changed)
 	_den_inventory.place_requested.connect(_on_den_place_requested)
 	_den.refresh(_stats.total_focus(), false)
+	_room_fox = RoomFox.new()
+	_room_fox.name = "RoomFox"
+	add_child(_room_fox)
+	_room_fox.setup(_preview_fox, _den, func() -> Rect2:
+		return Rect2(-_room.position.x, 0.0, DESIGN_SIZE.x, DESIGN_SIZE.y))
 
 
 func _on_sky_selected(index: int) -> void:
@@ -715,6 +727,8 @@ func _set_mode(mode: Mode) -> void:
 	for label in _version_labels:
 		label.visible = not den
 	_apply_den_dim(home or den)
+	if _room_fox != null:
+		_room_fox.set_drawer_open(den)
 
 	_short_button.visible = choose
 	_focus_button.visible = choose
@@ -775,10 +789,8 @@ func _apply_den_dim(full: bool) -> void:
 # read as an annexe to the menu rather than as the room the menu opens onto, which is
 # the opposite of the point of a wide room.
 #
-# What that costs: the preview fox is room furniture (world.tscn parents it inside Room
-# at x 481), so it pans away with everything else and HOME can open on a stretch of room
-# with no fox in it. Deliberate — the fox has a place in its den rather than tracking the
-# camera. The pinned chrome (stats panel, buttons, labels) lands where it was drawn
+# The fox is in the room too, so it pans away with everything else, and comes trotting
+# after you once the view settles (room_fox.gd). The pinned chrome (stats panel, buttons, labels) lands where it was drawn
 # regardless, so only the backdrop changes.
 
 ## Puts the den's chosen wallpaper and floor up.
@@ -972,11 +984,13 @@ func _on_start_pressed() -> void:
 		return
 	Audio.play("click")
 	_is_starting = true
+	_room_fox.stand()
 	_preview_fox.call("pulse_click")
 	await get_tree().create_timer(0.14).timeout
 	# Drop the fox onto the desktop but keep the launcher open so the user can
 	# choose what kind of session they're starting.
 	_desktop_fox.spawn_fox(_desktop_fox.get_preview_screen_position(_preview_fox))
+	_desktop_fox.face(_room_fox.facing())
 	_is_starting = false
 
 
@@ -1662,6 +1676,7 @@ func _play_intro() -> void:
 	await t3.finished
 
 	_intro_running = false
+	_room_fox.start_roaming()
 	_maybe_show_welcome()
 
 

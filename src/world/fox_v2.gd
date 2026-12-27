@@ -62,9 +62,11 @@ const CLIPS := {
 
 	# The best clip in the set and the one everything else is sized against: a clean
 	# 12-frame cycle whose ends meet (0.89x the average frame-to-frame change).
+	# Its anchor x is where the head and body line up with idle_02's, not the middle of its
+	# box (117.5): the tail swings wider, and the fox lurched 5px on every start and stop.
 	"walk": {
 		"frames": 12, "fps": 12.0, "art_scale": 1.0,
-		"playback": Playback.LOOP, "anchor": Vector2(117.5, 177.0),
+		"playback": Playback.LOOP, "anchor": Vector2(112.0, 177.0),
 	},
 	# Breathing, curled up. Ends meet (0.91x). Slow — 20 frames at 8fps is a 2.5s breath.
 	"sleep": {
@@ -371,6 +373,8 @@ func clip_names() -> Array:
 func set_facing(direction: float) -> void:
 	if absf(direction) > 0.01:
 		flip_h = (direction < 0.0) != (ART_FACES < 0.0)
+		if CLIPS.has(String(animation)):
+			_apply_clip_transform(String(animation))  # the anchor mirrors too
 		_place_accessory()
 
 
@@ -486,7 +490,12 @@ func _apply_clip_transform(clip: String) -> void:
 	scale = Vector2.ONE * (art * display_scale)
 	# Negated because `offset` moves the texture, and we want the anchor to land on the
 	# node's origin rather than the frame's top-left corner.
-	offset = -(spec["anchor"] as Vector2)
+	var anchor: Vector2 = spec["anchor"]
+	# A flipped sprite mirrors inside its own frame, so the anchor is as far from the other
+	# side. Without this a fox facing right hops at every clip whose anchor is off-centre.
+	if flip_h and sprite_frames != null and sprite_frames.get_frame_count(clip) > 0:
+		anchor.x = sprite_frames.get_frame_texture(clip, 0).get_size().x - anchor.x
+	offset = -anchor
 	_place_accessory()
 
 

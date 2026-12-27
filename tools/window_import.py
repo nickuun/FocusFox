@@ -22,7 +22,8 @@ nothing. That partial alpha is what finds them: a pane is a big connected patch 
 between GLASS_LO and GLASS_HI, and anything else partial (antialiased edges) is too thin
 to count. The panes keep their partial alpha in the output, so the live sky is seen
 through her tint rather than replacing it. A window with no such panes (stained glass) gets
-no masks and no sky.
+no masks and no sky; STAINED ones get <id>_panes.png and <id>_edge_panes.png instead, the
+drawing with only its coloured panes left, which den_stained_glass.gd lights from outside.
 
 Scale: one factor for every window, so a big bay window stays bigger than a modern one,
 as she drew them. 0.08 puts the arched window near 172px, against the old 136px
@@ -53,14 +54,17 @@ WINDOWS = {
     "planter_window": "Pretty Plant Window",
     "stained_glass_window": "Stained Glass Window",
     "bay_window_seat": "Window Seat Window",
-    # Art forge windows, kept 2026-12-25. Front views only so far: the side walls show the
-    # front until an _Angle.png is added beside it (then add its keys to den_catalog.gd).
+    # Art forge windows, kept 2026-12-25. Their _Angle.png (and the stained glass one) come
+    # from tools/side_views_import.py --cut.
     "porthole_window": "Round Porthole Window",
     "gothic_dormer_window": "Gothic Dormer Window",
     "triangle_dormer_window": "Triangle Dormer Window",
     "shoji_window": "Shoji Window",
     "victorian_sash_window": "Victorian Sash Window",
 }
+
+# Painted with solid coloured panes: no sky through them, so they're lit instead.
+STAINED = {"stained_glass_window"}
 
 # Height in the den for windows that aren't on Kayleigh's 1728x2304 canvas, where SCALE
 # would be wrong. (id, view) -> pixels.
@@ -71,6 +75,11 @@ HEIGHTS = {
     ("shoji_window", "Front"): 136,
     ("victorian_sash_window", "Front"): 160,
     ("stained_glass_window", "Angle"): 175,
+    ("porthole_window", "Angle"): 113,
+    ("gothic_dormer_window", "Angle"): 145,
+    ("triangle_dormer_window", "Angle"): 97,
+    ("shoji_window", "Angle"): 143,
+    ("victorian_sash_window", "Angle"): 168,
 }
 
 
@@ -116,6 +125,37 @@ def shrink(art: Image.Image, glass: np.ndarray, box: tuple, scale: float = SCALE
     return out, mask
 
 
+def stained_panes(small: Image.Image) -> Image.Image:
+    """Only the coloured panes of an opaque stained glass drawing, and the leading between.
+
+    Teal and green are only ever glass, so they mark out where the panes are; amber is
+    close to the wood, so it only counts with them on three sides, and only when yellower than wood.
+    """
+    a = np.asarray(small).copy()
+    r, g, b = (a[..., i].astype(int) for i in range(3))
+    opaque = a[..., 3] > 0
+    cool = opaque & (g > r + 4)
+    amber = opaque & (r >= g) & (r > 150) & ((g - b) * 100 >= (r - b) * 52)
+    lead = opaque & (np.maximum(np.maximum(r, g), b) < 90) & (r - b < 22)
+    left = np.maximum.accumulate(cool, 1)
+    right = np.maximum.accumulate(cool[:, ::-1], 1)[:, ::-1]
+    up = np.maximum.accumulate(cool, 0)
+    down = np.maximum.accumulate(cool[::-1], 0)[::-1]
+    keep = cool | ((amber | lead) & (left.astype(int) + right + up + down >= 3))
+    # Corner panes and the blended pixels round each one: amber-coloured, touching a pane.
+    yellowish = opaque & (r > 90) & ((g - b) * 100 >= (r - b) * 45)
+    for _ in range(4):
+        near = np.zeros_like(keep)
+        for d in (1, 2):  # 2 steps over a line of leading
+            near[d:] |= keep[:-d]
+            near[:-d] |= keep[d:]
+            near[:, d:] |= keep[:, :-d]
+            near[:, :-d] |= keep[:, d:]
+        keep |= near & yellowish
+    a[~keep] = 0
+    return Image.fromarray(a, "RGBA")
+
+
 def icon(front: Image.Image, mask: Image.Image | None) -> Image.Image:
     if mask is None:
         return front
@@ -147,6 +187,8 @@ def main() -> None:
             small.save(OUT / f"{wid}{suffix}.png")
             if mask is not None:
                 mask.save(OUT / f"{wid}{suffix}_glass.png")
+            if wid in STAINED:
+                stained_panes(small).save(OUT / f"{wid}{suffix}_panes.png")
             if view == "Front":
                 icon(small, mask).save(OUT / f"{wid}_icon.png")
             print(f"  {wid}{suffix}: {small.size[0]}x{small.size[1]}, "
