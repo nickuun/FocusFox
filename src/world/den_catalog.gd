@@ -637,7 +637,7 @@ const ANIM_DIR := "res://assets/den_items/animated/"
 
 
 ## Where a rigged plant's parts live.
-const RIG_DIR := "res://assets/den_items/plants/"
+const RIG_DIR := "res://assets/den_items/plants_older/"
 
 
 ## A folder of frames rather than one image — built as an AnimatedProp. See the ITEMS
