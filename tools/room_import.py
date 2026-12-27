@@ -2,27 +2,23 @@
 
     python tools/room_import.py --manifest tools/room_styles.json
 
-The den is drawn as two layers: a WALL (a whole-room image: back wall, side walls,
-window, shelves, lamp) with a FLOOR on top of it, cut to the room's floor outline. So any
-wall goes with any floor. What makes that work is that every delivery is painted to the
-same room template (see "template" in the manifest): the same corners, the same floor
-line, the window and both shelves in the same spots. The shelves matter most, because
-den.gd lands finds on them at fixed heights (BAKED_SHELVES).
+The den is drawn as two layers: a WALL (a whole-room image: back wall and side walls) with
+a FLOOR on top of it, cut to the room's floor outline. So any wall goes with any floor. What
+makes that work is that every delivery is painted to the same room template (see "template"
+in the manifest): the same corners, the same floor line.
+
+Walls are painted empty. The room's window, shelves and lamp are finds the player can move
+(den_catalog.gd's FIXTURES), so a wall delivered with them painted on needs them taken off
+first: tools/clean_walls.py.
 
 What it does:
-  1. Walls: checked for size and saved as WebP. A wall marked "empty" (painted without
-     window, shelves or lamp) gets the template's "fixtures" put back first., a tenth the size of her JPEGs with no
-     visible difference. A wall's own painted floor doesn't matter: the floor layer
-     covers it. The window glass is cut out (template "glass"), so the live sky drawn
-     behind the room shows through it. A new wall must paint its glass the same flat
-     pale blue as the others for the cut to find it; check it against night.
+  1. Walls: checked for size and saved as WebP, a tenth the size of the JPEGs with no visible
+     difference. A wall's own painted floor doesn't matter: the floor layer covers it.
   2. Floors: cut to the floor outline, everything above it made transparent, saved as
      WebP (it keeps the transparency at a fraction of a PNG's size).
   3. Writes src/world/room_catalog.gd, the list the game picks from.
-  4. Writes review sheets to build/room_sheets/: every wall's shelves next to the
-     template's, every wall with the default floor (the seams), every floor on the
-     default wall. The shelf check is by eye, on purpose: matching a shelf against a
-     busy wallpaper by computer is unreliable, and a person spots it in a second.
+  4. Writes review sheets to build/room_sheets/: every wall with the default floor (the
+     seams), every floor on the default wall.
 
 The deliveries sit in assets/background/backgrounds/ and assets/background/Floors/, each
 with a .gdignore so Godot doesn't import 40-odd full-size images into the build. The
@@ -54,88 +50,6 @@ def floor_mask(size: tuple[int, int], outline: list, lift: int) -> Image.Image:
     pts += [(w * SUPERSAMPLE, h * SUPERSAMPLE), (0, h * SUPERSAMPLE)]
     ImageDraw.Draw(big).polygon(pts, fill=255)
     return big.resize((w, h), Image.LANCZOS)
-
-
-def glass_alpha(im: Image.Image, glass: dict) -> Image.Image:
-    """The wall's opacity with the window glass cut out, so the live sky shows through.
-
-    Every wall paints the same window with the same flat pale-blue glass, so the glass is
-    found by colour: clearly bluer than it is red, and light. Only inside `box` (the
-    window's neighbourhood: the cats and tropical walls have blue in their pattern) and
-    only in blobs of at least `min_area` pixels (the panes, not a stray blue fleck).
-
-    The cut is grown by `grow` pixels and softened by `soften`: the painted glass shades
-    into the frame over a pixel or two, and leaving those pixels in draws a faint daytime-
-    blue outline round the panes that shows up at night.
-    """
-    import numpy as np
-    from PIL import ImageFilter
-
-    x0, y0, x1, y1 = glass["box"]
-    rgb = np.asarray(im.convert("RGB").crop((x0, y0, x1, y1))).astype(int)
-    r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
-    blue = (b > r + 40) & (b > g + 5) & (b > 170) & (r > 110)
-
-    # Keep only the big blobs: a plain 4-neighbour flood fill, labelling as it goes.
-    keep = np.zeros_like(blue)
-    seen = np.zeros_like(blue)
-    h, w = blue.shape
-    for sy, sx in zip(*np.nonzero(blue)):
-        if seen[sy, sx]:
-            continue
-        stack, blob = [(sy, sx)], []
-        seen[sy, sx] = True
-        while stack:
-            y, x = stack.pop()
-            blob.append((y, x))
-            for ny, nx in ((y + 1, x), (y - 1, x), (y, x + 1), (y, x - 1)):
-                if 0 <= ny < h and 0 <= nx < w and blue[ny, nx] and not seen[ny, nx]:
-                    seen[ny, nx] = True
-                    stack.append((ny, nx))
-        if len(blob) >= glass["min_area"]:
-            ys, xs = zip(*blob)
-            keep[list(ys), list(xs)] = True
-
-    # The glass is rimmed with a pale highlight where it meets the frame, white-grey
-    # rather than blue, so the colour test above leaves it behind. Creep outwards into
-    # light pixels that aren't warm: the brown frame stops it, the rim doesn't.
-    rim = (b >= r - 15) & ((r + g + b) > 330)
-    for _ in range(glass.get("rim", 0)):
-        grown = keep.copy()
-        grown[1:] |= keep[:-1]
-        grown[:-1] |= keep[1:]
-        grown[:, 1:] |= keep[:, :-1]
-        grown[:, :-1] |= keep[:, 1:]
-        keep = keep | (grown & rim)
-
-    cut = Image.fromarray((keep * 255).astype("uint8"))
-    if glass.get("grow", 0):
-        cut = cut.filter(ImageFilter.MaxFilter(glass["grow"] * 2 + 1))
-    if glass.get("soften", 0):
-        cut = cut.filter(ImageFilter.GaussianBlur(glass["soften"]))
-    alpha = Image.new("L", im.size, 255)
-    alpha.paste(Image.eval(cut, lambda v: 255 - v), (x0, y0))
-    return alpha
-
-
-def add_fixtures(im: Image.Image, template: dict, name: str, problems: list) -> Image.Image:
-    """An empty wall (no window, shelves or lamp painted on) with the room's own pieces put back.
-
-    Shelves and windows are going to be placeable, so new wallpapers are painted empty and
-    the pieces live on their own (template "fixtures": transparent PNGs cut from the plain
-    wall, each with the spot it came from). Until placing them is in the game, every empty
-    wall gets them back exactly where the template has them, so it looks and behaves like
-    the others: the shelves sit where BAKED_SHELVES expects, and the window keeps its
-    pale-blue glass for glass_alpha() to cut.
-    """
-    room = im.convert("RGBA")
-    for piece in template.get("fixtures", []):
-        path = ROOT / piece["src"]
-        if not path.exists():
-            problems.append(f"{name}: fixture {piece['src']} is missing")
-            continue
-        room.alpha_composite(Image.open(path).convert("RGBA"), tuple(piece["at"]))
-    return room.convert("RGB")
 
 
 def fit_to_template(im: Image.Image, size: tuple[int, int], name: str, problems: list) -> Image.Image | None:
@@ -241,17 +155,6 @@ def write_sheets(dest: Path, template: dict, walls: list, floors: list, default_
     dest.mkdir(parents=True, exist_ok=True)
     outline = template["floor_outline"]
 
-    # Shelves: the area around both shelves, with the template's shelf tops in magenta.
-    sx0, sy0, sx1, sy1 = template["shelf_review_box"]
-    tiles = []
-    for e in walls:
-        crop = e["image"].crop((sx0, sy0, sx1, sy1)).convert("RGB")
-        d = ImageDraw.Draw(crop)
-        for x, y, width in template["shelves"]:
-            d.line([(x - sx0, y - sy0), (x - sx0 + width, y - sy0)], fill=(255, 0, 255), width=2)
-        tiles.append(labelled(crop.resize((crop.width // 2, crop.height // 2)), e["id"]))
-    grid(tiles, 6).save(dest / "walls_shelves.png")
-
     # Seams: every wall under the default floor, at the two corners and the middle.
     boxes = [(0, 560, 700, 960), (1600, 560, 2300, 960), (3204, 560, 3904, 960)]
     tiles = []
@@ -303,13 +206,11 @@ def main() -> None:
         im = fit_to_template(Image.open(src), size, spec["id"], problems)
         if im is None:
             continue
-        if spec.get("empty"):
-            im = add_fixtures(im, template, spec["id"], problems)
+        if not spec.get("empty"):
+            problems.append(f"{spec['id']}: has the window, shelves and lamp painted on; run tools/clean_walls.py on it")
+            continue
         out = walls_out / f"{spec['id']}.webp"
-        wall = im.convert("RGB").convert("RGBA")
-        if "glass" in template:
-            wall.putalpha(glass_alpha(im, template["glass"]))
-        wall.save(out, quality=90, method=6)
+        im.convert("RGB").save(out, quality=90, method=6)
         written.add(out)
         walls.append({**spec, "res": "res://" + out.relative_to(ROOT).as_posix(), "image": im.convert("RGB")})
 
