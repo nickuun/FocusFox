@@ -35,6 +35,8 @@ class_name ThrowableProp
 ## drags freely in both axes instead of only lifting off the floor, and settles the
 ## moment you let go. The den decides what counts as wall — see DenCatalog.is_wall.
 @export var wall_mounted := false
+## Hangs from the ceiling by its top, so letting go swings it rather than rocks it.
+var hangs := false
 
 ## How far a hung find rocks when you let go of it — pixels of sideways sway per
 ## unit of throw speed, capped, then damped back to true. Purely cosmetic.
@@ -86,6 +88,7 @@ var _dragging := false
 var _drag_offset := Vector2.ZERO
 var _last_mouse := Vector2.ZERO
 var _mouse_velocity := Vector2.ZERO
+var _swinging: Tween
 
 
 func _init() -> void:
@@ -203,6 +206,9 @@ func _input(event: InputEvent) -> void:
 
 
 func _begin_drag() -> void:
+	if _swinging != null:
+		_swinging.kill()
+		rotation = 0.0
 	_dragging = true
 	_drag_offset = position - _mouse()
 	motion.begin_drag()
@@ -233,6 +239,9 @@ func _end_drag() -> void:
 func _swing_from(pixels: float) -> void:
 	var rest_x := roundf(position.x)
 	position.x = rest_x
+	if hangs:
+		_swing_by_top(clampf(pixels / 20.0, -0.3, 0.3))
+		return
 	var offset_px := roundf(pixels)
 	if is_zero_approx(offset_px):
 		return
@@ -240,6 +249,28 @@ func _swing_from(pixels: float) -> void:
 	var tw := create_tween()
 	tw.tween_property(self, "position:x", rest_x, wall_settle_time) \
 		.set_trans(Tween.TRANS_ELASTIC).set_ease(Tween.EASE_OUT)
+
+
+## Swings about the top of the art. `position` is the bottom of it, so that travels round.
+func _swing_by_top(angle: float) -> void:
+	var rest := position
+	if absf(angle) < 0.01:
+		return
+	var up := Vector2(0.0, -_top_extent())
+	if _swinging != null:
+		_swinging.kill()
+	_swinging = create_tween()
+	_swinging.tween_method(func(t: float) -> void:
+		if _dragging:
+			rotation = 0.0
+			return
+		# A pendulum running down: three swings, each smaller than the last.
+		rotation = angle * sin(t * TAU * 3.0) * pow(1.0 - t, 1.6)
+		position = rest + up - up.rotated(rotation), 0.0, 1.0, 3.4)
+	_swinging.tween_callback(func() -> void:
+		if not _dragging:
+			rotation = 0.0
+			position = rest)
 
 
 ## Pins the prop exactly here and stops it simulating. For hung finds, which have no

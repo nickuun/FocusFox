@@ -35,6 +35,7 @@ const WALLS := [
 	{"id": "autumn_leaves", "label": "Autumn Leaves", "texture": "res://assets/background/room/walls/autumn_leaves.webp"},
 	{"id": "cloud_sky", "label": "Cloudy Sky", "texture": "res://assets/background/room/walls/cloud_sky.webp"},
 	{"id": "ivy", "label": "Ivy & Eucalyptus", "texture": "res://assets/background/room/walls/ivy.webp"},
+	{"id": "constellation", "label": "Constellations", "texture": "res://assets/background/room/walls/constellation.webp"},
 	{"id": "retro_seventies", "label": "Retro Seventies", "texture": "res://assets/background/room/walls/retro_seventies.webp"},
 ]
 

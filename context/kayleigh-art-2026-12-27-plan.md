@@ -1,7 +1,8 @@
 # Wiring in Kayleigh's December 25-27 art
 
-Status: plan only, nothing here is built yet. The art is on `main` (commits `2fe8403` and
-`620463c`); the game work is on `dev`.
+Status: steps 1-7 are built (2026-12-27). What's left is the questions for Kayleigh and the
+"Later" list. `tools/drop_2026_12_27.py` holds the table of all 239 pieces: names, sizes,
+sets, light spots. Run it to cut the art again after changing a source picture.
 
 ## What arrived
 
@@ -19,7 +20,7 @@ Status: plan only, nothing here is built yet. The art is on `main` (commits `2fe
 | Tapestries | 6 | back wall | ready, on one sheet |
 | Constellation wallpaper | 1 | wall | already clean, no painted window |
 
-About 239 new finds and a wallpaper. The den has 160 finds today.
+About 239 new finds and a wallpaper. The den had 160 finds before it.
 
 ## Questions for Kayleigh
 
@@ -34,14 +35,23 @@ About 239 new finds and a wallpaper. The den has 160 finds today.
 5. The hot chocolate mug has a version without steam, and so do the six in deco 15. Are
    those for animated steam?
 
-## Decision for Nicholas: how 400 finds are earned
+## How 400 finds are earned
+
+**Built as suggested below:** small deco and desk plants come in themed sets, everything else
+is single. That makes 308 rewards. The last arrives at 201.6 hours, and on average there is
+one about every 40 minutes. The numbers are at the top of `tools/den_progression.py`.
+
+A player who already has finds and is suddenly owed more than four gets them in the drawer,
+with one banner, so an update never fills a room they've arranged.
+
+What was weighed up:
 
 The last find arrives at 11,963 focus minutes, about 199 hours. Carrying on at the same pace
 would put the last new one past 500 hours.
 
 **Suggested:** give the small pieces (deco and desk plants) out in sets. One find brings home
 a themed set of three to six (the fondue night, the sculptures, the mugs), and lamps and
-furniture stay single. That is roughly 150 new rewards instead of 239, spread among the
+furniture stay single. That is about 150 new rewards instead of 239, spread among the
 existing ones so new things turn up from the first week, with shorter gaps late on so the
 last one doesn't drift too far past 200 hours. Finds a player already has never vanish.
 

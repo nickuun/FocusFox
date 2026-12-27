@@ -40,9 +40,29 @@ const KINDS := {
 		"switch_at": 0.35, "fade": 0.7, "flicker": 0.0},
 	"sconce": {"colour": Color(1.0, 0.74, 0.46), "radius": 170.0, "day": 0.0, "night": 0.95,
 		"switch_at": 0.35, "fade": 0.7, "flicker": 0.0},
+	"small": {"colour": Color(1.0, 0.72, 0.42), "radius": 130.0, "day": 0.0, "night": 0.85,
+		"switch_at": 0.35, "fade": 0.7, "flicker": 0.0},
 	"fire": {"colour": Color(1.0, 0.58, 0.28), "radius": 210.0, "day": 0.18, "night": 0.85,
 		"switch_at": -1.0, "fade": 0.0, "flicker": 0.14},
 }
+
+## Where a find's light is and what sort: from the list above, or from its own catalog entry.
+static func spec_for(find_id: String) -> Dictionary:
+	if FINDS.has(find_id):
+		return FINDS[find_id]
+	var item := DenCatalog.find(find_id)
+	if not item.has("glow"):
+		return {}
+	var spec := {"at": item["glow"], "kind": "sconce"}
+	if item.has("glow_front"):
+		spec["front"] = item["glow_front"]
+	if DenCatalog.is_ceiling(item):
+		spec["kind"] = "lamp"
+	elif not DenCatalog.is_wall(item):
+		# Something on legs lights the room; something for a table lights the table.
+		spec["kind"] = "lamp" if spec["at"].y < -75.0 else "small"
+	return spec
+
 
 ## How dark the room is: 0 in daylight, 1 at night. Set by DenSky.
 static var darkness := 0.0
@@ -54,9 +74,9 @@ var _phase := 0.0
 
 ## Gives a find its light, if it's one that has one.
 static func attach(find_id: String, to: Node2D) -> void:
-	if not FINDS.has(find_id):
+	var spec := spec_for(find_id)
+	if spec.is_empty():
 		return
-	var spec: Dictionary = FINDS[find_id]
 	var glow := DenGlow.new()
 	glow.name = "Glow"
 	glow.position = spec.at
@@ -69,7 +89,7 @@ static func attach(find_id: String, to: Node2D) -> void:
 static func follow(find_id: String, art: Sprite2D, edge: bool) -> void:
 	var glow := art.get_node_or_null("Glow") as DenGlow
 	if glow != null:
-		var spec: Dictionary = FINDS[find_id]
+		var spec := spec_for(find_id)
 		var at: Vector2 = spec.at if edge else spec.get("front", spec.at)
 		glow.position = Vector2(-at.x, at.y) if art.flip_h else at
 

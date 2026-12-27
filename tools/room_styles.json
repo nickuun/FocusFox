@@ -69,6 +69,7 @@
     {"id": "autumn_leaves", "label": "Autumn Leaves", "src": "Autumn Leaves_Clean.png", "empty": true},
     {"id": "cloud_sky", "label": "Cloudy Sky", "src": "Cloudy Sky_Clean.png", "empty": true},
     {"id": "ivy", "label": "Ivy & Eucalyptus", "src": "Ivy & Eucalyptus_Clean.png", "empty": true},
+    {"id": "constellation", "label": "Constellations", "src": "Constellation Wallpaper_Room.png", "empty": true, "painted": "Constellation Wallpaper_Clean.png"},
     {"id": "retro_seventies", "label": "Retro Seventies", "src": "Retro Seventies_Clean.png", "empty": true}
   ],
   "floors": [

@@ -9,19 +9,18 @@ seventy.
 
     unlock_min(i) = CEILING * (i / (SLOTS - 1)) ** POWER
 
-CEILING is 6250 focus minutes, which is what "Legend of the Little Fox" already asks for
-(250 sessions at the 25-minute default). The den is designed against the same player the
-achievements already assume exists.
+CEILING is 12000 focus minutes, 200 hours, where the ladder already ended with 160 finds.
+Kayleigh's December 27 drop doubled the rewards, and rather than carry on to 500 hours they
+were fitted into the same stretch: something new turns up about every 45 minutes.
 
-POWER 1.4 rather than a straight line: linear to 104 hours puts the second find four
-hours in, so a player's first session would earn nothing. 1.4 is the gentlest curve that
-still pays out on the first session, and it never leaves more than three and a half
-sessions between finds.
+POWER 1.2 keeps the opening as it was (the third find at the end of the first session, ten
+by the eighth) with twice as many rungs behind it.
 
-SLOTS is the size of the ladder, not the number of finds. It is fixed at 101 — the target
-catalog size — so that adding find #71 does not reprice the seventy that came before it.
-A catalog smaller than SLOTS simply uses the first N rungs and finishes early, which is
-the right behaviour while the set is still being drawn.
+SLOTS is the size of the ladder, not the number of finds, so adding a find or two doesn't
+reprice the ones before it. Past SLOTS the curve simply carries on.
+
+A set of small things (`with` in the catalog) is one rung: its pieces are kept next to the
+find that stands for it and share its time.
 
 --- The order ----------------------------------------------------------------
 
@@ -42,6 +41,7 @@ rules below say which one it is.
 
     python tools/den_progression.py --dry-run     # print the ladder, change nothing
     python tools/den_progression.py               # rewrite den_catalog.gd
+    python tools/den_progression.py --keep-order  # leave the order alone, only put times on
 
 Nothing else in the file is touched: comments, textures, categories and every other field
 survive untouched, because entries are moved and re-stamped whole rather than rebuilt.
@@ -55,13 +55,12 @@ from pathlib import Path
 
 CATALOG = Path(__file__).resolve().parent.parent / "src/world/den_catalog.gd"
 
-# Focus minutes for the last rung. 6250 = 250 sessions at 25 minutes each, which is what
-# the "Legend of the Little Fox" achievement asks for.
-CEILING = 6250.0
+# Focus minutes for the last rung.
+CEILING = 12000.0
 # The ladder's length, deliberately the TARGET catalog size rather than the current one —
 # see the module note. Adding finds fills empty rungs instead of repricing the set.
-SLOTS = 101
-POWER = 1.4
+SLOTS = 306
+POWER = 1.2
 
 # The default session length the curve is described against.
 SESSION_MINUTES = 25
@@ -69,8 +68,8 @@ SESSION_MINUTES = 25
 ## Rungs whose time is set by hand rather than by the curve, as {index: minutes}. Keep
 ## them in order with their neighbours — next_find() walks the catalog assuming it's sorted.
 ##
-## Rung 2 (the third find, after the desk plant and the lamp) would be 26 minutes on the
-## curve: a first session at the 25-minute default would end one minute short of it. Pinned
+## Rung 2 (the third find, after the desk plant and the lamp) would be 29 minutes on the
+## curve: a first session at the 25-minute default would end just short of it. Pinned
 ## to the default so the first full session ends with something new landing in the room.
 PINNED = {2: SESSION_MINUTES}
 
@@ -195,9 +194,8 @@ def place_loud(ordered: list[dict]) -> list[dict]:
     the interleave rather than before, because moving one find shifts every rung after it
     and the milestones have to be measured against the final order.
     """
-    # A milestone past the end of the catalog has no rung to land on yet — the 250-session
-    # one sits at rung 101 and there are seventy finds. Those are dropped rather than
-    # clamped onto the last entry, where several would pile up on one rung.
+    # A milestone past the end of the catalog has no rung to land on. Those are dropped rather
+    # than clamped onto the last entry, where several would pile up on one rung.
     targets = []
     for sessions in MILESTONE_SESSIONS:
         minutes = sessions * SESSION_MINUTES
@@ -248,6 +246,7 @@ def report(ordered: list[dict]) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--keep-order", action="store_true")
     args = parser.parse_args()
 
     text = CATALOG.read_text(encoding="utf-8")
@@ -255,9 +254,16 @@ def main() -> None:
     if not entries:
         raise SystemExit("no catalog entries found — has den_catalog.gd changed shape?")
 
-    ordered = order(entries)
-    if len(ordered) != len(entries):
-        raise SystemExit(f"ordering lost entries: {len(entries)} in, {len(ordered)} out")
+    # The rest of a set rides along with the find that stands for it.
+    riders: dict[str, list[dict]] = {}
+    for e in entries:
+        lead = re.search(r'"with": "(\w+)"', e["block"])
+        if lead:
+            riders.setdefault(lead.group(1), []).append(e)
+    rungs = [e for e in entries if '"with": "' not in e["block"]]
+    ordered = place_loud(rungs) if args.keep_order else order(rungs)
+    if len(ordered) + sum(map(len, riders.values())) != len(entries) or not set(riders) <= {e["id"] for e in rungs}:
+        raise SystemExit("ordering lost entries, or a set has no first piece")
     if ordered[0]["id"] != OPENING[0]:
         raise SystemExit(f"{OPENING[0]} must be the first find, got {ordered[0]['id']}")
 
@@ -266,7 +272,7 @@ def main() -> None:
         print("\nDry run: nothing written.")
         return
 
-    blocks = [restamp(e["block"], unlock_for(i)) for i, e in enumerate(ordered)]
+    blocks = [restamp(b["block"], unlock_for(i)) for i, e in enumerate(ordered) for b in [e, *riders.get(e["id"], [])]]
     CATALOG.write_text(head + "\n".join(blocks) + tail, encoding="utf-8")
     print(f"\nWrote {len(blocks)} entries to {CATALOG}")
 

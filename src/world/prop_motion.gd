@@ -31,6 +31,8 @@ var max_throw_speed := 2600.0
 var rest_velocity_threshold := 22.0
 var margin := 48.0
 var wall_mounted := false
+## For what hangs from the ceiling: the height it stays at however it's dragged.
+var hang_y := INF
 var wall_swing := 0.004
 var wall_swing_max := 6.0
 var wall_settle_time := 0.9
@@ -123,6 +125,8 @@ func drag_to(at: Vector2) -> void:
 		return
 	_node.position = at
 	clamp_horizontal()
+	if hang_y != INF:
+		_node.position.y = hang_y
 	if not wall_mounted:
 		# The *bare* floor, ignoring shelves, so carrying something across the bookshelf
 		# doesn't stop it dead at shelf height. maxf against drag_floor lets the cursor

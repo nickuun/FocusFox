@@ -1,5 +1,10 @@
 # Den progression — the unlock curve for ~101 finds
 
+> **Now (2026-12-27):** the den has 399 finds in 308 rewards, because themed sets count once.
+> The curve is `CEILING = 12000`, `POWER = 1.2`, and the last find comes home at 201.6 hours.
+> The live numbers are in `tools/den_progression.py`; the rest of this page is the original
+> reasoning, written for about 101 finds.
+
 The catalogue went from 9 finds to 70 in two sessions, and the unlock times came along as
 placeholders: flat 30-minute steps I invented, ending at 1460 minutes. With couches fixed,
 more plants, and whatever else lands, the target is **about 101 finds**. This is the plan

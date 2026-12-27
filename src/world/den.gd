@@ -144,6 +144,12 @@ const SUPPORT_TOLERANCE := 14.0
 const FLOOR_Z := 10
 const FLAT_Z := 8
 const WALL_Z := 5
+## Lights on the ceiling hang nearer than the wall and what's on it, but behind the furniture.
+const CEILING_Z := 7
+## How near the room's ends one may hang.
+const CEILING_MARGIN := 40.0
+## More new finds than this in one go are put in the drawer. See refresh().
+const CATCH_UP := 4
 
 ## How wide a find's shadow is relative to the find. Under 1 because a shadow running
 ## the full width of the art reads as a puddle rather than as contact.
@@ -175,6 +181,7 @@ var floor_id := RoomCatalog.DEFAULT_FLOOR
 var store_zone := Callable()
 
 var _items := {}         # id -> Node2D (ThrowableProp or AnimatedProp), only while it's out
+var _surfaces := []      # the ids of those that can be stood on
 var _shadows := {}       # id -> Sprite2D, the contact shadow under it
 var _views := {}         # id -> -1 left side wall, 0 back wall, 1 right side wall (two-view finds)
 var _positions := {}     # id -> Vector2 (saved resting spot)
@@ -211,6 +218,9 @@ func _ready() -> void:
 	_banner.add_theme_font_override("font", FONT)
 	_banner.add_theme_font_size_override("font_size", 22)
 	_banner.add_theme_color_override("font_color", Color(0.30, 0.19, 0.11))
+	# A cream edge, so it still reads over dark wallpaper and whatever hangs behind it.
+	_banner.add_theme_color_override("font_outline_color", Color(1.0, 0.96, 0.87))
+	_banner.add_theme_constant_override("outline_size", 6)
 	_banner.position = Vector2(160, 150)
 	_banner.size = Vector2(640, 40)
 	_banner.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
@@ -224,12 +234,19 @@ func _ready() -> void:
 ## player left out is put back where it was.
 func refresh(focus_seconds: float, allow_reveal: bool) -> void:
 	var focus_min := int(focus_seconds / 60.0)
+	# A lot at once isn't a session's haul, it's a game that has grown since this den was
+	# saved. That goes in the drawer: nobody wants forty things dropped in their room.
+	var fresh := 0
+	for item in ITEMS:
+		if _is_due(item, focus_min) and not _earned.get(item["id"], false) and not DenCatalog.is_extra(item):
+			fresh += 1
+	var catching_up := fresh > CATCH_UP and found_count() > 0
 	# The room's own pieces first, so there are shelves for the finds to land on.
 	for item in DenCatalog.FIXTURES + ITEMS:
 		var id: String = item["id"]
 		# Once home, always home: adding finds to the catalog re-times the ladder, and a
 		# find the player already has mustn't vanish because its rung moved later.
-		if focus_min < int(item["unlock_min"]) and not bool(_earned.get(id, false)):
+		if not _is_due(item, focus_min):
 			continue
 		if not DenCatalog.has_art(item):
 			continue  # promised by the journal, but there's no sprite to place yet
@@ -238,13 +255,21 @@ func refresh(focus_seconds: float, allow_reveal: bool) -> void:
 			# The fox drops a new find in the room itself. Only once — after that
 			# it's the player's to store.
 			_earned[id] = true
-			_placed[id] = true
+			_placed[id] = DenCatalog.is_fixture(id) or not (catching_up or DenCatalog.is_extra(item))
 		if _placed.get(id, false) and not _items.has(id):
 			_create_item(item, allow_reveal and first_time and not DenCatalog.is_fixture(id))
 	if found_count() > 0:
 		Achievements.on_item_unlocked(found_count())
+	if catching_up:
+		_show_banner("Your fox brought home %d new things! They're in the drawer." % fresh, 0.0 if allow_reveal else 4.0)
 	_save()
 	placement_changed.emit()
+
+
+## Whether a find should be home by now. A set's pieces come with the one that stands for it.
+func _is_due(item: Dictionary, focus_min: int) -> bool:
+	return focus_min >= int(item["unlock_min"]) or bool(_earned.get(item["id"], false)) \
+		or (DenCatalog.is_extra(item) and bool(_earned.get(item["with"], false)))
 
 
 func reset_layout() -> void:
@@ -253,6 +278,7 @@ func reset_layout() -> void:
 	for id in _shadows.keys():
 		_free_shadow(id)
 	_items.clear()
+	_surfaces.clear()
 	_views.clear()
 	_positions.clear()
 	_interacting.clear()
@@ -359,8 +385,8 @@ func catalog_size() -> int:
 ## always there, so they aren't finds here or below.
 func found_count() -> int:
 	var out := 0
-	for id in _earned:
-		if not DenCatalog.is_fixture(id):
+	for item in ITEMS:
+		if _earned.get(item["id"], false) and not DenCatalog.is_extra(item):
 			out += 1
 	return out
 
@@ -368,10 +394,17 @@ func found_count() -> int:
 ## How many of those are out in the room rather than sitting in the drawer.
 func placed_count() -> int:
 	var out := 0
-	for id in _earned:
-		if _placed.get(id, false) and not DenCatalog.is_fixture(id):
+	for item in ITEMS:
+		if not DenCatalog.is_extra(item) and _reward_out(item):
 			out += 1
 	return out
+
+
+## Any piece of a set in the room puts the set in the room.
+func _reward_out(item: Dictionary) -> bool:
+	if _earned.get(item["id"], false) and _placed.get(item["id"], false):
+		return true
+	return item.has("set") and DenCatalog.extras_of(item["id"]).any(func(e: Dictionary) -> bool: return _placed.get(e["id"], false))
 
 
 ## The whole catalog with this den's state folded in, for the journal's Den page to
@@ -384,15 +417,17 @@ func ladder(focus_seconds: float) -> Array:
 	var focus_min := int(focus_seconds / 60.0)
 	var out := []
 	for item in ITEMS:
+		if DenCatalog.is_extra(item):
+			continue
 		var id: String = item["id"]
 		var at := int(item["unlock_min"])
 		out.append({
 			"id": id,
-			"name": str(item.get("name", "a find")),
+			"name": DenCatalog.reward_name(item),
 			"unlock_min": at,
 			"texture": _texture_for(item),
 			"earned": bool(_earned.get(id, false)),
-			"placed": is_placed(id),
+			"placed": _reward_out(item),
 			"remaining": maxi(0, at - focus_min),
 		})
 	return out
@@ -409,6 +444,8 @@ func restore_defaults() -> void:
 			continue
 		var wall := DenCatalog.is_wall(item)
 		var default_y: float = float(item.get("default_y", FLOOR_Y)) if wall else FLOOR_Y
+		if DenCatalog.is_ceiling(item):
+			default_y = _prop_size(_items[id]).y
 		var spot := Vector2(float(item["default_x"]), default_y)
 		_positions[id] = spot
 		(_items[id] as Node2D).call("drop_at", spot)
@@ -460,6 +497,7 @@ func store(id: String) -> void:
 		(spr as WoolBasket).stop_contents()
 	_placed[id] = false
 	_items.erase(id)
+	_surfaces.erase(id)
 	_views.erase(id)
 	_interacting.erase(id)
 	_held.erase(id)
@@ -515,6 +553,9 @@ func _clamp_to_room(item: Dictionary, at: Vector2) -> Vector2:
 	if not DenCatalog.is_wall(item):
 		# Only the letting-go point is clamped. Where it lands is gravity's business.
 		return Vector2(clampf(at.x, FLOOR_MARGIN_LEFT, right), clampf(at.y, ROOM_TOP, ROOM_BOTTOM))
+	if DenCatalog.is_ceiling(item):
+		var hung := _texture_for(item).get_size()
+		return Vector2(clampf(at.x, CEILING_MARGIN + hung.x * 0.5, room_width - CEILING_MARGIN - hung.x * 0.5), hung.y)
 	if DenCatalog.has_edge_view(item):
 		return _clamp_two_view(item, at)
 	var tex := _texture_for(item)
@@ -651,20 +692,15 @@ func floor_for(x: float, from_y: float, asking_id: String) -> float:
 		return best  # a rug lies on the floor, never on a shelf or a table
 	var cutoff := from_y - SUPPORT_TOLERANCE
 
-	for id in _items:
+	for id in _surfaces:
 		if id == asking_id:
-			continue
-		var item := DenCatalog.find(id)
-		if item.is_empty() or not DenCatalog.is_surface(item):
 			continue
 		var spr := _items[id] as Node2D
 		var size := _prop_size(spr)
-		if size == Vector2.ZERO:
+		if size == Vector2.ZERO or absf(x - spr.position.x) > size.x * 0.5:
 			continue
 		var top := _surface_top(id, x)
 		if top < cutoff or top >= best:
-			continue
-		if absf(x - spr.position.x) > size.x * 0.5:
 			continue
 		best = top
 
@@ -755,6 +791,8 @@ func _prop_size(spr: Node2D) -> Vector2:
 ## sits within that band is up to _stack — see FLOOR_Z.
 func _band_for(id: String) -> int:
 	var item := DenCatalog.find(id)
+	if not item.is_empty() and DenCatalog.is_ceiling(item):
+		return CEILING_Z
 	if not item.is_empty() and DenCatalog.is_wall(item):
 		return WALL_Z
 	if not item.is_empty() and DenCatalog.is_flat(item):
@@ -858,6 +896,9 @@ func _create_item(item: Dictionary, reveal: bool) -> void:
 		else:
 			still.set_script(THROWABLE)
 		still.wall_mounted = wall
+		if DenCatalog.is_ceiling(item):
+			still.hangs = true
+			still.motion.hang_y = size.y  # its top stays at the top of the room
 		# Anchor at the base, so `position` is the bottom edge. Everything downstream —
 		# the floor line, the wall band, the saved spot — is then one comparable number
 		# regardless of how tall the art is, and the reveal grows up out of the floor
@@ -873,7 +914,7 @@ func _create_item(item: Dictionary, reveal: bool) -> void:
 		still.floor_provider = floor_for.bind(id)
 		still.bound_left = WALL_MARGIN_LEFT if wall else FLOOR_MARGIN_LEFT
 		still.bound_right = room_width - ROOM_MARGIN_RIGHT
-		if DenCatalog.has_edge_view(item):
+		if DenCatalog.has_edge_view(item) or DenCatalog.is_ceiling(item):
 			still.bound_left = SIDE_WALL_PAD
 			still.bound_right = room_width - SIDE_WALL_PAD
 		still.drag_floor = 0.0 if wall else FLOOR_NEAR
@@ -887,6 +928,8 @@ func _create_item(item: Dictionary, reveal: bool) -> void:
 	var default_y: float = float(item.get("default_y", FLOOR_Y)) if wall else FLOOR_Y
 	if DenCatalog.is_flat(item):
 		default_y = FLAT_TOP_FAR + size.y + FLAT_DEFAULT_GAP
+	elif DenCatalog.is_ceiling(item):
+		default_y = size.y
 	spr.position = _positions.get(id, Vector2(item["default_x"], default_y))
 	if DenCatalog.is_flat(item):
 		# Also what moves a rug saved partway up the wall, from before rugs had a limit.
@@ -921,6 +964,8 @@ func _create_item(item: Dictionary, reveal: bool) -> void:
 	DenStainedGlass.attach(id, spr)
 
 	_items[id] = spr
+	if DenCatalog.is_surface(item):
+		_surfaces.append(id)
 	if DenCatalog.has_edge_view(item):
 		_views[id] = 2  # no view yet, so the first apply always runs
 		_apply_wall_view(id)
@@ -973,12 +1018,14 @@ func _reveal(spr: Node2D, item: Dictionary) -> void:
 	tw.tween_property(spr, "modulate:a", 1.0, 0.4)
 	tw.tween_property(spr, "scale", Vector2.ONE, 0.55).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 	Audio.play("unlock")
-	_show_banner("Your fox brought home %s!" % item.get("name", "a find"))
+	_show_banner("Your fox brought home %s!%s" % [DenCatalog.reward_name(item), " The rest is in the drawer." if item.has("set") else ""])
 
 
-func _show_banner(text: String) -> void:
+func _show_banner(text: String, after := 0.0) -> void:
 	_banner.text = text
 	var tw := create_tween()
+	if after > 0.0:
+		tw.tween_interval(after)
 	tw.tween_property(_banner, "modulate:a", 1.0, 0.4)
 	tw.tween_interval(2.2)
 	tw.tween_property(_banner, "modulate:a", 0.0, 0.6)
