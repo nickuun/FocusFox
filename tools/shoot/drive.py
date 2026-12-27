@@ -36,7 +36,11 @@ FFMPEG_REC = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-filter_com
 
 
 class Abort(RuntimeError):
-    pass
+    """This take can't go on."""
+
+
+class HandsOn(Abort):
+    """Someone touched the mouse: stop the whole shoot."""
 
 
 # The recorder draws the real Windows cursor as a white box, so takes are recorded with it
@@ -241,7 +245,7 @@ class Driver:
             print(f"(cursor drift {dx},{dy} at {(x, y)} - tolerated)")
         if dx > 60 or dy > 60:
             expected, self._last = self._last, None
-            raise Abort(f"the mouse moved by hand (expected {expected}, at {(x, y)})")
+            raise HandsOn(f"the mouse moved by hand (expected {expected}, at {(x, y)})")
 
     def _check_target(self):
         x, y = self._cursor()
@@ -373,6 +377,14 @@ class Driver:
                 inp.ki = KI(0, ord(ch), flags, 0, None)
                 user32.SendInput(1, ctypes.byref(inp), ctypes.sizeof(INP))
             time.sleep(random.uniform(0.6, 1.4) / cps)
+
+    def key(self, vk):
+        """Press one key, only if the game is in front."""
+        if self._pid_of(user32.GetForegroundWindow()) not in self.allowed:
+            raise Abort("refusing to press a key: the game isn't the foreground window")
+        user32.keybd_event(vk, 0, 0, 0)
+        time.sleep(0.05)
+        user32.keybd_event(vk, 0, 2, 0)
 
     # --- capture ---------------------------------------------------------------
     def still(self, out: str | Path):

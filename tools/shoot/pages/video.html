@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Watching</title>
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}iframe,video{border:0;width:100%;height:100%;object-fit:cover}
+/* The cursor passes over this window on its way elsewhere; a hover would bring up the controls. */
+#shield{position:fixed;inset:0;z-index:9}</style>
+</head><body><div id="p"></div><div id="shield"></div><script>
+// ?file=<video file url>&start=<seconds> plays a file; ?v=<YouTube id>&start=<seconds> plays
+// YouTube. Muted and looped, no controls. dress.py serves this over http for YouTube, which
+// refuses to play inside a page opened straight from disk.
+const q = new URLSearchParams(location.search), start = +(q.get("start") || 0);
+if (q.get("file")) {
+  const v = Object.assign(document.createElement("video"), {src: q.get("file"), muted: true, autoplay: true, loop: true});
+  v.addEventListener("loadedmetadata", () => { if (start < v.duration) v.currentTime = start; }, {once: true});
+  document.getElementById("p").replaceWith(v);
+} else {
+  const id = q.get("v"), api = document.createElement("script");
+  // YouTube turns captions on by itself when a video is muted; this turns them off again.
+  const quiet = e => { e.target.unloadModule("captions"); };
+  window.onYouTubeIframeAPIReady = () => new YT.Player("p", {
+    host: "https://www.youtube-nocookie.com", videoId: id,
+    playerVars: {autoplay: 1, mute: 1, loop: 1, playlist: id, controls: 0, rel: 0, iv_load_policy: 3, disablekb: 1, start},
+    events: {onReady: e => { e.target.mute(); e.target.playVideo(); quiet(e); }, onStateChange: quiet, onApiChange: quiet},
+  });
+  api.src = "https://www.youtube.com/iframe_api";
+  document.body.append(api);
+}
+</script></body></html>

@@ -35,15 +35,23 @@ cheap.
 
 | Take | What's in it |
 |---|---|
-| 01_launch | The desktop, then the game opens: splash, the room, a boop |
-| 02_settings | Settings panel: fox colours, size, timer lengths |
-| 03_den_decorate | Dragging a plant and a painting into the den |
-| 04_journal | Flipping through the journal: today, logbook, history, den, achievements |
-| 05_desktop_fox | The fox on the desktop: booped, carried over windows, thrown |
-| 06_colours_on_desktop | Colour changes on the big desktop fox, Rainbow included |
-| 07_ambient_desktop | No cursor, about 60s of the fox just living on the desktop (B-roll) |
-| 08_break_yarn | A break: the yarn drops, she chases it, it gets flung around |
-| 09_focus_session | Type a task, start a focus session, she sleeps; at 30x speed the session finishes on camera |
+| 01_launch | The game opens over the desktop |
+| 02_settings | Fox colours, size and timer settings |
+| 03_den_decorate | An empty den gets furnished |
+| 04_journal | Flipping through the journal |
+| 05_desktop_fox | Fox hops out, booped, carried, thrown |
+| 06_colours_on_desktop | Colour changes on the big fox |
+| 07_ambient_desktop | The fox living on the desktop, no cursor |
+| 08_break_yarn | She chases the yarn, it gets flung |
+| 09_focus_session | A whole focus session, sped up |
+| 10_asleep_while_you_work | Asleep under the typing, no cursor |
+| 11_den_day_to_night | The den goes from day to night |
+| 12_room_cosy | Finished den: cosy |
+| 13_room_empty | The den on day one |
+| 14_room_autumn | Finished den: autumn |
+| 15_room_garden | Finished den: garden |
+| 16_room_gothic | Finished den: gothic, at night |
+| 17_room_seventies | Finished den: seventies |
 
 - **Video:** 2560x1600, 60fps (the laptop's screen, so 16:10). For a 16:9 frame, crop to
   2560x1440. Cropping off the top keeps the taskbar, which helps sell "it's your PC".

@@ -40,13 +40,11 @@ def checks():
     procs = running()
     for exe, why in CHATTY.items():
         if exe in procs:
-            problems.append(f"Quit {why}: it's running")
+            notes.append(f"{why} is running: quit it if you'd rather not risk it on camera")
     if reg(r"Software\Microsoft\Windows\CurrentVersion\Notifications\Settings",
            "NOC_GLOBAL_SETTING_TOASTS_ENABLED") != 0:
-        notes.append("Turn on Do Not Disturb (Win+N, bell icon). Windows doesn't expose a "
-                     "reliable flag for it, so this can't be verified; check it by eye")
-    if reg(r"Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced", "HideIcons") != 1:
-        problems.append("Hide desktop icons: right-click the desktop -> View -> Show desktop icons")
+        notes.append("Do Not Disturb can't be checked from here (Win+N, bell icon). A pop-up only "
+                     "costs you a reshoot of that take")
     if "obs64.exe" not in procs:
         problems.append("Start OBS (with Tools -> WebSocket Server Settings -> Enable ticked)")
     else:
@@ -63,8 +61,6 @@ def checks():
                          capture_output=True, text=True).stdout
     if "desktop-moon" in out and "--editor" not in out.split("desktop-moon")[0][-200:]:
         problems.append("Focus Fox is already running: close it so the shoot starts from the splash")
-    if not (HERE / "fixture").exists():
-        problems.append("No filming save yet: decorate the den, then `python tools/shoot/save.py snapshot`")
     notes.append("Your wallpaper and the taskbar's pinned apps will be on camera: happy with both?")
     return problems, notes
 

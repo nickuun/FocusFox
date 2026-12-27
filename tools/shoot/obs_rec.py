@@ -69,7 +69,10 @@ class ObsRecorder:
                 break
             time.sleep(0.1)
         time.sleep(1.0)
-        if self.target.exists():
-            self.target.unlink()
+        if self.target.exists():  # a reshoot never destroys the take before it
+            old = self.target.parent / "previous"
+            old.mkdir(exist_ok=True)
+            stamp = time.strftime("%Y-%m-%d_%H%M%S", time.localtime(self.target.stat().st_mtime))
+            shutil.move(str(self.target), str(old / f"{self.target.stem}_{stamp}{self.target.suffix}"))
         shutil.move(str(path), str(self.target))
         self.target = None

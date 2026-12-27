@@ -10,8 +10,30 @@ h1{font-size:34px;margin:0 0 22px}
 <div class="bar"><span>B</span><span><i>I</i></span><span><u>U</u></span><span>H1</span><span>•</span><span>“ ”</span></div>
 <main>
 <h1>Why we take breaks</h1>
-<p>Attention isn't a tap you can leave running. Most of us can hold real focus for somewhere between twenty and fifty minutes before it starts to fray: we reread the same sentence, we check a tab we didn't need, we drift.</p>
-<p>The trick isn't to push through that. It's to plan for it. Work in short, honest blocks, then step away properly: stand up, look at something far away, make a cup of tea, and come back while the thread is still warm.</p>
-<p>It sounds too simple to matter. But a day built from small blocks has edges, and edges make it easier to start. The hardest part of a long task is rarely the middle; it's the first five minutes.</p>
-<p>So: one block at a time.<span class="caret"></span></p>
-</main></body></html>
+<div id="t"></div>
+</main>
+<script>
+// Types itself, slowly and a little unevenly, so there's work going on behind the fox.
+// Starts again at the top once it's done.
+const text = [
+  "I am going to finish this essay today.",
+  "Attention isn't a tap you can leave running. Most of us can hold real focus for somewhere between twenty and fifty minutes before it starts to fray: we reread the same sentence, we check a tab we didn't need, we drift.",
+  "The trick isn't to push through that. It's to plan for it. Work in short, honest blocks, then step away properly: stand up, look at something far away, make a cup of tea, and come back while the thread is still warm.",
+  "It sounds too simple to matter. But a day built from small blocks has edges, and edges make it easier to start.",
+];
+const box = document.getElementById("t"), caret = document.createElement("span");
+caret.className = "caret";
+const wait = ms => new Promise(r => setTimeout(r, ms));
+(async () => {
+  for (;;) {
+    box.replaceChildren();
+    for (const line of text) {
+      const p = document.createElement("p"), n = document.createTextNode("");
+      p.append(n, caret); box.append(p);
+      for (const c of line) { n.data += c; await wait(45 + Math.random() * 70 + (".,:".includes(c) ? 260 : 0)); }
+      await wait(900);
+    }
+    await wait(6000);
+  }
+})();
+</script></body></html>
