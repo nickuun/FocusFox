@@ -18,7 +18,9 @@ from collections import deque
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter
+
+import harmonise
 
 DIR = Path(__file__).resolve().parent.parent / "assets/den_items/fixtures"
 WINDOW_AT = 65          # where the window's cut-out sat in the room, x
@@ -103,6 +105,41 @@ def pad(name, box, to):
     return out
 
 
-window()
-pad("shelf_top.png", (314, 102), (0, 1)).save(DIR / "shelf_2x.png")
-pad("lamp.png", (126, 180), (0, 0)).save(DIR / "lamp_side_2x.png")
+def shelf():
+    """Drawn here, at the room's own pixel size, in the window's wood. The shelf cut out of
+    the old wallpaper was smeared, had its left end sliced off and carried half a shadow."""
+    out = Image.new("RGBA", (157, 51), (0, 0, 0, 0))
+    d = ImageDraw.Draw(out)
+    line, dark, shade, wood, light, top = [(62, 28, 22), (108, 62, 47), (132, 78, 58), (160, 102, 76), (178, 118, 88), (198, 140, 106)]
+    for x in (20, 119):  # the brackets, a little narrower at the foot
+        for y in range(17, 44):
+            inset = round(3 * (y - 17) / 26)
+            left, right = x + inset, x + 17 - inset
+            d.line([(left, y), (right, y)], fill=dark if y < 21 else shade)
+            if y > 21:
+                d.line([(left + 1, y), (left + 2, y)], fill=wood)
+            d.line([(right - 3, y), (right, y)], fill=dark)
+            d.point([(left, y), (right, y)], fill=line)
+        d.rectangle([x + 2, 40, x + 15, 43], fill=wood, outline=line)
+    for y in range(1, 6):  # the top, seen a little from above
+        d.line([(6 - y, y), (150 + y, y)], fill=top)
+    d.rectangle([0, 6, 156, 17], fill=wood)
+    d.line([(1, 6), (155, 6)], fill=light)
+    d.rectangle([1, 15, 155, 16], fill=shade)
+    for x, y, n in ((9, 9, 26), (30, 12, 18), (52, 10, 34), (80, 13, 22), (97, 9, 17), (110, 11, 30), (134, 13, 14)):
+        d.line([(x, y), (x + n, y)], fill=shade)  # the grain
+        d.line([(x + 4, y + 1), (x + n - 5, y + 1)], fill=light)
+    d.line([(5, 1), (151, 1)], fill=line)
+    for y in range(1, 6):
+        d.point([(6 - y, y), (150 + y, y)], fill=line)
+    d.line([(0, 6), (0, 17)], fill=line)
+    d.line([(156, 6), (156, 17)], fill=line)
+    d.line([(0, 17), (156, 17)], fill=line)
+    out.resize((314, 102), Image.NEAREST).save(DIR / "shelf_2x.png")
+
+
+if __name__ == "__main__":
+    window()
+    shelf()
+    pad("lamp.png", (126, 180), (0, 0)).save(DIR / "lamp_side_2x.png")
+    harmonise.run()

@@ -63,6 +63,7 @@ Needs Pillow.
 
 from __future__ import annotations
 
+import sys
 import argparse
 import json
 import re
@@ -397,3 +398,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+    if "--dry-run" not in sys.argv:
+        import harmonise
+        harmonise.run()  # onto the den's one look; see context/den-art-style.md
