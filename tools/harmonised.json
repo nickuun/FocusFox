@@ -1,0 +1,3954 @@
+{
+"assets/background/room/floors/black_carpet.webp": {
+"done": "3f18fd95bc534c1b2fb36bfc50280655b915bf01",
+"from": "7a926de205da6f22cfc1d69b3c58b181d0d9465d"
+},
+"assets/background/room/floors/black_shag.webp": {
+"done": "117f72706c4d8b1e3e04a2358a7a856023038f82",
+"from": "985979b3173bbff8da17d6c1df520897c39a921d"
+},
+"assets/background/room/floors/black_shag_2.webp": {
+"done": "e025c15dc09fba935f8e7d9fae112f74517fe111",
+"from": "7aac2e5c9ae3f331c0ee97433e562c473c6b7eb3"
+},
+"assets/background/room/floors/chevron_walnut.webp": {
+"done": "2cb9855be522d4d72a94ca0f233b42edb02d6c1b",
+"from": "16448c941c03ce32cc52ee70414722e95045e4ce"
+},
+"assets/background/room/floors/clean_oak.webp": {
+"done": "335512fa1b79afa1d89dbd15354cb1c940ae6c8c",
+"from": "0486a90cc7b5ff2a2d9dc422d11047ef50eb9957"
+},
+"assets/background/room/floors/cream_carpet.webp": {
+"done": "429c5c51e57b090b7a89eba91e1ddc9d16178ab0",
+"from": "033d179dedc36d1c005a3fbf6fbddb928c3e3b1f"
+},
+"assets/background/room/floors/dark_wood.webp": {
+"done": "b45dbf5ee752874c4f0be4b6b55dd0a3688d5930",
+"from": "02674eaa7b7154f6fe1d7d5c960751417ac989fa"
+},
+"assets/background/room/floors/dark_wood_2.webp": {
+"done": "4b7d4a3a1a180d4b0c2db2af72f16ce16598e0dc",
+"from": "ef2f12500cf6b8309d58cd5aeccd9897ab9a6c6d"
+},
+"assets/background/room/floors/grey_shag.webp": {
+"done": "0888da1e6b5609b147c4fc4e44e4000bb61a5820",
+"from": "5d451bc8e024eea282a5ec1bb277a9ad037706e4"
+},
+"assets/background/room/floors/grey_shag_2.webp": {
+"done": "eea2db71eff969b9177b8262d44639ae07a7a007",
+"from": "8502ffb7c54b2a527aa96a580ce1f575ef84c04a"
+},
+"assets/background/room/floors/herringbone.webp": {
+"done": "4ec9cb8a2d15979897b4390ea29b5b038710ae4b",
+"from": "6a593689b468f6e43c5f56d59af9f04b78e1feaa"
+},
+"assets/background/room/floors/honey_oak.webp": {
+"done": "1e7456b6947426463f199abee0815d5fe2f638c6",
+"from": "f24699651d248289ea4b07e37887ce9a172e7e44"
+},
+"assets/background/room/floors/light_wood.webp": {
+"done": "f8e073fdaf5eba8027cecf50871764d0d2f9da95",
+"from": "a6948e69240b1aa37083d174b5afba59a05d967b"
+},
+"assets/background/room/floors/planks_black.webp": {
+"done": "146530d09d7d97826348e5e073b00c8bad4b1cf7",
+"from": "e4d7241b56f881fe6b6612c2a92661f44cc1fed9"
+},
+"assets/background/room/floors/planks_dark.webp": {
+"done": "bce8d95cf81e4fb80e0188d5a837d6693baadd25",
+"from": "b79c9be633344dcf6588fae80ae315c75e92ce5b"
+},
+"assets/background/room/floors/planks_light.webp": {
+"done": "15b34a133100f4753939a23094c44cb181e3071a",
+"from": "0df088714be5b239d26db7070bf2f36bc1b239bc"
+},
+"assets/background/room/floors/planks_oak.webp": {
+"done": "0b5c765ad4f3e9492285fd6776435a66e7c7945f",
+"from": "b313005e7cd8d48ab8a744ff5dcb338ba0206939"
+},
+"assets/background/room/floors/planks_warm.webp": {
+"done": "640f1b993d6a7b09e30add0ceb9359c3cc0472d9",
+"from": "fd77fdeaa51110f782869e8b343aa1e8746801f2"
+},
+"assets/background/room/floors/sisal.webp": {
+"done": "c13efe8788c58f454a13349650e69dfb1924cc2f",
+"from": "372b3e32c8e3016b9b58e7b25d90e5fd8170f676"
+},
+"assets/background/room/floors/walnut.webp": {
+"done": "9652d75b4e8c173bbae437de79ba65afa0620147",
+"from": "c79dbbfc400c839bd32469a8761a05ef47f2c0b9"
+},
+"assets/background/room/floors/white_shag.webp": {
+"done": "199ebbe76b8429efea16db7f29ba1e0e953b6778",
+"from": "330b8ef9c0f5c41389b69df802561ac134925b8c"
+},
+"assets/background/room/floors/whitewashed.webp": {
+"done": "6e15a5361177d7947278fa01f9f2a4052fc33095",
+"from": "a231ce3f6f48f029c51c106219a76dfa0202ab56"
+},
+"assets/background/room/walls/autumn_leaves.webp": {
+"done": "26e3ab5044f856dde0b54d91bbe86831edda03e1",
+"from": "7b8fe273b29d84da5188fd52a761c9a52dfd7014"
+},
+"assets/background/room/walls/bohemian.webp": {
+"done": "40d45c2ac7487dab918e67ad9953b73f0bfd6e13",
+"from": "0f150457d194b88155801878a2d15c76d0ad53cc"
+},
+"assets/background/room/walls/brick.webp": {
+"done": "af3cd91f1e317b006062e36979e3dfcec674eb8a",
+"from": "cc231b5b4d14c1e6b8182ba8cc49996a5daec4b7"
+},
+"assets/background/room/walls/cats.webp": {
+"done": "ed675c02517362cc3a6a5df4467b9c188b30e467",
+"from": "e9eeeefbceac443e1457fa2589b3e9db56c758f3"
+},
+"assets/background/room/walls/cloud_sky.webp": {
+"done": "bfc860a38170b6d9bef7bf30172dbff5d2ea9e50",
+"from": "5ba0b6ff3beda82e408b532d0a82c592bd43ef72"
+},
+"assets/background/room/walls/constellation.webp": {
+"done": "2a94adb89fa5406f56740cf436c72ce126f48299",
+"from": "9ecb25d61f56e137b55e8d17918ec5770136ef93"
+},
+"assets/background/room/walls/dark_brick.webp": {
+"done": "3dfc801a2c304b9d5bc8a3216117a9c664c77841",
+"from": "de21b1c708304123d460c919f68f6e928eb2e949"
+},
+"assets/background/room/walls/dark_grey.webp": {
+"done": "6f0f64086dd47f99c6380b41b264bc8421fd77e5",
+"from": "f16145f5f371d3143462a29654d8c48935e0fa8c"
+},
+"assets/background/room/walls/dusk_floral.webp": {
+"done": "e455f429ef55a0c940912e09962db29a44c7776b",
+"from": "e0a309f3772251a928f0e5736829f7320aa22696"
+},
+"assets/background/room/walls/floral.webp": {
+"done": "8f62ffd52f57d6c8acf7199fcce619453f62cdf9",
+"from": "2ce82cfe467b63c8cc6f92f143010023119b5f43"
+},
+"assets/background/room/walls/gothic_cats.webp": {
+"done": "e258402cc67cfbced361722fae56243d650de545",
+"from": "4fdb3fc2739ce73d11456ae401bf04fc9316ac24"
+},
+"assets/background/room/walls/gothic_damask.webp": {
+"done": "2dbe98767efa906a49f9172c8270798dc518af72",
+"from": "78a21757dbf117398d4bb35aa221d3d0e1280689"
+},
+"assets/background/room/walls/ivy.webp": {
+"done": "a139bf7cb4a9afbc63328298d51b1d196d2a030e",
+"from": "170f59c69778890c03008b69d60b1fa6d49e55cd"
+},
+"assets/background/room/walls/mandala.webp": {
+"done": "1d68296bd8066f7c1f4d4fb78792b9de6bd43ce6",
+"from": "a8f42190a06834c9f4d509a9aed6a024e4f94d06"
+},
+"assets/background/room/walls/midnight_blue.webp": {
+"done": "3946872d4181ebd5e3118e41662a84116d8238f1",
+"from": "79aa220d89782fea97d4fbc491e820ed3cf3dc22"
+},
+"assets/background/room/walls/modern_thin_slats.webp": {
+"done": "078630dfc005295a81a978cd3969de5800c8b93d",
+"from": "eade0185d7a480d1eb06b580a4566bcb9f005b1d"
+},
+"assets/background/room/walls/modern_wood_slats.webp": {
+"done": "9e25d09199d1ae4788f0b9cd5fa743c4748a5b48",
+"from": "07c2d541009d8a334955fa3b9e5ad5903a633da5"
+},
+"assets/background/room/walls/plain.webp": {
+"done": "7574c7372f53318f883cb7ccda3d1a2151efd6ec",
+"from": "ca7155229f22abe53e5039e24254fea84eb1b8c1"
+},
+"assets/background/room/walls/ravens.webp": {
+"done": "b9d10f136ebc2115411406576b41819f9001bc44",
+"from": "4192484236398ccaf716b116401557187f62b7ce"
+},
+"assets/background/room/walls/red_stripes.webp": {
+"done": "3313ee1a05ddd4e64275228bc31878804204cbeb",
+"from": "a069413dc759a81ca4e5b3fc537b8499308c12bf"
+},
+"assets/background/room/walls/retro_seventies.webp": {
+"done": "d8afc99d0f48dc07d5000a1d71033462aca20c87",
+"from": "a8779ca8e73ba993785bbbd740f185f538e79274"
+},
+"assets/background/room/walls/slat_panel.webp": {
+"done": "d1bcb9e29afe045f667cf913ee1dbec3ee242eab",
+"from": "efe292db8c31b895caf6613da5d5dc0df414ed3e"
+},
+"assets/background/room/walls/stripes.webp": {
+"done": "b94c5536c98c8edb2811b42a7dc6c1089456acb1",
+"from": "7b0a6568a8e35f1460ceada6f96ca91cd5a8bad0"
+},
+"assets/background/room/walls/thick_wood.webp": {
+"done": "4ef7874769fdd86d1b20fedf8218a2c828939833",
+"from": "90422f9e25d8046a906767872472ab037ea620e6"
+},
+"assets/background/room/walls/thin_wood.webp": {
+"done": "1a877050f7b0a28ff9e4bd14d9432dd9d67335fb",
+"from": "fa5beeded4db980046d8de8ddaa497bc7c39a385"
+},
+"assets/background/room/walls/tropical.webp": {
+"done": "225251a865cb1ea8506d2a7c76effe560486dec3",
+"from": "6be9aaf061640711176c354d9cb33bfc4b1cd2fe"
+},
+"assets/background/room/walls/white.webp": {
+"done": "c12f44f1e164df38037854472f684fe2368b37d6",
+"from": "b96d7593c5cd47a5993222c6d6c64f28eed57453"
+},
+"assets/den_items/animated/fiddle_leaf_fig/001.png": {
+"done": "808af036bcc4f1ac5743821ef695dbdff0b8bd72",
+"from": "15cbbe7356b6914f59ee4b0d26981e0cef75201e"
+},
+"assets/den_items/animated/fiddle_leaf_fig/002.png": {
+"done": "a06a33b3d687494722b128160c01751b066c8783",
+"from": "eed7174c2d229a6f82ab5c62d18cdf8b639d64a1"
+},
+"assets/den_items/animated/fiddle_leaf_fig/003.png": {
+"done": "377e38fd728855476143e338bd59752f3aa398a4",
+"from": "ab2597f6c7ef1874a28e5e9cc63b4107912b8c11"
+},
+"assets/den_items/animated/fiddle_leaf_fig/004.png": {
+"done": "f6a33b8e3051e6437c0c4facbb75a35fc4cc21f3",
+"from": "30cecc0c04d1706dbacdfe9a054cdb88401d1446"
+},
+"assets/den_items/animated/fiddle_leaf_fig/005.png": {
+"done": "14e36ebf8e7b76b212a1c23f015721a31d9cb3da",
+"from": "ff780366039e8ebc95c03f657690c48243cb3aab"
+},
+"assets/den_items/animated/fiddle_leaf_fig/006.png": {
+"done": "a8b567d903f1d52bc54a727eba3149c3fa2c0ed1",
+"from": "c804a45c6488c5e73330a6571ebca9db413a1f20"
+},
+"assets/den_items/animated/fiddle_leaf_fig/007.png": {
+"done": "4d5515174932756aaa181c427b5306f24a457338",
+"from": "6bae9698d3946f1cfcd75996aa637df3fc0195f6"
+},
+"assets/den_items/animated/fiddle_leaf_fig/008.png": {
+"done": "078fe913cf09b80aaa4e0f109e2b79cd94f0dd64",
+"from": "db62e217de3aaad4d52ea535ba6d6642e505dbb0"
+},
+"assets/den_items/animated/fiddle_leaf_fig/009.png": {
+"done": "cd321bfadaeb6cf90d916b27148b1ac69ea3b04d",
+"from": "b8e49822ca88b11e4036e7735dfaf0d2a06b206f"
+},
+"assets/den_items/animated/fiddle_leaf_fig/010.png": {
+"done": "88d845ec91622f48a123d65bdc08892ff2e69ad6",
+"from": "7f533125f35d53ee7db367a8b3c8cb1a9abe5313"
+},
+"assets/den_items/animated/fiddle_leaf_fig/011.png": {
+"done": "bbc8c0ac89f5e8a14c1fddf36632528f3968b6a7",
+"from": "6601bd1a61426670cb0df67d7a4eb399c122517b"
+},
+"assets/den_items/animated/fiddle_leaf_fig/012.png": {
+"done": "6e5fa1f0fc1a2f91dd187c30770099c98961a40c",
+"from": "0c09e03304faa62df3266260698965db1b33c7b7"
+},
+"assets/den_items/animated/fiddle_leaf_fig/013.png": {
+"done": "dcf9d565baf8d53d75a5b1427dc3c7c525f8f6b0",
+"from": "41e384d7bb8fffe046e4147685bc546c1a01490f"
+},
+"assets/den_items/animated/fiddle_leaf_fig/014.png": {
+"done": "faf9fbb266a4f34b0375072ac861f113f9d17be7",
+"from": "5a68162a55244d4a13998303d3c656bab89bf9ac"
+},
+"assets/den_items/animated/fiddle_leaf_fig/015.png": {
+"done": "0cc5cb4daf5e43cc49ee965cf5b45ab6741cc183",
+"from": "467de58293efe7c457ad0315fabaad5dac1f3ead"
+},
+"assets/den_items/animated/fiddle_leaf_fig/016.png": {
+"done": "efd0911b50b129310ee11c95a6ba86cbacaca3d3",
+"from": "4fe79ee86d3e89a71e41b0c8ff5ff4309dfba78d"
+},
+"assets/den_items/animated/fiddle_leaf_fig/017.png": {
+"done": "076ff00a5d169e60007ea303540396bae8f2a954",
+"from": "cac9218497e9f56c604437e04a656b6230f4c3c1"
+},
+"assets/den_items/animated/fiddle_leaf_fig/018.png": {
+"done": "a04f4e306ca45fbabdb095382dfc398093feba1a",
+"from": "5aa0bb075bcacea086d0a265c03de140a4d990f1"
+},
+"assets/den_items/animated/fiddle_leaf_fig/019.png": {
+"done": "a02f0ed77798c96aa2aff2740f338a5388a025b5",
+"from": "f8871ab697ff73aa676b57a6134907774282537a"
+},
+"assets/den_items/animated/fiddle_leaf_fig/020.png": {
+"done": "761df66f9093364c6ddb88314d3024e58e1d4e18",
+"from": "a9bd8853d56c34c1f9503e1b82b6b6d04116c351"
+},
+"assets/den_items/animated/fiddle_leaf_fig/021.png": {
+"done": "17b9aad7ea656458f212db7dcb489a42c7b06abc",
+"from": "084172da7875d82a25695e2bfa3c4197e9497c54"
+},
+"assets/den_items/animated/fiddle_leaf_fig/022.png": {
+"done": "1dad45c1ff56d9b906ce80096e1eb05506430644",
+"from": "bc633d8e6959cba7e78bfc2b4af7271331815fe4"
+},
+"assets/den_items/animated/fiddle_leaf_fig/023.png": {
+"done": "0cb62e97ce39ea7df2cf3bf5c7edd1b68ab27afd",
+"from": "079895df2ecaf5eca195f7c31245a34796de6f25"
+},
+"assets/den_items/animated/fiddle_leaf_fig/024.png": {
+"done": "12d653f6c00022fa5dcd4e5c92ef661688341794",
+"from": "4c42f92c90e39c99849eb1d9f2b8de365790b763"
+},
+"assets/den_items/animated/fiddle_leaf_fig/025.png": {
+"done": "0e03c6e631e8cc9b3c08b34caa7a705360630553",
+"from": "96132dfd5569549376525315a9732c77ae51b10f"
+},
+"assets/den_items/animated/fiddle_leaf_fig/026.png": {
+"done": "de3ef5188b1263665418b7d274d7ac4bc1bba9a1",
+"from": "fbf7819e9ed2e2a34ef7fe03d097c1202999a776"
+},
+"assets/den_items/animated/fiddle_leaf_fig/027.png": {
+"done": "6552cf87a4864593ee5b95f77a0de378ada42cca",
+"from": "1523d2c98c3f68d76ead6c9c85f293217e84600f"
+},
+"assets/den_items/animated/fiddle_leaf_fig/028.png": {
+"done": "b85bfd079fd328d130a112473928ea29ca3c66a8",
+"from": "4cc2e236dcbaf8f007e3e88adb089cc3bda19ab3"
+},
+"assets/den_items/animated/fiddle_leaf_fig/029.png": {
+"done": "89d57ca59f6bf8313779f2fc42467dcc266a8e4e",
+"from": "22a16fc411f65d4079833ef402369799298ae66d"
+},
+"assets/den_items/animated/fiddle_leaf_fig/030.png": {
+"done": "40778e7a06b9aacc999e4020f41fd8798cae4897",
+"from": "40783e71815cefb226c9aeddb3c77f19ca0241ca"
+},
+"assets/den_items/animated/fiddle_leaf_fig/031.png": {
+"done": "967fea2aba0eb322dbc121067051e2482240e369",
+"from": "a5a227440a36f126a2cf8c9603e74bc818cc8aa1"
+},
+"assets/den_items/animated/fiddle_leaf_fig/032.png": {
+"done": "0b357d46397a42d88fd8b1bfefb1009c6306b4d2",
+"from": "fa47917352f057af6ca693cd2561c798f193077b"
+},
+"assets/den_items/animated/fiddle_plant/001.png": {
+"done": "4442cb7bb207dcf052d42f8561ed4f60001b4589",
+"from": "d2cba9c1649a993be063f5b5e185eccd18024308"
+},
+"assets/den_items/animated/fiddle_plant/002.png": {
+"done": "60d3c66fd80bec4621e157ffa68c01fa53c40f10",
+"from": "cd0f11fad89dfab81dfeba23fec2907a559d3987"
+},
+"assets/den_items/animated/fiddle_plant/003.png": {
+"done": "28f5537a7c1ab3af058d21c195eb752bda91bd94",
+"from": "c58cd26051f2df4dcd672afd55682e16034f753e"
+},
+"assets/den_items/animated/fiddle_plant/004.png": {
+"done": "70f6f9f30a7a36e7c7343957f07777dd509e74fc",
+"from": "e7bd5b296218d8a9d1e7281ebce73d7575a36c8e"
+},
+"assets/den_items/animated/fiddle_plant/005.png": {
+"done": "054d2a16f57e20b6c071cf391eedc6976547a169",
+"from": "4943b34a599933699706c24dc228596cc8c040dc"
+},
+"assets/den_items/animated/fiddle_plant/006.png": {
+"done": "1923971593276ce6da71e78fa618b46eaeb112d1",
+"from": "4fac0a5a23c19f60af18246b7d8153d88254ba37"
+},
+"assets/den_items/animated/fiddle_plant/007.png": {
+"done": "601360ed11c5050ea78af65ac52e23120c8df0b8",
+"from": "9c53adb207f063451f5cf1731013133245fc33dc"
+},
+"assets/den_items/animated/fiddle_plant/008.png": {
+"done": "ea3a48ae9d34aeac89ae361fe17f6fc69b43c7cf",
+"from": "793d2c1b0b961725c74fb1830c1ed449a9bf59cd"
+},
+"assets/den_items/animated/fiddle_plant/009.png": {
+"done": "c01723d8ee5f694a52e3d2d33eccd89a19b4b9cc",
+"from": "eac4bedf7a157d42d6d473af35be0b16a6396eaa"
+},
+"assets/den_items/animated/fiddle_plant/010.png": {
+"done": "1acab6bf1b9954624943f233c5d2c0685928deed",
+"from": "953515928e1565c3b49f67331acad070872d3d19"
+},
+"assets/den_items/animated/fiddle_plant/011.png": {
+"done": "7ba3b1cf958b4cb26025abab0d746aa4e49a65ba",
+"from": "93587a5c3029d79edf2d36a976d04b780fff0a18"
+},
+"assets/den_items/animated/fiddle_plant/012.png": {
+"done": "73c4fdd29e11d477133c5a40fe7f293d45fdde46",
+"from": "0b129452bc48d3828c6e1e0391feb2fa69780da0"
+},
+"assets/den_items/animated/fiddle_plant/013.png": {
+"done": "8c69883718e2aaf153d68e537495e6e9de312963",
+"from": "91285f7df284ccbe3ec5f9f7593232cb402da474"
+},
+"assets/den_items/animated/fiddle_plant/014.png": {
+"done": "c399e589c757b0ea49e9e4f8918e18a5bd504d66",
+"from": "323c1683558dbff80deee17fddd87f7447bdcdde"
+},
+"assets/den_items/animated/fiddle_plant/015.png": {
+"done": "37e3075c8fe1d02adaf089425f963fa00d2b7f2b",
+"from": "ebe7877c517a78aa21b32026d2b7b6e3bd8818c2"
+},
+"assets/den_items/animated/fiddle_plant/016.png": {
+"done": "f1eacc8949a7932a5a414d84065dc6be21b4fd22",
+"from": "ca9f4fc147f46dd4c2fed6fe0cf291c7f59ff870"
+},
+"assets/den_items/animated/fiddle_plant/017.png": {
+"done": "740cbee13945937f2af0669b4bd664b5ad65bb5c",
+"from": "57319b77c0ff837d983e4a6a02311c5c3bd8e15c"
+},
+"assets/den_items/animated/fiddle_plant/018.png": {
+"done": "5add99670bf6b761a9ec480fde30153deffb3336",
+"from": "5689dff926019501370a04776d2f94a4496b10bb"
+},
+"assets/den_items/animated/fiddle_plant/019.png": {
+"done": "9b82119e6e87eab16aeace1d2085f22c3c7c8711",
+"from": "1942e630d5a5c85707dcf78b3e445f903c16bbe1"
+},
+"assets/den_items/animated/fiddle_plant/020.png": {
+"done": "960cf3a563e72b8c122d0a20921b5fe4936d67b6",
+"from": "54541962a2a11ce6b0db079adfec78dd6261449f"
+},
+"assets/den_items/animated/fiddle_plant/021.png": {
+"done": "511144b0c0db0facae7e3721658c943171120a22",
+"from": "807fc818bf67457bf4576e0f7cf759fab2415277"
+},
+"assets/den_items/animated/fiddle_plant/022.png": {
+"done": "f7d70538abe450681f4a1a2718634742ebd2233b",
+"from": "c8ec1593392a80f2d405eb7aef4a00af1295436e"
+},
+"assets/den_items/animated/fiddle_plant/023.png": {
+"done": "920e7523a75b96248586aaf978c2a793ab513fbd",
+"from": "b56f83c4df50f96125cbf743815d9d6ad0ae11f2"
+},
+"assets/den_items/animated/fiddle_plant/024.png": {
+"done": "3f3d55340cb40f38b58f2f2db9ba61f2a60bcd46",
+"from": "663efb5d82dd73fb396cf11942d22503eef8f792"
+},
+"assets/den_items/animated/fiddle_plant/025.png": {
+"done": "657a0dfc64506b9dba08bc0a30bf5dc9db25624b",
+"from": "acd252b4f3963a55821ed8458695205572bf52ed"
+},
+"assets/den_items/animated/fiddle_plant/026.png": {
+"done": "978f98652d098fbb8234727a23413bdf1eba56f8",
+"from": "ffc9b8200a9cc5957f91d2c1f2026139b57e12d5"
+},
+"assets/den_items/animated/fiddle_plant/027.png": {
+"done": "cf53d3f30a897e01e69cf3b9cefbc144f4d7db17",
+"from": "a7460b29adbb42b2fdbb00cf87f0d96b275432ea"
+},
+"assets/den_items/animated/fireplace/brick/001.png": {
+"done": "1448c212215bebf97b4fa6f8f4a9352524a560a1",
+"from": "4463cbd8567ffff8727987dedef04495797aa220"
+},
+"assets/den_items/animated/fireplace/brick/002.png": {
+"done": "b0193e6778faf0b5cb3786c772ca35fb559494b3",
+"from": "d036e4da970b19d073719d9f4352f308ce451ddd"
+},
+"assets/den_items/animated/fireplace/brick/003.png": {
+"done": "0cd48f58872e7b3eb352cd0a23e2f8357cf134c1",
+"from": "5c4b1f87039acbf72b44abf994f1da1b6ae515b6"
+},
+"assets/den_items/animated/fireplace/brick/004.png": {
+"done": "49313b3b81fd646aa918e31ce0c28b8911ca610d",
+"from": "9e6aacaa1f902f7f144e5b447e7e00c4267c7703"
+},
+"assets/den_items/animated/fireplace/brick/005.png": {
+"done": "63126ad94797cbfe2accfc6cc8067fb03048db6c",
+"from": "ebe37c92a630409484c09361162365c5c133adfc"
+},
+"assets/den_items/animated/fireplace/brick/006.png": {
+"done": "d76283ee71395ed611db1d168fe3a7ea9762da32",
+"from": "a8aa8d2245ce39d69afa09860cdb22dff23cf59c"
+},
+"assets/den_items/animated/fireplace/brick/007.png": {
+"done": "d8acba6c1cc53911ea527ade0dc96140377184a2",
+"from": "1a202153dd3b1df258ae1b524684968a82653fb8"
+},
+"assets/den_items/animated/fireplace/brick/008.png": {
+"done": "e1a4a203bfc6675bea6a8b5ad10be4718a85cd4b",
+"from": "eb96d982f66f1ba4cf0eb7a0203b0be488ba346e"
+},
+"assets/den_items/animated/fireplace/brick/009.png": {
+"done": "91b1b8d5b38c196cc40ed19a11604355d15fdcac",
+"from": "2c3ba18166fb41139d121c2edf9586b0e8c3a3f1"
+},
+"assets/den_items/animated/fireplace/brick/010.png": {
+"done": "d74acea5a4e08a0bc6d4586c03c6727d58f4b774",
+"from": "4c0342610c8e898ac2335bdbffcccf26642dcca1"
+},
+"assets/den_items/animated/fireplace/brick/011.png": {
+"done": "8e01fe25472247f38272fa3b432311796be2827d",
+"from": "9f83a92c5661a565258a9b948170d1ef3e9f8f4b"
+},
+"assets/den_items/animated/fireplace/brick/012.png": {
+"done": "c8b92b0b1900a983adc3a758f9336ea50aa90b71",
+"from": "1f43935b26acb0fa3453b821fe3c05d503878aee"
+},
+"assets/den_items/animated/fireplace/brick/013.png": {
+"done": "74985f2a16fdaded77d0c5845d3aa355d9053863",
+"from": "af30114d7d9c4d6b5a69ea548d75ca8b3f32d278"
+},
+"assets/den_items/animated/fireplace/brick/014.png": {
+"done": "a80f2244cb1f6fecfa1f506db7ffaad67ca4160b",
+"from": "0b2450004a4e9f50484340a260edcec427ad6039"
+},
+"assets/den_items/animated/fireplace/brick/015.png": {
+"done": "d9fe91502c6feaf3d5bbb0bad380743f84f7f19c",
+"from": "1267a556ebc645d272a90cd8fb97294d0eed7b09"
+},
+"assets/den_items/animated/fireplace/brick/016.png": {
+"done": "ef9e8ba675f6f483717493de95f586ee431a4bba",
+"from": "2e7e78ef75639b82fbde4df22a07a158ae47655d"
+},
+"assets/den_items/animated/fireplace/brick/017.png": {
+"done": "0e6aeb980f3f6e44acf1b684bf48a36109e8a2c9",
+"from": "5135f61fc1667afc17bdd58774d0cd0305362a89"
+},
+"assets/den_items/animated/fireplace/brick/018.png": {
+"done": "0be080c94b5d18d576653ba3a0e661ec41f1bdee",
+"from": "5382f429b4459b0a0e68413b164718a128c9467e"
+},
+"assets/den_items/animated/fireplace/brick/019.png": {
+"done": "87acde4d0db2f0696ed49d53616df5a2152c2b52",
+"from": "01dabd4b6f640e3fbc6234f51d5ff2161f5ee9bb"
+},
+"assets/den_items/animated/fireplace/brick/020.png": {
+"done": "2438642f937aef67d2ba3edbb3cc4c3fdb0ba0f8",
+"from": "273afab0cd0be4ee73ab288c84cace66658a55a3"
+},
+"assets/den_items/animated/fireplace/concrete/001.png": {
+"done": "289dfc41187d2ec60f08418dc8a4fb6b49d645ea",
+"from": "8fc3d23e465ae7afe965d653e4fcbd4a038b38b3"
+},
+"assets/den_items/animated/fireplace/concrete/002.png": {
+"done": "a9056ec6ec3ac64643c97ce83a509b22735cbaaa",
+"from": "359b50559af7aeb4cdaa3ed1b2c3b69856958d4e"
+},
+"assets/den_items/animated/fireplace/concrete/003.png": {
+"done": "a23ef7af20f01e3f30daf660b13018fb2613a272",
+"from": "3882ea60cce85357d00a522840af2292edad57f5"
+},
+"assets/den_items/animated/fireplace/concrete/004.png": {
+"done": "6c9eca023223ca45500d57a55fef3e7f0eeae290",
+"from": "e1e27a1d9657e904479548c98e016d2bda8f7ea5"
+},
+"assets/den_items/animated/fireplace/concrete/005.png": {
+"done": "15629791d992141e2f6f073a352fadebd2fcbbe2",
+"from": "a1b6bd18aa4f06363ea771d2e5bf78f6c3803f6a"
+},
+"assets/den_items/animated/fireplace/concrete/006.png": {
+"done": "be8fbd9228034ab2a25b45bafed15c62632f764f",
+"from": "2a3c4c5e65f95315a07cba4282d619fbce3d6845"
+},
+"assets/den_items/animated/fireplace/concrete/007.png": {
+"done": "314057af6bb1b02a01364de0aeaf68612bf58846",
+"from": "72b7e1c89fcb3f1869ad004c7af0e6ae164222d8"
+},
+"assets/den_items/animated/fireplace/concrete/008.png": {
+"done": "87bc538cc69da4a837dd89dfd1a77ab4ac14acbf",
+"from": "abe9a2dca22da83b3e7bd7d3f946c6ebf49d0dd2"
+},
+"assets/den_items/animated/fireplace/concrete/009.png": {
+"done": "5fee50663625de2892c8feb34dd6f9ca5d50abb0",
+"from": "486269fc440a23738bd22a60657a8add71e56411"
+},
+"assets/den_items/animated/fireplace/concrete/010.png": {
+"done": "e3753e91cf2674ed7c1d357bf010722ab72819b5",
+"from": "8aa05dcb1a6348ecc919feb910a2f0e682b73f2d"
+},
+"assets/den_items/animated/fireplace/concrete/011.png": {
+"done": "7f42134803b7d7f12e1c677456e5bac56b8a1575",
+"from": "d9a1d6fc78abfaedbec2f44906ffe7870d312816"
+},
+"assets/den_items/animated/fireplace/concrete/012.png": {
+"done": "4c3971b8d980ef747383c66050e067c6debf5fe1",
+"from": "9c9cc5a74894aafe354cd5d97ad16936d5aade0e"
+},
+"assets/den_items/animated/fireplace/concrete/013.png": {
+"done": "29911fe8ab2294334b00803a1e541fae848136ad",
+"from": "50b7a47ea804821a7c286db1dfbbeb374bc56bcd"
+},
+"assets/den_items/animated/fireplace/concrete/014.png": {
+"done": "ce9dc173f114a125f6cc2d2c98171ea8ce29149e",
+"from": "d63280b7933c0ea3d0d41888205e75a8bf62cbd3"
+},
+"assets/den_items/animated/fireplace/concrete/015.png": {
+"done": "48ae112f33f7f8bd89f53e86573ba5ded5603786",
+"from": "411ec3fdf764ac2acf5327b2aca00f2b77136b24"
+},
+"assets/den_items/animated/fireplace/concrete/016.png": {
+"done": "a087d781bf82b3869a36ca7b6319ed81c8d48a5f",
+"from": "a40bbe6254471e4e0ee9a58ad7980c8cf5b9c942"
+},
+"assets/den_items/animated/fireplace/concrete/017.png": {
+"done": "29fbda010afc78adb49796fee29c59f8db1e1c89",
+"from": "361099eee1c8c4ce97a54127a4d5904169dae8e8"
+},
+"assets/den_items/animated/fireplace/concrete/018.png": {
+"done": "cfd687813d0ad927aa3172f0cc8d8eb84ac1c146",
+"from": "9df3f6f6281577ba70b37670261ed6fff481e3a0"
+},
+"assets/den_items/animated/fireplace/concrete/019.png": {
+"done": "bc4dc1bd0a021a46b4adfd4198213a3f13528d58",
+"from": "5a78f590fd912ee24c91661535f7dfa9f32ff8ae"
+},
+"assets/den_items/animated/fireplace/concrete/020.png": {
+"done": "cfb12eb189b53fb4f0091a514c3455fb5ad15204",
+"from": "7305eed7e587cf79f456553368f7b42f7b6462bd"
+},
+"assets/den_items/animated/fireplace/concrete/021.png": {
+"done": "9292d8be7a813585e24c442a72228371e61759c8",
+"from": "58d950a1bb9db0860825a147ccca2f79e4f7fd7b"
+},
+"assets/den_items/animated/fireplace/concrete/022.png": {
+"done": "79f73f0198a21a4a2d810fcf9921e7fc99ed06bf",
+"from": "26acee8cb328e2f05a313a879370955b5beb0867"
+},
+"assets/den_items/animated/fireplace/concrete/023.png": {
+"done": "fe62d706ccdb07c8c7cc37fc7ca070cdd644ceaa",
+"from": "da4d20067cbe9c0a815da73586f822e4ce5dbb05"
+},
+"assets/den_items/animated/fireplace/concrete/024.png": {
+"done": "d95f8cc59262f45e9a1b1e9a0964909e5d84b3b2",
+"from": "f5f1c2d446d5908bb9174baf071e990ea306a659"
+},
+"assets/den_items/animated/fireplace/concrete/025.png": {
+"done": "4e04c47f775793ca3fbcbcc022f8f4edb06d0e04",
+"from": "845be6ce6f7ee77969886f1278a9e5e6b57b4600"
+},
+"assets/den_items/animated/fireplace/darkwood/001.png": {
+"done": "8b789ec11325828d46a66c8e25653341c3451ed5",
+"from": "a0b7555a155c1dbfd341a796ce7e3f800bb21286"
+},
+"assets/den_items/animated/fireplace/darkwood/002.png": {
+"done": "f6bc2af28384212fff3c4b81e1d13e6ad8839ff8",
+"from": "10631d04efdb4c838286185e03275d8e2aaf244f"
+},
+"assets/den_items/animated/fireplace/darkwood/003.png": {
+"done": "7166783e3ef8cf3ab32f7aee534046fdb6d6823a",
+"from": "b5d108eca5268d642cae428464ce94e9a9c24700"
+},
+"assets/den_items/animated/fireplace/darkwood/004.png": {
+"done": "e40d49e35db098cd14a1badd1537b6d8aac56047",
+"from": "843e207ed2702650ec5cc283768cc4f4078bacb5"
+},
+"assets/den_items/animated/fireplace/darkwood/005.png": {
+"done": "0e4cf96988602e3a958a66a7732d49af8ea7b3c4",
+"from": "b36f2fc4d63fa2ab2ac693e5a32a7da1f333d9b0"
+},
+"assets/den_items/animated/fireplace/darkwood/006.png": {
+"done": "168718dbcb8894a41343599d5bdc13ec20ce09ec",
+"from": "64eadd545f8bb30bce9f66febfb95c03ffb6a232"
+},
+"assets/den_items/animated/fireplace/darkwood/007.png": {
+"done": "52b0f14751ab24c960ce115d6ad57941fec600b1",
+"from": "e3dba14ae520ce3ddd06e29ca6e0f169bd87b283"
+},
+"assets/den_items/animated/fireplace/darkwood/008.png": {
+"done": "eaed7443d52f2196d32a50d9d35597721570cdf5",
+"from": "95d0338b7c279aab1bcdcedbaa02f1072a9fc102"
+},
+"assets/den_items/animated/fireplace/darkwood/009.png": {
+"done": "a04662704e0974cdb24e96ba48b39956af72bde4",
+"from": "e39038bc70431c77e6df7a41549dac0fb9be9727"
+},
+"assets/den_items/animated/fireplace/darkwood/010.png": {
+"done": "5f598c2af1343f318ea1dcb800fffb9aa7d5f013",
+"from": "a09de256b3a20e9822fd19f8146c7ec6e3d9e12a"
+},
+"assets/den_items/animated/fireplace/darkwood/011.png": {
+"done": "9d106a133109a6d6317ec123c4e9fac83337bd11",
+"from": "f07fa04677b60410e72e52d2edca55fb87e4531f"
+},
+"assets/den_items/animated/fireplace/darkwood/012.png": {
+"done": "bb54c0e5c49378005dc5ca7eed3f17785e93c491",
+"from": "f8209d3152f80f5157191746ce16068b79a0678d"
+},
+"assets/den_items/animated/fireplace/darkwood/013.png": {
+"done": "560a690ed17de08a82da512c250a590fd3f3cc3a",
+"from": "acff3d1d1d1cf4461b82ec0ed7bdf13dba9ac042"
+},
+"assets/den_items/animated/fireplace/darkwood/014.png": {
+"done": "a622580cfd23de04ef99a356f7d65bd237522b30",
+"from": "a5ecaeb38b593bdf75b3992b3cd1aa44f5fe70cd"
+},
+"assets/den_items/animated/fireplace/darkwood/015.png": {
+"done": "e126ef371c3e52bd4228a1c21e499b2e707baee5",
+"from": "3ee26cc8cc6ddbde9a85570193d058cd6ed253d0"
+},
+"assets/den_items/animated/fireplace/darkwood/016.png": {
+"done": "543054115956958cdb50da5eb8048763fd01582a",
+"from": "bb1361f38398b7df2e46ded67d85a28b9d2cf905"
+},
+"assets/den_items/animated/fireplace/darkwood/017.png": {
+"done": "8d48c6d304936b2d77e59a21b18bef5f94ada87e",
+"from": "aade11035e57ba5e508dde4d0e13a3805928f20b"
+},
+"assets/den_items/animated/fireplace/darkwood/018.png": {
+"done": "ce63bda9a8855fc987521201bb7a25768be5d455",
+"from": "08bae446097796fb4ba9dca630adfb9506b752d3"
+},
+"assets/den_items/animated/fireplace/darkwood/019.png": {
+"done": "9aab09809318785aaec36a4e7986f955c575c775",
+"from": "e1bd1405c3e5d5988192ef6992f2b4868fb69299"
+},
+"assets/den_items/animated/fireplace/darkwood/020.png": {
+"done": "466ccce391d5b36f0212dae0985efcc85979c924",
+"from": "fa9765a5292dd6e37bedf6c38927bd19cbb1e5e8"
+},
+"assets/den_items/animated/fireplace/darkwood/021.png": {
+"done": "306ed090c6ad35d0a78075190c10194e6a221fd1",
+"from": "e4c1c7417dbb32293beb0086ad3b8d50132a0a4c"
+},
+"assets/den_items/animated/fireplace/darkwood/022.png": {
+"done": "a0f2a4f681f688f09a2ca8502d784fe5f97f8fcd",
+"from": "f697117f077231cf2de506adb0f27b53801c502f"
+},
+"assets/den_items/animated/fireplace/darkwood/023.png": {
+"done": "206ec849aa4181119a3d2ef9df196d529804bc67",
+"from": "7e76a67b8bea43d8173449b0e8577a368b963c57"
+},
+"assets/den_items/animated/fireplace/darkwood/024.png": {
+"done": "76c9714519f1a0cec7778296c31575089a6bdc5f",
+"from": "a33675c67c2459791abea91cb160fc8e20e7d336"
+},
+"assets/den_items/animated/fireplace/darkwood/025.png": {
+"done": "8560e6f84cc2ad710a37ba5e01d1b54c6c26c086",
+"from": "d30e98d2b13b34e1c13afbc6292394100d1e5f49"
+},
+"assets/den_items/animated/fireplace/darkwood/026.png": {
+"done": "0d0023a22a6a1255730d116f40429958f85ea9ab",
+"from": "7aa12904adbd0f3dfacf35e76d45c169f50db85e"
+},
+"assets/den_items/animated/fireplace/darkwood/027.png": {
+"done": "834fceb26d48929fd48c4af974fa2950a53c8cca",
+"from": "c137f69c426e8014046ca2aea64c9dd8674aac79"
+},
+"assets/den_items/animated/fireplace/darkwood/028.png": {
+"done": "a6ccb310db1f71b82ad9359504774ccaf61e8403",
+"from": "4e802b2353249005528a7ffe16401c365640a8e3"
+},
+"assets/den_items/animated/fireplace/darkwood/029.png": {
+"done": "6df88861605974b3b99b2871de9688aa0a45d605",
+"from": "ad8ca793fd181ab4ca42ae6aa80e7b15d27871b9"
+},
+"assets/den_items/animated/fireplace/darkwood/030.png": {
+"done": "431f17c29a2320aa1bdf0623cd3a15bc591f296f",
+"from": "7c87feff445f8d3cd3cd9530af3da9930ae5ec4b"
+},
+"assets/den_items/animated/fireplace/darkwood/031.png": {
+"done": "ae57546c48e15e26c4c793c3e5dd6fa62362b9f8",
+"from": "120149a6f202aab697d8d320924e07016f0f707c"
+},
+"assets/den_items/animated/fireplace/darkwood/032.png": {
+"done": "157472795778df82c286ef162a010eeb38e566bb",
+"from": "c46b5b813a7aa5490020762127fe24fd264544ce"
+},
+"assets/den_items/animated/fireplace/gothic/001.png": {
+"done": "e7014a10064aab9049e7ea084deb350be1f4ce9e",
+"from": "f1ff5fc69cffbaf6687b4220d5836f6c428d3a04"
+},
+"assets/den_items/animated/fireplace/gothic/002.png": {
+"done": "beddeab66c819489f8bb3b7e1de5d3751b7f014a",
+"from": "9f0e27e9f80e78f15e52f23493408a02620b7102"
+},
+"assets/den_items/animated/fireplace/gothic/003.png": {
+"done": "bbe752ddff84f1d30beeacf967e7cee273e3c284",
+"from": "27986caca9d4f14a39dfddeef110a3f84a269d24"
+},
+"assets/den_items/animated/fireplace/gothic/004.png": {
+"done": "80793afaae560cbbdb09a95b249b5094a7e86fc4",
+"from": "5558dcee92dfd37ba10b5f56a40bf98a95c29cd8"
+},
+"assets/den_items/animated/fireplace/gothic/005.png": {
+"done": "c9bad6a86958c7bf8db1163492ea4b6d7a431a21",
+"from": "20974a5dc03737195bf12d8850919beeded160f9"
+},
+"assets/den_items/animated/fireplace/gothic/006.png": {
+"done": "5be028d53122214f0db135a8661c8bf690a4d174",
+"from": "3dad7862fb946cd5702864594b322d7282e22dd6"
+},
+"assets/den_items/animated/fireplace/gothic/007.png": {
+"done": "720261d6a235607ac8316538925df92e36bb193e",
+"from": "b71d144959d8e6d387ee02d5bad065b4ebc4fa38"
+},
+"assets/den_items/animated/fireplace/gothic/008.png": {
+"done": "7a99c4e519161c09a181e070fc72e6eb79c436bf",
+"from": "210da286b019725db45be152d506416c9689a262"
+},
+"assets/den_items/animated/fireplace/gothic/009.png": {
+"done": "81d3891ff0aff1fae84f16ac3e5d870a1c73ead6",
+"from": "51c5851d5c11efdf69989b25e4f762605bc2ca11"
+},
+"assets/den_items/animated/fireplace/gothic/010.png": {
+"done": "864005dfd48789d9eb9f3147d86110b8c7af9493",
+"from": "faeefa5b078c65bf2d579579133cb75ea0511c1e"
+},
+"assets/den_items/animated/fireplace/gothic/011.png": {
+"done": "3561ca00546fa93614cc16896727afd1e76ec5ca",
+"from": "fae96d2184d8ebf74d83abe2621549bb63bf6092"
+},
+"assets/den_items/animated/fireplace/gothic/012.png": {
+"done": "49ce54b94f45b8a048e81039e0f27673b473bd5d",
+"from": "68985a75a6315434390930c6c3564fe3556583ae"
+},
+"assets/den_items/animated/fireplace/gothic/013.png": {
+"done": "e57aaf86b49c330d027d1a769473de294794d899",
+"from": "c6ac176227bf79e9cfed7d34aa761aaf021a8912"
+},
+"assets/den_items/animated/fireplace/gothic/014.png": {
+"done": "33831fb5327e03c9a3aa9d329baa9ac26c7296e5",
+"from": "9bff1cd8d04a331c885a3767b30df9a69b576785"
+},
+"assets/den_items/animated/fireplace/gothic/015.png": {
+"done": "e9b6928705f6b4368f584b6f387838e70833f830",
+"from": "7d57623fab5f678c1a8d2b102369290d5e372713"
+},
+"assets/den_items/animated/fireplace/gothic/016.png": {
+"done": "054bdec4dd9d6f721d0b1359e122517fae09a85b",
+"from": "fe63c0dfa44bbc52d47e11011f03c1eb48122119"
+},
+"assets/den_items/animated/fireplace/gothic/017.png": {
+"done": "f85c4fbab997027bfcc610f4c182884aad31a963",
+"from": "c52e4417732f186105c7187c9733fd48b29230b4"
+},
+"assets/den_items/animated/fireplace/gothic/018.png": {
+"done": "4d4ac84851a527e9470b1beaf7d28c524ebf7367",
+"from": "7fed6f723234f972885eb5a1475a9a8e750cb22a"
+},
+"assets/den_items/animated/fireplace/gothic/019.png": {
+"done": "33e633bb1ce46538cea41b058341e9476683226c",
+"from": "fea7b49fad0a1363153c49baddaa3feebf7fff1a"
+},
+"assets/den_items/animated/fireplace/gothic/020.png": {
+"done": "1c5e6d5deb8e6b470e8da3c8af8f9aed11c71836",
+"from": "88f2ef0e9c31264792dc0d1c7b0925c2a3b5dfea"
+},
+"assets/den_items/animated/fireplace/gothic/021.png": {
+"done": "bf29a1fca5c71e72ada1e51d6f3479882038b367",
+"from": "3e4b6aa9d5dd5cdc47084f4e82f982a3af1af09a"
+},
+"assets/den_items/animated/fireplace/gothic/022.png": {
+"done": "40c6314be70196fe2b04d20b4c65fac01b076400",
+"from": "4a55b7ececfc58dc809d36f3e531e4cfeafa809e"
+},
+"assets/den_items/animated/fireplace/gothic/023.png": {
+"done": "2dfc7963bcefdc2a4041439abd8749b5273337e7",
+"from": "45f74894dbbfa18ed574bed3902ae481d7e32842"
+},
+"assets/den_items/animated/fireplace/gothic/024.png": {
+"done": "96e5e44c29cc441f704e59e77ce20116f425b2a5",
+"from": "36204a6cb8e7ace300ae7823fb573157a58e9cd9"
+},
+"assets/den_items/animated/fireplace/gothic/025.png": {
+"done": "043283fe1c5844019c799f32da467c96c9e3c0f0",
+"from": "3573b4b0acd11c281663b7a7dc341cd294712a35"
+},
+"assets/den_items/animated/fireplace/gothic/026.png": {
+"done": "fd92c29dfd80a83db35a1ddbd9cb37fea75a2b4a",
+"from": "732b430063a272c1f1bb36f26c9da5b27bc0ee47"
+},
+"assets/den_items/animated/fireplace/gothic/027.png": {
+"done": "35e1fab452c775326b5cf9e4bdd121a69a052e87",
+"from": "fe7d874120ae5604ac1737903f0be76f1055001b"
+},
+"assets/den_items/animated/fireplace/gothic/028.png": {
+"done": "d84c9cb15ed81feaea3fb1f2fac04f3c7ad6e067",
+"from": "551f3de7dc8c5e85e3520b99239054aeffb1d694"
+},
+"assets/den_items/animated/fireplace/gothic/029.png": {
+"done": "90a40fe6a59e9ee9cf977d160c7a1dc9339a9cd7",
+"from": "cad79fdeea04be137e4cfc2a83ace33e04e750b2"
+},
+"assets/den_items/animated/fireplace/gothic/030.png": {
+"done": "10d5bc67828a20ce10b52834aaa51a0e5c89ebb6",
+"from": "7833eaae534219e11fc7dbf6f9f629bf0c3e10a5"
+},
+"assets/den_items/animated/fireplace/gothic/031.png": {
+"done": "b0f3727c99b7476f7ca6970549ab26d6fb21e2f0",
+"from": "cf22657c79cc75cdcaf62282cd5fcc7467bd9c2e"
+},
+"assets/den_items/animated/fireplace/gothic/032.png": {
+"done": "a5329b7f66c72547b021fb96953719e5124cd623",
+"from": "c7b5100ed08fa0e799b9c57769ba3d1adb9b2f38"
+},
+"assets/den_items/animated/fireplace/gothic/033.png": {
+"done": "835eec487cc1ec05df207d2afc4c13d1728f3be8",
+"from": "0f241a1c3f32000640528061d0adebe621b9e426"
+},
+"assets/den_items/animated/fireplace/gothic/034.png": {
+"done": "a5af7f2b65b32dfc2fc418c7a57e086473eec486",
+"from": "f3d70c80c40c5dcb8bcad8f18f46644564493329"
+},
+"assets/den_items/animated/fireplace/gothic/035.png": {
+"done": "694cbb37923a9f98b219a061650a8c86da6fd175",
+"from": "bc8b2030659d27a1505b93be8978a5bec1d298b9"
+},
+"assets/den_items/animated/fireplace/gothic/036.png": {
+"done": "92048444c4cb60f83353a7d6277bb2a6e017b2a1",
+"from": "9bccc0a796c5f9db39de7a1b482abae4402b301f"
+},
+"assets/den_items/animated/fireplace/gothic/037.png": {
+"done": "d13794640ffe1895a029094cbead8d8f2c74cb58",
+"from": "21cb3f38171e398b804ff7d63d36c41c0058484d"
+},
+"assets/den_items/animated/fireplace/gothic/038.png": {
+"done": "ca18777f6ce1980e8fea142ede13590dce66db5c",
+"from": "d7751f77619e15f376e72a69d5029b4833fa3cd3"
+},
+"assets/den_items/animated/fireplace/gothic/039.png": {
+"done": "52d876ab9fd1261153c5f8b953b22efed3969d38",
+"from": "dd4e9cf8b9271c45b3509088f707942bbd379ad5"
+},
+"assets/den_items/animated/fireplace/gothic/040.png": {
+"done": "35e23722b743d9a5ab1ef788b1e452bc997b9a50",
+"from": "27816cab47c627ffc5257a45eaed3b0947b0f643"
+},
+"assets/den_items/animated/fireplace/gothic/041.png": {
+"done": "acfe08f7b45a2cd23605446b715e64e4336f34e8",
+"from": "61b72c1020b46dd41b914d6bfbff23723adf843c"
+},
+"assets/den_items/animated/fireplace/gothic/042.png": {
+"done": "8e5fa38ab5162b92303490f334d9a32259292310",
+"from": "1f754abd746cd16599faa507046fad82e9f040eb"
+},
+"assets/den_items/animated/fireplace/gothic/043.png": {
+"done": "df0aba85f6c6d3129b637e56f05d8b938aaca3a2",
+"from": "53de7e5f2593f6d59cea53b6b186af01ed8ef3c7"
+},
+"assets/den_items/animated/fireplace/gothic/044.png": {
+"done": "44aca1669bf0a9ba805a4fe66e26accb36fc1625",
+"from": "1b04e2f09add2a83757a5125dfddc142a726753d"
+},
+"assets/den_items/animated/fireplace/gothic/045.png": {
+"done": "3061ad5bf35b2412d628da9ab089e40063836c76",
+"from": "8b08ade7f57d6b1c6901e3c259461c4d738303ee"
+},
+"assets/den_items/animated/fireplace/gothic/046.png": {
+"done": "916d0e8fc3713a69f1faa0d40d150be578c213ad",
+"from": "9c1baad95e411fdc00eeb8baca8d27b644735087"
+},
+"assets/den_items/animated/fireplace/gothic/047.png": {
+"done": "5960e6f06739fd9d8f3b4f3701f67e7a1b97be26",
+"from": "8c00b04cbb24cc04b19d3a7e818684e26fad0672"
+},
+"assets/den_items/animated/fireplace/gothic/048.png": {
+"done": "96f8219da6a55f655bccd5dccd9a497adb7396d4",
+"from": "c1f217bae7791cec5b0807cc3d0488a8994649ff"
+},
+"assets/den_items/animated/fireplace/gothic/049.png": {
+"done": "459a5b2cdef62018ed7740bba571b4c19099fe53",
+"from": "9876492153ab51769869d3a3bb08302ba232d7c1"
+},
+"assets/den_items/animated/fireplace/gothic/050.png": {
+"done": "b764c34a269f7f89b409b6770ecc084cc54daae2",
+"from": "5f683dd0101b267dae90a1c253fa383495608421"
+},
+"assets/den_items/animated/fireplace/gothic/051.png": {
+"done": "3bdcb16751336cdf06479f0c9ae3d5aeac17d47d",
+"from": "63360df9d4309c361061f051b9ce7940ff4dc725"
+},
+"assets/den_items/animated/fireplace/gothic/052.png": {
+"done": "2b02dde2e1f255772ad5c71de7db1823e58a3707",
+"from": "0e902e55d8865fc2927edbeaea6426a8076f03fd"
+},
+"assets/den_items/animated/fireplace/gothic/053.png": {
+"done": "e5898d7ce84e79821cadb66d6b44806337e4a4c8",
+"from": "8a3d0d3b2e52e4569d07de81c7ebe4084a09ad3a"
+},
+"assets/den_items/animated/fireplace/industrial/001.png": {
+"done": "1140d5fdc930dd7258860759922cb9249a3ff053",
+"from": "682b7a2db2fea1d98bee21ccd42028c39da280d8"
+},
+"assets/den_items/animated/fireplace/industrial/002.png": {
+"done": "0cd62316a62daaa7cdceda0668cf9ae2c31eb05e",
+"from": "5c32ae26ec9631325fd581e785dc3ea60b3084a9"
+},
+"assets/den_items/animated/fireplace/industrial/003.png": {
+"done": "d09ca3cf0a9cb097b7b07bd5b9ae6170ef3a8d6e",
+"from": "e9715924151eba3e3c44d79bb3bef56a0f186aa0"
+},
+"assets/den_items/animated/fireplace/industrial/004.png": {
+"done": "98d98a2c2743618dff682b75c7cb89f2063af60f",
+"from": "7a152bc89574d02d54bd3737534530dfeacbce4a"
+},
+"assets/den_items/animated/fireplace/industrial/005.png": {
+"done": "decb388057bfea88216c80714c32e7bb24213400",
+"from": "1dcd745316296d0a81847de1b1e03f57543c83e5"
+},
+"assets/den_items/animated/fireplace/industrial/006.png": {
+"done": "0adeea906df8de67efa5413d2069ae1d0b68be7a",
+"from": "88011b4ad8a6f82a0b73b66f84f40b39eb633139"
+},
+"assets/den_items/animated/fireplace/industrial/007.png": {
+"done": "9e19f5d0112e536ae9007a0f19c1feff2a9c5886",
+"from": "ad1cec64c96e6c7c085b1eda3eb7fa68153ae0bb"
+},
+"assets/den_items/animated/fireplace/industrial/008.png": {
+"done": "0b0c8476641ba095c6de96201e288443d4588c72",
+"from": "853a846605b7f8d84dcf8368016cd18de1dd2157"
+},
+"assets/den_items/animated/fireplace/industrial/009.png": {
+"done": "99e8baaf28ce24e4a647590bcaeabec3a1b5bbcc",
+"from": "2a14ad860bb7dc5ceaf68afb1e0e801fc9a0721e"
+},
+"assets/den_items/animated/fireplace/industrial/010.png": {
+"done": "5b8170f9c3a2d0b0de02222727dc367febcf1fe1",
+"from": "c4c44271262a4eda9462f05a66b861717d94337a"
+},
+"assets/den_items/animated/fireplace/industrial/011.png": {
+"done": "e3f2147648453b2232447a1af25593dac753d84c",
+"from": "0a51f4cffc807a2816f16e66b367a041e52dc64b"
+},
+"assets/den_items/animated/fireplace/industrial/012.png": {
+"done": "71a497f0fc129e86c13183b38ba0c80557f903b5",
+"from": "f3930cb2c850a2d945449835fa31f4403c68dff2"
+},
+"assets/den_items/animated/fireplace/industrial/013.png": {
+"done": "d20c9e3e50f927b76e853b74ce8d70a2b650d8ec",
+"from": "8954126979aa2bf56a23a990307db7eadba18aa3"
+},
+"assets/den_items/animated/fireplace/industrial/014.png": {
+"done": "be20912ca6ed80a8acc31cb2a1d418ec63b6be58",
+"from": "93f997d96f0269f6d0ebc61a48c328599136709f"
+},
+"assets/den_items/animated/fireplace/industrial/015.png": {
+"done": "2a1f09de77f3aa2a6452f0e561a18ede761251d9",
+"from": "34a5667579a508ddc74f6f445db1749191e3fe7c"
+},
+"assets/den_items/animated/fireplace/marble/001.png": {
+"done": "94711ef4c81806dfa6e3926f1db7cfec1ef396df",
+"from": "f466692e2f7ad2d09d56f0320df7dee2e905eeb4"
+},
+"assets/den_items/animated/fireplace/marble/002.png": {
+"done": "1e8cd88da398f410e60aa22c98aa8a370724c199",
+"from": "65a212e22f3d3fadbee031bb298f4909494b1f37"
+},
+"assets/den_items/animated/fireplace/marble/003.png": {
+"done": "dc92c9f5f03056ad1a423d59979f2c15e8c951c9",
+"from": "54fb2de39a307dde232d20a168dc2b6f193e139e"
+},
+"assets/den_items/animated/fireplace/marble/004.png": {
+"done": "463aa67aa8a455198c2dd28c1ff25fbb21dde200",
+"from": "e29896e18daa3568026a9527f9e0db51587e991a"
+},
+"assets/den_items/animated/fireplace/marble/005.png": {
+"done": "9dc6206b9e362b273efd436141bf08deb98efd93",
+"from": "29860afd5e0b4173a08d1f1bc048362bfb0bf7cd"
+},
+"assets/den_items/animated/fireplace/marble/006.png": {
+"done": "358e87a98efef6156dcd835a610e8cbd2d72556a",
+"from": "5202bb569478d6157e05721f1b79782877cefecb"
+},
+"assets/den_items/animated/fireplace/marble/007.png": {
+"done": "9471d7da3cd6ae7c446131dfe08dffd9afeca7e3",
+"from": "bab20bc2f4c78fcb174d866001ff320a607e5b3f"
+},
+"assets/den_items/animated/fireplace/marble/008.png": {
+"done": "299c7ea22bd4a92fccc491fce255af78b7586a27",
+"from": "681205c08707ab20e5a0662694b66d02b42b7a85"
+},
+"assets/den_items/animated/fireplace/marble/009.png": {
+"done": "348c5122df72f3c1b1ea25d4fda148ce9e15e94a",
+"from": "03ff062914d0e61ae0dc172c037d890a8787d1a0"
+},
+"assets/den_items/animated/fireplace/marble/010.png": {
+"done": "a16a660370baa39ec504aecd0b6c89c8a5ed4caa",
+"from": "1f84b74a631cb1bf1f20d365e03e72f0aee48765"
+},
+"assets/den_items/animated/fireplace/marble/011.png": {
+"done": "861d96b0cd885df69db1d050ef9aedbe02103a05",
+"from": "af87d0cb81a48a9a0f7af9567e4bd701ca7f7f79"
+},
+"assets/den_items/animated/fireplace/marble/012.png": {
+"done": "4600482e5327877cf15ee240a18e88129dee0f3a",
+"from": "db8d0a08a71b37ece9b7930e67873808c471bac3"
+},
+"assets/den_items/animated/fireplace/marble/013.png": {
+"done": "932b3fb149df7a432ba9470bcab5bceaa13f52fa",
+"from": "23df44a22e53f755fd62ef374ac0eff21531dc8b"
+},
+"assets/den_items/animated/fireplace/marble/014.png": {
+"done": "2f2ee687674e3fd8a6a6d6411ae2b884a52587bf",
+"from": "9022e594aa424fbe4e804e7a4425c35059852115"
+},
+"assets/den_items/animated/fireplace/marble/015.png": {
+"done": "f8c25f0d5f29fc9ecc40cd111484682dbc0f62c1",
+"from": "3128998db5fc31b6b6f590f892194e9448a3a94c"
+},
+"assets/den_items/animated/fireplace/marble/016.png": {
+"done": "dfcc07b9650a5fbaed8574c9db639ecd862fdfcf",
+"from": "0aec41c87882cd0fe7776df649b3566b16bbc5df"
+},
+"assets/den_items/animated/fireplace/marble/017.png": {
+"done": "8656c09f87b39315850a947077cd8fde1e38573b",
+"from": "6d33c1f08f1b530cad49f0b8e5efcba77834c4ff"
+},
+"assets/den_items/animated/fireplace/marble/018.png": {
+"done": "cea2919435a397e12124dda5e9204a2cdc0b1669",
+"from": "60a003e4c15d2b28cf9c62895b85bc7b3ea8d921"
+},
+"assets/den_items/animated/fireplace/marble/019.png": {
+"done": "4b52f8ed1a06ef748cf1398f7eda83143aa1aead",
+"from": "7f76a31a90dbe889b5eee5d41034cfc87a1ccdb6"
+},
+"assets/den_items/animated/fireplace/marble/020.png": {
+"done": "54090fc02bfecea0ecf3231897050015af26066b",
+"from": "007209b793ee8e84c3a53cf7335f7a8974188276"
+},
+"assets/den_items/animated/fireplace/marble/021.png": {
+"done": "43981d106e623f02b88c3b9826a353dd9a8c54c3",
+"from": "cf399dc05802d493820bad58266e6b0286df473c"
+},
+"assets/den_items/animated/fireplace/marble/022.png": {
+"done": "16bde74f88ced22ca8a85a9c428f2bec343202d0",
+"from": "e81562859113e253968bb5ca00dbbcb0ea1d27aa"
+},
+"assets/den_items/animated/fireplace/marble/023.png": {
+"done": "4083639a84af0912ff007e77cca90f2e8e8f723e",
+"from": "5e8a4dd7b828821c63a71d4cab78d6644bb5ea29"
+},
+"assets/den_items/animated/fireplace/marble/024.png": {
+"done": "6c914545008db330d4d4a679efdb7c8233ae2cda",
+"from": "698cd21899c804057722153d90f57b2a112757ac"
+},
+"assets/den_items/animated/fireplace/marble/025.png": {
+"done": "36fa1e2c384e8e82874b3120a9a60e1084feb5d6",
+"from": "5512709147167655616e03c207f84c7c1c68dcb9"
+},
+"assets/den_items/animated/fireplace/marble/026.png": {
+"done": "9a8f40b3d72a6cc0bf16138735a6e14f72d7b4e5",
+"from": "49511ddabee245ec9442a9eae45417004b588415"
+},
+"assets/den_items/animated/fireplace/marble/027.png": {
+"done": "cd0412870442a6d2957d6fdabba60c0e9fdce7fe",
+"from": "fc7a694537b5bbd2519680db49612e0fa71b79b0"
+},
+"assets/den_items/animated/fireplace/marble/028.png": {
+"done": "7d28bf3a92bf3c28ac82c13443532b11d5ba2717",
+"from": "150a27e7af4a358c52ad08c7c278141e7bf1e9d4"
+},
+"assets/den_items/animated/fireplace/marble/029.png": {
+"done": "2e6ea8cc3538cccf74727f599d9a89eadbf7bd56",
+"from": "704d49c657e2a0a6d8942226b97a44d4cd79b61e"
+},
+"assets/den_items/animated/fireplace/marble/030.png": {
+"done": "8b6e1fe3174585c6d80952df7edc807b86f549d8",
+"from": "9cd7751453c7a6ef14191580e432775d2ab8b67d"
+},
+"assets/den_items/animated/fireplace/marble/031.png": {
+"done": "6ccecc2a0d1e9d944a0b743e9fb857c82509d651",
+"from": "fddb58fc56265c921eca07cc0f981b27cb45b7c0"
+},
+"assets/den_items/animated/fireplace/marble/032.png": {
+"done": "d11d23e8d0edb70db731cd3c3a5cb6fd0457d9c9",
+"from": "9dae4d9a5d18c517a4113d6058326558b3dc6dcf"
+},
+"assets/den_items/animated/fireplace/marble/033.png": {
+"done": "1587adaeeff490f4bbfb8a915b63b48a694f2f6b",
+"from": "fe863ce0541c2c1e26aa10576de2b4ebe9d15eae"
+},
+"assets/den_items/animated/fireplace/marble/034.png": {
+"done": "5ec8b97977247ce45fcfb650392f881eb1b15e0f",
+"from": "6b097ade1a9557ca1c17f4f4e0c2b74a5b958937"
+},
+"assets/den_items/animated/fireplace/marble/035.png": {
+"done": "ba081568b0635f1a8a08c42398b406d308e66bef",
+"from": "e702b98559bbae854e5b287974223e99b231e053"
+},
+"assets/den_items/animated/fireplace/marble/036.png": {
+"done": "752f93cda9c7d44b4aacbb89756b204b8cabc6b4",
+"from": "520f48eeaa8a5e3f037c60bb21fa9a66d449c1ef"
+},
+"assets/den_items/animated/fireplace/marble/037.png": {
+"done": "9ade2e54ceda8c26dab76142e064b695bb9f2ef6",
+"from": "02c7a7f104ec74270ddd8fd085ef825e67a90579"
+},
+"assets/den_items/animated/fireplace/marble/038.png": {
+"done": "42783b65c3ceee2c7e29175c7619f0f1fa1e62a8",
+"from": "ba1024e60f669e620c384f369fc0705773b105be"
+},
+"assets/den_items/animated/fireplace/marble/039.png": {
+"done": "8bf7b35ddd64605144ab3b74ebd352179bb5a8b5",
+"from": "b4a72dd6a0c9d5a7f5e2abb5dc4cc92b37989b7b"
+},
+"assets/den_items/animated/fireplace/marble/040.png": {
+"done": "6a53578e3b7bc919c4d2c7754ccb3a51c756b419",
+"from": "c36d22c86758c4fbe0d5e7c3b501316a6bccc34a"
+},
+"assets/den_items/animated/fireplace/marble/041.png": {
+"done": "a2e4d626b10a98909c572bbcdf651497ee78ac01",
+"from": "fb6c326b6249e73770b711442a89bcb04d497cdc"
+},
+"assets/den_items/animated/fireplace/marble/042.png": {
+"done": "0af6120691cd919cfe9b9aee37eb99db9a6f53ce",
+"from": "70927876515a2d8d7fb12340bd4cd9ac0b762227"
+},
+"assets/den_items/animated/fireplace/modern/001.png": {
+"done": "fb67278411087a298f93ebc9c1260ecff1b18641",
+"from": "6b899921a4a7be4ee92a5352b199bc10aa968640"
+},
+"assets/den_items/animated/fireplace/modern/002.png": {
+"done": "9e5c3ff093b33a40b9fa11410942b83f171f192c",
+"from": "f2e33a94962561c54bb11c8b1c5feebef6894e2b"
+},
+"assets/den_items/animated/fireplace/modern/003.png": {
+"done": "edfe786f9e8322464b03b80ab228514c6b175ef1",
+"from": "e90208a4dda30469b2c9008aa5b00bafc983fb01"
+},
+"assets/den_items/animated/fireplace/modern/004.png": {
+"done": "09a7099c63bc58a67ec66c3f2efcfda2101edf01",
+"from": "5c2d20127d81b4a83046e10b840d972759099673"
+},
+"assets/den_items/animated/fireplace/modern/005.png": {
+"done": "a8f600f4c0ca401a2381299f8a9dd426b236e478",
+"from": "13b8ade2eed6553bd17bb59f4f219baf83d78faa"
+},
+"assets/den_items/animated/fireplace/modern/006.png": {
+"done": "f5ecdbf0e6c3d8a1d095318f5107372b18bcd268",
+"from": "333d77a02722ed9b93ee569da79ad669856b6286"
+},
+"assets/den_items/animated/fireplace/modern/007.png": {
+"done": "dd420215f884ce544dd37adfe8e68bb1ad84aa20",
+"from": "94825ae6b578f22b70a44f47b74ba7df08e0cafc"
+},
+"assets/den_items/animated/fireplace/modern/008.png": {
+"done": "bcf78c6fcfd2057e0c8780bd1e1588b5c807885f",
+"from": "517b4ca82fdf29070f07b28241f715711e1ae0cc"
+},
+"assets/den_items/animated/fireplace/modern/009.png": {
+"done": "701ebd8db7f97ef53c47af404f130459d082db9d",
+"from": "d095a66dd0766dc8455b8678cd9e1f756e053f8d"
+},
+"assets/den_items/animated/fireplace/modern/010.png": {
+"done": "5f6e09b5772f250f954ff3c56071c69cfd70d060",
+"from": "bb0cd1a19fe5b16b1a215884b68b6da2be201d8c"
+},
+"assets/den_items/animated/fireplace/modern/011.png": {
+"done": "05e621ceb0e10efadbce7dad1b946e170ca53735",
+"from": "6282c6ed984562e537d8b7fb87d57463005e40cb"
+},
+"assets/den_items/animated/fireplace/modern/012.png": {
+"done": "e4a76af7f8e42fce6c5c295e58b213da92515ded",
+"from": "c5cd93e39117ecbbdd8872ccf5dbc06305d79ade"
+},
+"assets/den_items/animated/fireplace/modern/013.png": {
+"done": "9e4f7c86b079964e413b3a2d51482f58bc66954a",
+"from": "16a3b48422e48b79446c3179537ca884c71319b5"
+},
+"assets/den_items/animated/fireplace/modern/014.png": {
+"done": "825e4c81217487575d75469c501478f704637cff",
+"from": "1a7bc0ce57a9afe9001445f05f10b8170f8aa94d"
+},
+"assets/den_items/animated/fireplace/modern/015.png": {
+"done": "c0ecbecc0d23e0d2bcbfbaf34d85e7416dd69fb7",
+"from": "5ef3e57b4d118c2c12cc52c99a63c00fa0ab4a3f"
+},
+"assets/den_items/animated/fireplace/modern/016.png": {
+"done": "89dd61628b1497f8e05079d1597b98489488f751",
+"from": "639d932a34dcd46eb0c4a54ff79f346a3e350a65"
+},
+"assets/den_items/animated/fireplace/modern/017.png": {
+"done": "cfe443b241298d46198ca45dd6c707b8c79b9224",
+"from": "b20e4b3d9b938d5937102d137e76b8c15c0065ce"
+},
+"assets/den_items/animated/fireplace/modern/018.png": {
+"done": "132a7d3fec48a45383538ec336423fcf9365b499",
+"from": "347df41c123e9ecfc3b41e1642be254e3138c6e5"
+},
+"assets/den_items/animated/fireplace/modern/019.png": {
+"done": "c497e165a677a1179cc1778b56ce1c363d6e3473",
+"from": "ca27fe8396b0149a18d6bacad0e267dcbf37fae2"
+},
+"assets/den_items/animated/fireplace/modern/020.png": {
+"done": "5c0d9de4a5b01ff0fda548ecba1a90c67acea6fe",
+"from": "64397c3e659949f1afe82a90e95468df23419264"
+},
+"assets/den_items/animated/fireplace/modern/021.png": {
+"done": "1c5e2aa94c11007d36cd5d91578d215e003de28d",
+"from": "7e4b9b62757b3206d46498d44db5e947faf1caab"
+},
+"assets/den_items/animated/fireplace/modern/022.png": {
+"done": "1b50a50006b4d36e1be25ab1657803b75edc345b",
+"from": "9f692e543d7bbb426a9649ff90668f8f64c08fb0"
+},
+"assets/den_items/animated/fireplace/modern/023.png": {
+"done": "ef56b62afa215b41cc6b3524748ce699bf52ca20",
+"from": "45e53e6fe5e7e30f3a030f803bb020e410629ce5"
+},
+"assets/den_items/animated/fireplace/modern/024.png": {
+"done": "9589cdc1ce8dc726a20ae185cb91381ecec5ce61",
+"from": "89abca414178c8373e9aff913024810c457bd05f"
+},
+"assets/den_items/animated/fireplace/modern/025.png": {
+"done": "9cd0da44c39ced1ae95028b08f648894f0665855",
+"from": "8eb571dc0a10404c53f1ff945373c1201617da79"
+},
+"assets/den_items/animated/fireplace/modern/026.png": {
+"done": "f73ef5163b2d5d763d3b265e2a833b9f9ae2569c",
+"from": "e7ef855587888bc6769102f5e7e361f8dc5ee2ce"
+},
+"assets/den_items/animated/fireplace/stone/001.png": {
+"done": "95f4304c5c589e1ddb07ed604fff1106f488edc4",
+"from": "39fd6b70e1587e73b44830ffdbba1cb16bec4838"
+},
+"assets/den_items/animated/fireplace/stone/002.png": {
+"done": "def181addb51903ddb85d49b9443aeb182252715",
+"from": "95db10ec9dc2ffc162c13030fdf4ea6ec097f35c"
+},
+"assets/den_items/animated/fireplace/stone/003.png": {
+"done": "39ea5c75e016e9b83199cecee3dde69512f61bcc",
+"from": "564c4b201c41336ae69c34332c0cefa3abfd0059"
+},
+"assets/den_items/animated/fireplace/stone/004.png": {
+"done": "cef3911e2a4229a0b1f8289983e17c0aa17ac673",
+"from": "c7fdee0a14ec0b88a19664623b2df98a56101310"
+},
+"assets/den_items/animated/fireplace/stone/005.png": {
+"done": "e7e414413fb1ff96aded68c10b023d02651699e1",
+"from": "c04a4ff5359574777d0455a9e1a03c64f0d61ee2"
+},
+"assets/den_items/animated/fireplace/stone/006.png": {
+"done": "e47e1073b7eca4cce16894451a2e2b01d5fb4c25",
+"from": "db5670226634214ae3df303b380750db350c9b1d"
+},
+"assets/den_items/animated/fireplace/stone/007.png": {
+"done": "b64d350775bc45f253aa970a5545c01f200a9a72",
+"from": "de3dfbf6e5c921d091a8cd358d8f071d5b86b679"
+},
+"assets/den_items/animated/fireplace/stone/008.png": {
+"done": "eb4db64c9648845fbebb789d39de0e54cb62bc5c",
+"from": "d5e73e747a86fb7f0a73bc063e58cc428b0a99fb"
+},
+"assets/den_items/animated/fireplace/stone/009.png": {
+"done": "c86002972067b9e7a83939f8c7b9c4bcafed4594",
+"from": "a1ac80424c34e61c5592eb43a759af5ee4ce32c2"
+},
+"assets/den_items/animated/fireplace/stone/010.png": {
+"done": "17dd44b068d1cb2cb6f342e67935bc83fb6d8165",
+"from": "63668922a4aa7e600461763cc9137799a1ab5c49"
+},
+"assets/den_items/animated/fireplace/stone/011.png": {
+"done": "260dc0764e885d591e23f30a1445e7369fadf245",
+"from": "c6d4ec4b9f0125dde34a9379f38695abf4686415"
+},
+"assets/den_items/animated/fireplace/stone/012.png": {
+"done": "07429bcd153e1b1a336016bd92cdf4c6ddd00a36",
+"from": "5a7283a17f84c2990f46d116a1efeeae0ccf42f8"
+},
+"assets/den_items/animated/fireplace/stone/013.png": {
+"done": "0fb87e714a9feea5b3f59358015ea9ad28ec6ddb",
+"from": "c857a75e4bb974b79f827e6cd65b2ced8e39505c"
+},
+"assets/den_items/animated/fireplace/stone/014.png": {
+"done": "d48b9d304a1fbbef22d55066b4a7f574009db91f",
+"from": "f92ddcbe004713bd0fce9e5d568a00a5da6cf3ed"
+},
+"assets/den_items/animated/fireplace/stone/015.png": {
+"done": "90ead802593340d8ccd8c9a8a2dc3e1993e9c469",
+"from": "bb4963f96e56e76d3fe70d25b5025447272f71bf"
+},
+"assets/den_items/animated/fireplace/stone/016.png": {
+"done": "151f025779eddfa26295117a7466ba68f0c0f766",
+"from": "b1b6382099b6ede52840e602f0385befa985eb49"
+},
+"assets/den_items/animated/fireplace/stone/017.png": {
+"done": "713526b8ed3f6f75820e7bab7d78616fafafebbd",
+"from": "1a5c3ae3cf139460455e799a0296c85a1184ce6b"
+},
+"assets/den_items/animated/fireplace/stove/001.png": {
+"done": "324acf41e81dafefd3162a00facbba56bf07860b",
+"from": "f08ade942ecc1a6270d349adac94e5feab709dae"
+},
+"assets/den_items/animated/fireplace/stove/002.png": {
+"done": "62b35867f7eb75fb14c89afa6a92e52ba4587344",
+"from": "9f26c6085edcc51c25fdf9379c08fb6a64f7ed8b"
+},
+"assets/den_items/animated/fireplace/stove/003.png": {
+"done": "80b00b28d13f2a431e0508510ce2f5a28963b1c5",
+"from": "fa807306e5d737209602bdd1c5f22c3b371ee35f"
+},
+"assets/den_items/animated/fireplace/stove/004.png": {
+"done": "e9d276be6ae4dc27cdf9abd66bba197c6d3f9334",
+"from": "33fd33a23a5e5cbba4ca5abea610151991e43e35"
+},
+"assets/den_items/animated/fireplace/stove/005.png": {
+"done": "ffc03a43aec24854f1dee21871338f8521543c94",
+"from": "fb475fd541843ce015d09fad77a26c5f707f526a"
+},
+"assets/den_items/animated/fireplace/stove/006.png": {
+"done": "ff3dc49497df255513b4c4cec75c1f8d7f38c9b5",
+"from": "681da25ebfa5b90e471b881d5b56db6d9af1ed43"
+},
+"assets/den_items/animated/fireplace/stove/007.png": {
+"done": "0932557b69cbd2a1ef4548bb56cb67637d43c997",
+"from": "3c8fa415032a809f2d1351f2d19872773aa120b8"
+},
+"assets/den_items/animated/fireplace/stove/008.png": {
+"done": "3d43ae34c81f74e86166fe00d4407ee08f163f5c",
+"from": "da4cb6b49f0f1c3ee89105b09db0653de3b69af5"
+},
+"assets/den_items/animated/fireplace/stove/009.png": {
+"done": "bce49580d8004efc09ade69dce82d1738550f1c4",
+"from": "51ca4b9dca8f74accac6fad8ba932d3ba67b9613"
+},
+"assets/den_items/animated/fireplace/stove/010.png": {
+"done": "45fa935a006302267065decbf5a6de22965b958f",
+"from": "7d9f4034ebed0c0a106926bfd95dbe56db10a81e"
+},
+"assets/den_items/animated/fireplace/stove/011.png": {
+"done": "57ad065ad20118a5234eba04ed41c351580f3355",
+"from": "ae02b99e4e0bfe38d80335eea26449385c884d41"
+},
+"assets/den_items/animated/fireplace/stove/012.png": {
+"done": "ac578999b85bc92b38d6159f563b5313b69424e6",
+"from": "f4884bda108a2b98dd69c18a11c3ee3d8d138e85"
+},
+"assets/den_items/animated/fireplace/stove/013.png": {
+"done": "f1e9a8cea6ce4e209052db96aa799463eec5d248",
+"from": "a71d2065f67906ee00ae4de64014a28a7f405809"
+},
+"assets/den_items/animated/fireplace/stove/014.png": {
+"done": "835346395cd393f1c81f9754c0ffd94e00d77dd2",
+"from": "5c2b3510d61702ab564c4cdb3ce521500ae57f05"
+},
+"assets/den_items/animated/fireplace/stove/015.png": {
+"done": "4413c635c48a5e8f3cc230aa986f52fc609362c5",
+"from": "8df92132ec1262b90fcc786f05eb930cdb0865c6"
+},
+"assets/den_items/animated/fireplace/stove/016.png": {
+"done": "0a4dc762635addd3225e5153aa202f8c0c67f2c6",
+"from": "cb47c00644004d5f1ea305f02ee0db1d2d9a2e08"
+},
+"assets/den_items/animated/fireplace/stove/017.png": {
+"done": "68a6504e5ad1010ff59f161958cc33e2bc614db0",
+"from": "462bfb7ea0de57585a7e80b5ed2b1284c0bc2b39"
+},
+"assets/den_items/animated/fireplace/stove/018.png": {
+"done": "e31b3eacf95824235c783a7dea800fe6de0e8a6f",
+"from": "4f2433726af62db3984d8f0777f42b4936436cb8"
+},
+"assets/den_items/animated/fireplace/stove/019.png": {
+"done": "75970446147f07a0f94df52f3e683d89cb469243",
+"from": "6e98f3c812596525fcbd9328c6d3bf861cf8eac5"
+},
+"assets/den_items/animated/fireplace/stove/020.png": {
+"done": "16b88e200227e9521fc033d89296797391748a13",
+"from": "a4128dab5a8ee3cf7bdd3faf9e558d5e69345940"
+},
+"assets/den_items/animated/fireplace/stove/021.png": {
+"done": "50a5cb5232b9e563cb1d6a8acb8769c471bc1f7d",
+"from": "16abf116543029eb7fa3e75e3b8a04681f8a753a"
+},
+"assets/den_items/animated/fireplace/stove/022.png": {
+"done": "f2eeaea0f611ba716384f76b9950d7514c17b6db",
+"from": "6e718487b4b435623bad312844a68717c9e847dd"
+},
+"assets/den_items/animated/fireplace/stove/023.png": {
+"done": "605c33612bb40ff30f4cd335b7a273e2dc31b379",
+"from": "d176559b5d77ad95261482eb374cfc59a02bd83b"
+},
+"assets/den_items/animated/fireplace/stove/024.png": {
+"done": "5ab94ad91fea3020368aaad4c0e475a113af48b7",
+"from": "b60b6836e7bde60dc914d5fbcdb195f30e92ec19"
+},
+"assets/den_items/animated/fireplace/stove/025.png": {
+"done": "77ec9dab5cdab41008575b5091d59aa54399f9c0",
+"from": "6c40d42da0e4d86ea8c09d6d8f79e1ebf303a33f"
+},
+"assets/den_items/animated/fireplace/stove/026.png": {
+"done": "7c4fbb7acb82ea1c83b85f440f20c72a425c348b",
+"from": "9ca87016e356e5e0bd2914d8c95b89cad09d21b8"
+},
+"assets/den_items/animated/fireplace/stove/027.png": {
+"done": "8f28812fce2cb9f3e8b51a4f76fe5a94c0f16ba0",
+"from": "38b423f98ca83c696ca4ea471b33b56eb44e9e43"
+},
+"assets/den_items/animated/fireplace/stove/028.png": {
+"done": "c0b0c0531fdf52939ee8226cc3d645c4beec46ed",
+"from": "703750f6c211f68c5ec5a588c7aa71b5d01c389a"
+},
+"assets/den_items/animated/fireplace/stove/029.png": {
+"done": "ff3fd9a3d689a85fa8402d5086d9910335f484b7",
+"from": "a9a683c0aa8338fc67c83bd9fe492aebc572c833"
+},
+"assets/den_items/animated/fireplace/stove/030.png": {
+"done": "e7f68a9c7eae48a23f5ca4dfd4a2929cb3ddfd5b",
+"from": "ed614ce3c522e9e36e5cabe1810a7eee096aff5e"
+},
+"assets/den_items/animated/fireplace/stove/031.png": {
+"done": "83f2eb11a7ab75f18155fe1b9051da4ce9747bcb",
+"from": "9bf9345e231b09d685c48144dca067c631ff00f1"
+},
+"assets/den_items/animated/fireplace/stove/032.png": {
+"done": "aa6a573e8874156f7f08c65430f4bf3b3397c5f2",
+"from": "14abf35dd2ac80eadafbf27e0cee38559e0080e3"
+},
+"assets/den_items/animated/fireplace/stove/033.png": {
+"done": "cad087a43e232b5e093b5ec091852c4020c896f2",
+"from": "db0f7506e60aa21786522f809f81507584a84ff3"
+},
+"assets/den_items/animated/fireplace/stove/034.png": {
+"done": "759f487efea7da806360726659e69289b6e986ec",
+"from": "1fbedd60ecda25855fd7ddb40e0d377edeb95d9e"
+},
+"assets/den_items/animated/fireplace/stove/035.png": {
+"done": "0836d0ab47b77c02eb19b331ed9d92ae05d6a70e",
+"from": "6d4ec8479b265fff805d96ea4ab40dd6c483904a"
+},
+"assets/den_items/animated/fireplace/stove/036.png": {
+"done": "90e228696909987bb74b304ed072f87f53127aea",
+"from": "cc6f4851edf8f0333ba03d6102631296b5e2348c"
+},
+"assets/den_items/animated/fireplace/stove/037.png": {
+"done": "8967e4fea2d6fc5fbf1b143de4535f194e370dda",
+"from": "e39632fc9ce5cb9eac84736d60082ff1af5fbbe6"
+},
+"assets/den_items/animated/fireplace/stove/038.png": {
+"done": "8967e4fea2d6fc5fbf1b143de4535f194e370dda",
+"from": "e39632fc9ce5cb9eac84736d60082ff1af5fbbe6"
+},
+"assets/den_items/animated/fireplace/stove/039.png": {
+"done": "f9042dbca8de37b476e46cdc45498d0fb724e75e",
+"from": "f20659e7bb9c02619f9307bf20ecbd5b1117ba1d"
+},
+"assets/den_items/animated/fireplace/stove/040.png": {
+"done": "0c1397404bc8b874a7c4d1bdf9a4df1d67739b0a",
+"from": "576816b2d205ad6655bb26d4c3c565c5f9c3060d"
+},
+"assets/den_items/animated/fireplace/stove/041.png": {
+"done": "0e4ac1265077a7a545cade85b6c799c119376a48",
+"from": "b3d36849237daa8fc37fb27aaec74af950adbe7a"
+},
+"assets/den_items/animated/fireplace/stove/042.png": {
+"done": "d77a7295019e249197af4a839ac6059a1ba85b0e",
+"from": "45f517fe7e4f01b101f798b7f97aee43d51c73b6"
+},
+"assets/den_items/animated/fireplace/stove/043.png": {
+"done": "1e52655df1a307c7df048370579f6f960aeea198",
+"from": "7b54a4e1ae696b6a0d8e6f7ab08c3531319d4cea"
+},
+"assets/den_items/animated/fireplace/victorian/001.png": {
+"done": "40d8ec4ff6de2127624156bebe063339cdb710f8",
+"from": "43baf27585a6b19d0a51290beb7ec6d62a7097fc"
+},
+"assets/den_items/animated/fireplace/victorian/002.png": {
+"done": "d74be314faf7d963601606a40428868d105fe0ec",
+"from": "70b41e3b36487ff5e83bbc8e5565fb12b4abab06"
+},
+"assets/den_items/animated/fireplace/victorian/003.png": {
+"done": "97216a9dd6f367da349fc24e9f2a5a72591b2e81",
+"from": "c569d55c8b815675c490870b4a8adcba1f656de7"
+},
+"assets/den_items/animated/fireplace/victorian/004.png": {
+"done": "b8a1a31e9354550390a0bd76e90776376968d8ac",
+"from": "ba99b04c823ce56344a6b88b55d3173a9581ba3b"
+},
+"assets/den_items/animated/fireplace/victorian/005.png": {
+"done": "d76dc31c30e7e90529ec1bc7777cb99cc199c483",
+"from": "c47a863fb87650089597298c0fdfca0b6f9cc97d"
+},
+"assets/den_items/animated/fireplace/victorian/006.png": {
+"done": "b25e3427e8b21cf675b0dd876529b857528c3de9",
+"from": "a32ca4095da17e819c72b64e3601e6f238319af4"
+},
+"assets/den_items/animated/fireplace/victorian/007.png": {
+"done": "b47632e978e2507bfb6b11b7f889b3290598ad21",
+"from": "6567cf4eca11f8cc049e120f1019991c2d053e33"
+},
+"assets/den_items/animated/fireplace/victorian/008.png": {
+"done": "13f09b791c63e41a358c1a99d5f96ad56b1e122f",
+"from": "7506904c142511da640b293b923f9685c999b209"
+},
+"assets/den_items/animated/fireplace/victorian/009.png": {
+"done": "6b3e3217f8f41866a68bcf3bfc8cf4790fdb43c0",
+"from": "7b0a76f6ebedf0be80702d1d3117d295bfe81844"
+},
+"assets/den_items/animated/fireplace/victorian/010.png": {
+"done": "d79e409fa84b951d01616526c31336ee45a59f0a",
+"from": "d7c075680c80754721c5029d64a5f68039f80ea9"
+},
+"assets/den_items/animated/fireplace/victorian/011.png": {
+"done": "8139f3f2ddde40d194b743523cf871fcbd8a05d6",
+"from": "ed4005535d32ac978f1d3fa3fbc1c7271b3cfbf9"
+},
+"assets/den_items/animated/fireplace/victorian/012.png": {
+"done": "73bb95d4ac4c0807fca5d5c6467c2f388a1b0cd3",
+"from": "7a276cc7407713021694c190ae46d70873ab0837"
+},
+"assets/den_items/animated/fireplace/victorian/013.png": {
+"done": "c06bbdeb0f9d9e9bd8bdd79cf21cda26833bd68b",
+"from": "f648732ea094b520c982d6c01e5114ba9d1514f5"
+},
+"assets/den_items/animated/fireplace/victorian/014.png": {
+"done": "22de3dd09190c2a09e2d2db91261d2f9993ce202",
+"from": "e2d5fe3e607bd44446312d5cbf17ce80d575bf06"
+},
+"assets/den_items/animated/fireplace/victorian/015.png": {
+"done": "fe54cd88109e651f9426a983ef2a6a899253f0e0",
+"from": "e2ff48910f5508b15367d493b68f72e0e3cd9485"
+},
+"assets/den_items/animated/fireplace/victorian/016.png": {
+"done": "89cab30eb501ba5be9818a38269398e4c53bd8ea",
+"from": "8e2fb2ef566349689bd7eefdecf0c327837db547"
+},
+"assets/den_items/animated/fireplace/victorian/017.png": {
+"done": "e15dffce5b035f94ce264779ee7ce188bc977224",
+"from": "8b042d857717cc2871c98a3cad076817f3681b91"
+},
+"assets/den_items/animated/fireplace/victorian/018.png": {
+"done": "3d24ca4372c7ab16a39f8aa633f51abc842e6746",
+"from": "fc30db515c26225fc79910f77528f103a9fc6562"
+},
+"assets/den_items/animated/fireplace/victorian/019.png": {
+"done": "54dc2963bb36411fb3194083bac70e878101c0b9",
+"from": "56b08dfef5beb3154ba1d62d2bbe448eb3fcc245"
+},
+"assets/den_items/animated/golden_pothos/001.png": {
+"done": "f5e01d3475c2d8975ad5f693ba9e1d2e34837900",
+"from": "f8ccce4fdba9e775d99af37a01620167284e7c36"
+},
+"assets/den_items/animated/golden_pothos/002.png": {
+"done": "5ba24a18e5315bc2644f2f1f9104acabdf816f8b",
+"from": "fd991c508aba5e9505427090169f0063099e8bb7"
+},
+"assets/den_items/animated/golden_pothos/003.png": {
+"done": "12abb2d3700692628199ae98011e1c58a97242da",
+"from": "4ef6c0bbd1c91bf9a9776aa72580bbf2ef6ee4c8"
+},
+"assets/den_items/animated/golden_pothos/004.png": {
+"done": "9da1435be0f5eecb3f76febda7b24aa2731162be",
+"from": "55a7448b37fda0d326e703b0ae099e186fb139f8"
+},
+"assets/den_items/animated/golden_pothos/005.png": {
+"done": "e10b41958d74af4e76c252e6d48078c6ebb7fc58",
+"from": "b1fbdb93d024c419b976f51bd62f62e5522675ec"
+},
+"assets/den_items/animated/golden_pothos/006.png": {
+"done": "eac2457f4a4e9197699dc7922a6a7835cdb9ccb6",
+"from": "d8cb37d444642ba7185975c489a9cc1b15a94962"
+},
+"assets/den_items/animated/golden_pothos/007.png": {
+"done": "00550ff74ab40d2171a20af0950dc969f4c04f50",
+"from": "b170c908abaf7e1a0a1ddc8b4822e4c6af05562b"
+},
+"assets/den_items/animated/golden_pothos/008.png": {
+"done": "30a9f144c2217ad76c290459c2866c39a73028ef",
+"from": "0cf82bc883945950a24d159c4826aeaef2585485"
+},
+"assets/den_items/animated/golden_pothos/009.png": {
+"done": "4070aeae506b8d93d58dc2f6cc4edb8f13a40f3d",
+"from": "3df59a191f6617cc105a81309b09fdb4f25ed9da"
+},
+"assets/den_items/animated/golden_pothos/010.png": {
+"done": "ee3d42995dd866bf6e1a9ca638b743ef38105a42",
+"from": "6d31c7f121e02d2b188af79398578a8b4777e473"
+},
+"assets/den_items/animated/golden_pothos/011.png": {
+"done": "c099e93cf31d08baf01ac632806380db25db2e52",
+"from": "ae6c8b55fee2f46cb87fa45fb0649e8f722d2883"
+},
+"assets/den_items/animated/golden_pothos/012.png": {
+"done": "6ad39dbc97bff50c6051b8625a8c46bd0f56bc2f",
+"from": "70d1f58ad6d0fd121080211e8086baf6de5ede41"
+},
+"assets/den_items/animated/golden_pothos/013.png": {
+"done": "f99e7729ad151b4f646798d12df4753c01886779",
+"from": "587fe63a897151f86b6f003a61a702d81f2b4709"
+},
+"assets/den_items/animated/golden_pothos/014.png": {
+"done": "1807b5aa2958340756ec1519ce16ea54a2940ec2",
+"from": "9d0c28ac568a8583e3defb514685d74196177744"
+},
+"assets/den_items/animated/golden_pothos/015.png": {
+"done": "d15a975bf944a884c73abad6de1c3b4a463af766",
+"from": "01d4e6c8b155ab05bbd23fdde02a7472ad3228d4"
+},
+"assets/den_items/animated/golden_pothos/016.png": {
+"done": "7a38bf83e218ddd559470118d6cc11ab273f3a80",
+"from": "3f99428afcaa7f73783a7b156abf45d0bfc9147a"
+},
+"assets/den_items/animated/golden_pothos/017.png": {
+"done": "4ad71da5173ad0cc7c37b4a2a5b0254573f46577",
+"from": "972b927a5a094a2954e8d453fedc094a474d0b6e"
+},
+"assets/den_items/animated/golden_pothos/018.png": {
+"done": "a12f37ce8df2dd544f2a5e9fc3c7715015cc07bb",
+"from": "73e9796c3b1ed3c2659ab387d275e9379dec3688"
+},
+"assets/den_items/animated/golden_pothos/019.png": {
+"done": "368715d11d8084b8cdb8f371ba9af47d39b59867",
+"from": "b1eab14a7b55d8110715d7cc8cd1da2ac7adea3d"
+},
+"assets/den_items/animated/golden_pothos/020.png": {
+"done": "07d9864680d3958e317e93c7e92840ebbec9f0ba",
+"from": "166853557bc8087ee331a236757b7d67564888e9"
+},
+"assets/den_items/animated/golden_pothos/021.png": {
+"done": "868b56f3e5f5028e6b715de91b0d7632f99cb3db",
+"from": "e2348c8d8aed7e122de50b272135f8b35bdcc3f4"
+},
+"assets/den_items/animated/golden_pothos/022.png": {
+"done": "bd9de04bf7bc74491490d538b5504cf2f68c7fd3",
+"from": "1cd4736f561802b43f662d96f24169df5aa26219"
+},
+"assets/den_items/animated/golden_pothos/023.png": {
+"done": "64118ec354be3ceaff54403ff2ca9ebefc6aab5f",
+"from": "5c7067927d895d07a7ed0e4611bc05e47734c088"
+},
+"assets/den_items/animated/golden_pothos/024.png": {
+"done": "7fd5a909e45e3aeb44dcbac2e110d9b1cd85aafc",
+"from": "a4e22daf310a42359608cb4bd61e30ab251c0582"
+},
+"assets/den_items/animated/golden_pothos/025.png": {
+"done": "e9f7774833fbbd17ef4775306d5cb92d1330f3a9",
+"from": "d39cbd411dc24e8d2ab6c37b8aeaf9001274f2f2"
+},
+"assets/den_items/animated/golden_pothos/026.png": {
+"done": "71f7951cd75f71207711b04766945ae19b05c792",
+"from": "02638ba7da6756f05034b7d0173d28e4539eea80"
+},
+"assets/den_items/animated/golden_pothos/027.png": {
+"done": "e6621bcef499a18e4d6f01f54ce799d259e0eb4e",
+"from": "829c5bc3757f9149c52c4768333bdf566c895dd9"
+},
+"assets/den_items/animated/golden_pothos/028.png": {
+"done": "65a4949789ba05d061222eb1eeca4005c10537ee",
+"from": "a151a0ec924cdb3249c693659bf35c0865e08bb4"
+},
+"assets/den_items/animated/golden_pothos/029.png": {
+"done": "2c6e0583d14593453552c5bb8f6771d3a40489b4",
+"from": "0d1776341b7dcc6b1a164bdd345dad12b00fe5d9"
+},
+"assets/den_items/animated/golden_pothos/030.png": {
+"done": "32384c3afcd35af1eb270403605268f693c293c0",
+"from": "94b788c4d5d851ef06c4acd97d7b03de0b584ccc"
+},
+"assets/den_items/animated/golden_pothos/031.png": {
+"done": "2c6e0583d14593453552c5bb8f6771d3a40489b4",
+"from": "0d1776341b7dcc6b1a164bdd345dad12b00fe5d9"
+},
+"assets/den_items/animated/golden_pothos/032.png": {
+"done": "65a4949789ba05d061222eb1eeca4005c10537ee",
+"from": "a151a0ec924cdb3249c693659bf35c0865e08bb4"
+},
+"assets/den_items/animated/golden_pothos/033.png": {
+"done": "e6621bcef499a18e4d6f01f54ce799d259e0eb4e",
+"from": "829c5bc3757f9149c52c4768333bdf566c895dd9"
+},
+"assets/den_items/animated/golden_pothos/034.png": {
+"done": "71f7951cd75f71207711b04766945ae19b05c792",
+"from": "02638ba7da6756f05034b7d0173d28e4539eea80"
+},
+"assets/den_items/animated/golden_pothos/035.png": {
+"done": "e9f7774833fbbd17ef4775306d5cb92d1330f3a9",
+"from": "d39cbd411dc24e8d2ab6c37b8aeaf9001274f2f2"
+},
+"assets/den_items/animated/golden_pothos/036.png": {
+"done": "7fd5a909e45e3aeb44dcbac2e110d9b1cd85aafc",
+"from": "a4e22daf310a42359608cb4bd61e30ab251c0582"
+},
+"assets/den_items/animated/golden_pothos/037.png": {
+"done": "64118ec354be3ceaff54403ff2ca9ebefc6aab5f",
+"from": "5c7067927d895d07a7ed0e4611bc05e47734c088"
+},
+"assets/den_items/animated/golden_pothos/038.png": {
+"done": "bd9de04bf7bc74491490d538b5504cf2f68c7fd3",
+"from": "1cd4736f561802b43f662d96f24169df5aa26219"
+},
+"assets/den_items/animated/golden_pothos/039.png": {
+"done": "868b56f3e5f5028e6b715de91b0d7632f99cb3db",
+"from": "e2348c8d8aed7e122de50b272135f8b35bdcc3f4"
+},
+"assets/den_items/animated/golden_pothos/040.png": {
+"done": "07d9864680d3958e317e93c7e92840ebbec9f0ba",
+"from": "166853557bc8087ee331a236757b7d67564888e9"
+},
+"assets/den_items/animated/golden_pothos/041.png": {
+"done": "368715d11d8084b8cdb8f371ba9af47d39b59867",
+"from": "b1eab14a7b55d8110715d7cc8cd1da2ac7adea3d"
+},
+"assets/den_items/animated/golden_pothos/042.png": {
+"done": "a12f37ce8df2dd544f2a5e9fc3c7715015cc07bb",
+"from": "73e9796c3b1ed3c2659ab387d275e9379dec3688"
+},
+"assets/den_items/animated/golden_pothos/043.png": {
+"done": "4ad71da5173ad0cc7c37b4a2a5b0254573f46577",
+"from": "972b927a5a094a2954e8d453fedc094a474d0b6e"
+},
+"assets/den_items/animated/golden_pothos/044.png": {
+"done": "7a38bf83e218ddd559470118d6cc11ab273f3a80",
+"from": "3f99428afcaa7f73783a7b156abf45d0bfc9147a"
+},
+"assets/den_items/animated/golden_pothos/045.png": {
+"done": "d15a975bf944a884c73abad6de1c3b4a463af766",
+"from": "01d4e6c8b155ab05bbd23fdde02a7472ad3228d4"
+},
+"assets/den_items/animated/golden_pothos/046.png": {
+"done": "1807b5aa2958340756ec1519ce16ea54a2940ec2",
+"from": "9d0c28ac568a8583e3defb514685d74196177744"
+},
+"assets/den_items/animated/golden_pothos/047.png": {
+"done": "f99e7729ad151b4f646798d12df4753c01886779",
+"from": "587fe63a897151f86b6f003a61a702d81f2b4709"
+},
+"assets/den_items/animated/golden_pothos/048.png": {
+"done": "6ad39dbc97bff50c6051b8625a8c46bd0f56bc2f",
+"from": "70d1f58ad6d0fd121080211e8086baf6de5ede41"
+},
+"assets/den_items/animated/golden_pothos/049.png": {
+"done": "c099e93cf31d08baf01ac632806380db25db2e52",
+"from": "ae6c8b55fee2f46cb87fa45fb0649e8f722d2883"
+},
+"assets/den_items/animated/golden_pothos/050.png": {
+"done": "ee3d42995dd866bf6e1a9ca638b743ef38105a42",
+"from": "6d31c7f121e02d2b188af79398578a8b4777e473"
+},
+"assets/den_items/animated/golden_pothos/051.png": {
+"done": "4070aeae506b8d93d58dc2f6cc4edb8f13a40f3d",
+"from": "3df59a191f6617cc105a81309b09fdb4f25ed9da"
+},
+"assets/den_items/animated/golden_pothos/052.png": {
+"done": "30a9f144c2217ad76c290459c2866c39a73028ef",
+"from": "0cf82bc883945950a24d159c4826aeaef2585485"
+},
+"assets/den_items/animated/golden_pothos/053.png": {
+"done": "00550ff74ab40d2171a20af0950dc969f4c04f50",
+"from": "b170c908abaf7e1a0a1ddc8b4822e4c6af05562b"
+},
+"assets/den_items/animated/golden_pothos/054.png": {
+"done": "eac2457f4a4e9197699dc7922a6a7835cdb9ccb6",
+"from": "d8cb37d444642ba7185975c489a9cc1b15a94962"
+},
+"assets/den_items/animated/golden_pothos/055.png": {
+"done": "e10b41958d74af4e76c252e6d48078c6ebb7fc58",
+"from": "b1fbdb93d024c419b976f51bd62f62e5522675ec"
+},
+"assets/den_items/animated/golden_pothos/056.png": {
+"done": "9da1435be0f5eecb3f76febda7b24aa2731162be",
+"from": "55a7448b37fda0d326e703b0ae099e186fb139f8"
+},
+"assets/den_items/animated/golden_pothos/057.png": {
+"done": "12abb2d3700692628199ae98011e1c58a97242da",
+"from": "4ef6c0bbd1c91bf9a9776aa72580bbf2ef6ee4c8"
+},
+"assets/den_items/animated/golden_pothos/058.png": {
+"done": "5ba24a18e5315bc2644f2f1f9104acabdf816f8b",
+"from": "fd991c508aba5e9505427090169f0063099e8bb7"
+},
+"assets/den_items/animated/hanging_plant/001.png": {
+"done": "ae997f967b2039a87dd6719bf000aa3d01183e55",
+"from": "e5ee0e1e91985b960193467801ba340e51a0c791"
+},
+"assets/den_items/animated/hanging_plant/002.png": {
+"done": "461255d3aabc9e099421f8e51ec6de6bc51f2edb",
+"from": "d15bc59ba6bb044c04a8c46d3b76085ce0586a8f"
+},
+"assets/den_items/animated/hanging_plant/003.png": {
+"done": "62f43b572896d0193ad36d514d62ab06c0943f63",
+"from": "4156f89d1af8b00d9554afbaa56e107d396ce11c"
+},
+"assets/den_items/animated/hanging_plant/004.png": {
+"done": "b3ce5dfa2fcc94d5aef0c1536f9bdb68282a83e5",
+"from": "51fc04546a414c6bfe59a53646996958b3fc24db"
+},
+"assets/den_items/animated/hanging_plant/005.png": {
+"done": "7774aeda240ae4101ec616f840c758f74e5fecf3",
+"from": "639925c5426e86f88e7f568cc1b19b2082ed65a8"
+},
+"assets/den_items/animated/hanging_plant/006.png": {
+"done": "3e8acc9ff7a86cf7095242ef92323ef715634423",
+"from": "b4fa6e15387cc4547b896c682734812b7b2be084"
+},
+"assets/den_items/animated/hanging_plant/007.png": {
+"done": "b329c531ce4cf5bbccb627c4c371cec6ffd72856",
+"from": "c7c88472d62db94cdca5c224dff2b0bee571e8de"
+},
+"assets/den_items/animated/hanging_plant/008.png": {
+"done": "e6b61b84c70f30cc60e065a46d765fde8d98c942",
+"from": "947fcda4c8786090ac638f5203845f57c9e1200f"
+},
+"assets/den_items/animated/hanging_plant/009.png": {
+"done": "3eaa5fca6bc724eb460fc57ba5e4d6811ba67b91",
+"from": "048939381bead50852b9b254457e246e69297f55"
+},
+"assets/den_items/animated/hanging_plant/010.png": {
+"done": "46faff2bca3aa02e2846989e6c8a1025b311a44b",
+"from": "a9a9afc955891059f90cd1ddbf4379e27235a193"
+},
+"assets/den_items/animated/hanging_plant/011.png": {
+"done": "4742adcbede3e4bbc9472efa3b5312c62e206f4e",
+"from": "b7a035154382985b4ccbc54aa6596b66c411ea25"
+},
+"assets/den_items/animated/hanging_plant/012.png": {
+"done": "aaa080779fcfa4c65e0411f94f81b7747413139a",
+"from": "dc6a421373a1186983395b9421009a620888ec8f"
+},
+"assets/den_items/animated/hanging_plant/013.png": {
+"done": "f3ff53e5c3035a4fba6fb84d28a6d56e5eccac20",
+"from": "039cf151f5e4fc8500e950f0e031c671a5a2a08d"
+},
+"assets/den_items/animated/hanging_plant/014.png": {
+"done": "3baf680820e56b79256b7efe43cfe235b150ccb0",
+"from": "3c9a5e12cf5e8db19a4f8aae8a12442fd2bb3cab"
+},
+"assets/den_items/animated/hanging_plant/015.png": {
+"done": "85484127823ac2fd5908a3b399b8e0112873a118",
+"from": "8765ff342dca738581d2882fe11e9b6eba7fab41"
+},
+"assets/den_items/animated/hanging_plant/016.png": {
+"done": "6b7a225753578e55231585f932f21d07c17778e4",
+"from": "9af18cba55d4a220e5861850092560beaed6fec2"
+},
+"assets/den_items/animated/hanging_plant/017.png": {
+"done": "e6f3ca92757b16558b3c40a177d65b39ce98ff68",
+"from": "fa136e35e8b7eaa8c94e00c2b6e7e9dbcf89ae21"
+},
+"assets/den_items/animated/hanging_plant/018.png": {
+"done": "09063233f7edff7049f1b699da75c868f9eb1450",
+"from": "8279e912b9b9bfbcaa3022c2ba3d9c1af57d1561"
+},
+"assets/den_items/animated/hanging_plant/019.png": {
+"done": "65db4723433d6f1ee338f84e59bf3f784a7e93f6",
+"from": "d1c582b6958e7a044abc379423d26d833751d4d7"
+},
+"assets/den_items/animated/hanging_plant/020.png": {
+"done": "213ca93b6ac70e79a2a3b416c88b2a224923232f",
+"from": "6037f3e9bb38ba4232374ea6a92880bf38882c7b"
+},
+"assets/den_items/animated/hanging_plant/021.png": {
+"done": "d71c52dc29ee4307d5704e6240beffa0c373573c",
+"from": "2c60790d66adf086b7aa3ea5525bf2ee79a44b85"
+},
+"assets/den_items/animated/hanging_plant/022.png": {
+"done": "8030018b3d225c7c08a203b8d4b2d5a1079665a1",
+"from": "256f75a63804d3bc1e718616ffa78c26cf253a14"
+},
+"assets/den_items/animated/hanging_plant/023.png": {
+"done": "28a0730feb86d053bc6ab4444962448bee3e5482",
+"from": "26d61202a3ab30eb072fe9c64540efbb126d2e1a"
+},
+"assets/den_items/animated/hanging_plant/024.png": {
+"done": "485a19ee0412c5ce369e0e2e1540a0cfc252197b",
+"from": "3f78bd31efd428b51ed2cb394057a8c71251ad3a"
+},
+"assets/den_items/animated/hanging_plant/025.png": {
+"done": "ec3e8f3dc8fb0d5ca9f7fb0f1805bce628978af1",
+"from": "4fab8ef01dfb0f4f93ee3355c415d6bb30104fb5"
+},
+"assets/den_items/animated/hanging_plant/026.png": {
+"done": "c07380a9aed60598e3fd51d6cbec9b16b05962d3",
+"from": "1dc5cd19c5ed270c352cd67a65d1a4def359500f"
+},
+"assets/den_items/animated/hanging_plant/027.png": {
+"done": "636a0e1dd5bbf691b95deda07c44608433f6805f",
+"from": "0ae1138b531e799c834a63633d8d449e75da04db"
+},
+"assets/den_items/animated/hanging_plant/028.png": {
+"done": "e5ee7dedece88869b86d0ec686f179e8a654d7f5",
+"from": "e811f410f3a4b7c4fe98b02b13f56be73f6dc5bf"
+},
+"assets/den_items/animated/lava_lamp/001.png": {
+"done": "a7585fae85193a05da0bcf88543e0aa9d44b4b69",
+"from": "65fd35f121f237f2ba89b7bcdb5568a678fbe906"
+},
+"assets/den_items/animated/lava_lamp/002.png": {
+"done": "6dde293c8c9916049cd7997597ba34edeb686095",
+"from": "ccc843d2e45ac8f1e0fc467993c4e52cd5e2d8fb"
+},
+"assets/den_items/animated/lava_lamp/003.png": {
+"done": "decfe42367a54718e99918f993f9410a17b907c7",
+"from": "6ba57193560913c93acc71578ec4914d7204bb5f"
+},
+"assets/den_items/animated/lava_lamp/004.png": {
+"done": "2cab06dd18b87a1c7cad1b941d63f386edf36f7d",
+"from": "3159180a1abe37e142b48f5286b43f33c2543152"
+},
+"assets/den_items/animated/lava_lamp/005.png": {
+"done": "95845fe641c7a0e2bfa55cd15a7f83d2df7a9f4a",
+"from": "cd1612130ec091f297bcd9619067928280b066b5"
+},
+"assets/den_items/animated/lava_lamp/006.png": {
+"done": "66f4ad127ad48933b551ff88eaf1bd014b548770",
+"from": "c1fea31bbc239d41659de00b76407d8133c8ae2c"
+},
+"assets/den_items/animated/lava_lamp/007.png": {
+"done": "ee6c917711e238870a503f401c0b512476c0dfcd",
+"from": "f042bd99bc0b8311cac3a445aa34ca0b6e48b97c"
+},
+"assets/den_items/animated/lava_lamp/008.png": {
+"done": "bb0df8d422aac45e2458424c6d0b7aa247d3c470",
+"from": "8946865ac91233fdfbe5e9f807ad6b8adcecf6f7"
+},
+"assets/den_items/animated/lava_lamp/009.png": {
+"done": "ba014f9800a5614759a9cc13d93fc31191d80fb1",
+"from": "abea93700ebb9022196c5bb16b02f29ae7eaeae8"
+},
+"assets/den_items/animated/lava_lamp/010.png": {
+"done": "1be2e9789f3616b98255ced19f5f39aa18f2ef91",
+"from": "7500ed025d48276c70664cf8337d5e415bb3e5e1"
+},
+"assets/den_items/animated/lava_lamp/011.png": {
+"done": "3efb699f93f3d84e54c5a6f3101746daa3417fee",
+"from": "242ab4d7b4d62c340d91e7a4b38002b4242b61a4"
+},
+"assets/den_items/animated/lava_lamp/012.png": {
+"done": "b50dc2df4b5dd8d6436fc003ef3e17362e479159",
+"from": "d8e44fb88eaf5de93b7f0629beb152d801bcaf75"
+},
+"assets/den_items/animated/lava_lamp/013.png": {
+"done": "526dc90cfe67111b4fe4eddee994e4543d034177",
+"from": "b7fd3e90f62047ff595968182c0b63999c6bb63b"
+},
+"assets/den_items/animated/lava_lamp/014.png": {
+"done": "7b2a7ad57416e46502c0ff6ba1af2e58bff1e9c1",
+"from": "490cdedfe64938e41423711df946cbc98a345417"
+},
+"assets/den_items/animated/lava_lamp/015.png": {
+"done": "92bcb2b1275c3e6f543706e1ae5415b46ff0aee7",
+"from": "e10be8e26b49c1385e5ad9ccbf204f934c5d7fcf"
+},
+"assets/den_items/animated/lava_lamp/016.png": {
+"done": "35401398855e6abb036262b8ac0efaccb75165c9",
+"from": "384994b63bdf5cee6878068bf6c7460ac9eaa61f"
+},
+"assets/den_items/animated/lava_lamp/017.png": {
+"done": "4b0ce50e360c1fea86442473d397cc6cc51c0d2c",
+"from": "e39bb498cf6232bba875245338ee04b6aac8f917"
+},
+"assets/den_items/blanket.png": {
+"done": "52b6e74940106b117483330b4d5d330a1f2a9dc2",
+"from": "d0a15d6b650e5268af4da20f258f483b8c23d9d8"
+},
+"assets/den_items/bookshelf.png": {
+"done": "db96df61065eb588575693bb36fba349a45b1210",
+"from": "674b29130f07dea9e5ac9de51f795f8e96157f29"
+},
+"assets/den_items/clock.png": {
+"done": "d2701d681f8b39b2bccb1e28cb2de1b8751632f7",
+"from": "63423b7b274ffe89e0e5852c1d9195ae9f383089"
+},
+"assets/den_items/fern.png": {
+"done": "eeeda915471faa21b5789b1d4f3d1cc2339e72b8",
+"from": "b4690226e4d1d3d01680314f4e6f6825dbb7b1af"
+},
+"assets/den_items/fixtures/lamp_front_2x.png": {
+"done": "e040717306d6b2ea37144dec1538c74d20ed01d6",
+"from": "3c02c9d304b75306371ed8ac3493c5ff10a99ef2"
+},
+"assets/den_items/fixtures/lamp_side_2x.png": {
+"done": "d2733c9a9ee9193547d4df1ba6a11b61fcf79dbe",
+"from": "2aa1390093645a40eba5f4925ff26ab687ff4478"
+},
+"assets/den_items/fixtures/shelf_2x.png": {
+"done": "dd01a543e1dec27987d9c0a454fd469548474353",
+"from": "5240926626cc5c61cd09408120a535ea9c6fdb81"
+},
+"assets/den_items/fixtures/shelf_side_2x.png": {
+"done": "6a636101875d88ad1815b046572bc0263d458176",
+"from": "e5a617851f2278b850b40544e4058e6491bc35f6"
+},
+"assets/den_items/fixtures/window_front_2x.png": {
+"done": "f0ab5c21880f49dbaeadfec177c0cdc955c2f966",
+"from": "244ba5b6a5ae36e4f3cfbeb4b4b182950c6d6b5b"
+},
+"assets/den_items/fixtures/window_front_glass_2x.png": {
+"done": "fc5da5fa156d229b99f740369dd66f054a88eab3",
+"from": "03f1d888d9cc96fa700cf52fed8f75d34677a777"
+},
+"assets/den_items/fixtures/window_side_2x.png": {
+"done": "1efc1f6bb355d45023234078563e2ed6b06514fe",
+"from": "7bf645292f787493de72ae90ed083f0ca8b654dd"
+},
+"assets/den_items/fixtures/window_side_glass_2x.png": {
+"done": "735ce9723e3472d4e86152fb4e430a99d28f9ff2",
+"from": "22a7a51664970a5cbfdb893005cb394d77148e21"
+},
+"assets/den_items/fixtures/window_side_icon_2x.png": {
+"done": "c0a2fc4d7318cb972a2c783f9cefb73e4665023b",
+"from": "f9d7a32a593df98e37e31b4bbb4d799c8e607d34"
+},
+"assets/den_items/lamp.png": {
+"done": "c72f556f6e88c0ce84fc141b8989c0e03f35a80d",
+"from": "31ec580eab69438d05087d01f9bd15887572361e"
+},
+"assets/den_items/mug.png": {
+"done": "357f6f5c1ddb3548001fca8a0f405434fcdcc7a8",
+"from": "63fbc6d390b17d0e437b06c3ffc2ffa264a895d7"
+},
+"assets/den_items/painting.png": {
+"done": "d6e1cd5195eb8ea5f0fc5a7595207a80ab7dbfb0",
+"from": "df0f690b9cdd4d49b77a2bae95e48b3d8cf1d8ce"
+},
+"assets/den_items/pillow.png": {
+"done": "efca4b28fc4d68ed1f645fa61099867578eeab8a",
+"from": "d9d5f1147168e5915a8535da3c08a23c3b8c3a96"
+},
+"assets/den_items/plant.png": {
+"done": "c513c778ea93b3a044432d5393e4d77c36cdf1e4",
+"from": "adc5b8576d32501de039a51b171920847d7064f4"
+},
+"assets/den_items/plants_older/aloe/00.png": {
+"done": "84b70ea470f27b6703b1bea3373a8df6279ee7e7",
+"from": "5a100d14e12e70f68b85c1bc4c1d18c0ce5f29c3"
+},
+"assets/den_items/plants_older/aloe/01.png": {
+"done": "813ccf0f192045c467824a1cc4032daad605b597",
+"from": "7b24a94c25a0254ba85d0152dee5ce34000e5842"
+},
+"assets/den_items/plants_older/aloe/02.png": {
+"done": "fbf07634748c4664ef98de0ba0fd66acfa88158d",
+"from": "eb9632c7900d665a7db80380035960718fee7957"
+},
+"assets/den_items/plants_older/aloe/03.png": {
+"done": "7dbe80d66daab692ac8adaf892310f9bf8111a61",
+"from": "a6c364b78684af7cbf5251c88658261db45f5e54"
+},
+"assets/den_items/plants_older/aloe/04.png": {
+"done": "ebe356a33b0eef676c7f24d7c45208f2b0c38d27",
+"from": "3c8860515d37a249f61f2b4d0ecfef1cb6c49e1e"
+},
+"assets/den_items/plants_older/aloe/05.png": {
+"done": "1de154c2a9ca1fe06640b4ebf167c9cf5929f7a2",
+"from": "fd5750d684c44d09aa5bd4fb0250061ea5a0563f"
+},
+"assets/den_items/plants_older/aloe/06.png": {
+"done": "2e764ffe41b9acbdb6e76d27a195dccdec104478",
+"from": "af920fa28c95b1eccb2790eda618fd6c91b4eb18"
+},
+"assets/den_items/plants_older/aloe/07.png": {
+"done": "35107c7710054cb28fb3216850976b781a1983b3",
+"from": "fc51cfca6acfc77ae1ea9529bd2670df09391583"
+},
+"assets/den_items/plants_older/aloe/icon.png": {
+"done": "fef983956603d94a7736f139b467ba3a94213bf9",
+"from": "dd0bbc3d814fc4074bac16586336f19409540a21"
+},
+"assets/den_items/plants_older/plant_06/00.png": {
+"done": "f81c587270c9f2589db58c181c68342d82396431",
+"from": "11ed6f1b5f50507c240a2f05a4101e152964c2e7"
+},
+"assets/den_items/plants_older/plant_06/01.png": {
+"done": "cf40b9c6b174a76bfa3ef1bb60301d2c4156c060",
+"from": "49cd8f28d5ed44b79cafc6b15e27094c23f25ded"
+},
+"assets/den_items/plants_older/plant_06/02.png": {
+"done": "1b1f56cffafbc7e3865b6d6d7e1af8e14d9ee806",
+"from": "5b8b6af707a91d6562e33e51ae693b88c9636717"
+},
+"assets/den_items/plants_older/plant_06/03.png": {
+"done": "1ba3bd1ced81e35c984397ba66ccc7a3a80d2cdc",
+"from": "3738c6f6c67e5474b18e7091ab813e2e218d7780"
+},
+"assets/den_items/plants_older/plant_06/04.png": {
+"done": "59c729b1aa43c3df25efe8c2f9cc6fcd1981f117",
+"from": "ab97e6a7a074b8d1ae2028594a1f9974fda38776"
+},
+"assets/den_items/plants_older/plant_06/05.png": {
+"done": "d8f3fc50cd67a7e0b35d5cb5a767913c0163b63a",
+"from": "473f7b40d106a5d97e2d7001c3ffc7780faa92a7"
+},
+"assets/den_items/plants_older/plant_06/06.png": {
+"done": "c04f7e4853184077807460abf437e37906c9b535",
+"from": "24cdee5dfae0b3bc8e6b151169775e0fef41f2f2"
+},
+"assets/den_items/plants_older/plant_06/07.png": {
+"done": "c3ebdf33c160a532ed228019a09556d84d2d18f4",
+"from": "903fc53b133d0477b87f901db35dc1dc1f2d8d0b"
+},
+"assets/den_items/plants_older/plant_06/08.png": {
+"done": "7100740e81a1a4e74142eb7d62689368234e7ca4",
+"from": "80dfac40064cdb7e8965e5fc76a888ac01bc887e"
+},
+"assets/den_items/plants_older/plant_06/09.png": {
+"done": "21b29ceda2f7668e600314d51e38a0dcd414d812",
+"from": "c716823bde367c1a1b484047f7d58ddff2047edd"
+},
+"assets/den_items/plants_older/plant_06/10.png": {
+"done": "425cbfa81ffa4f02f562d20797ce46e372ae3b7a",
+"from": "64aff1285f2e1d427bed840d90721ce9a41ad4d0"
+},
+"assets/den_items/plants_older/plant_06/11.png": {
+"done": "7fe6a041c2ba84832bffe76030b3aceac45d1571",
+"from": "b72321999d7e36f2dfebef3ad03ed96b9cf86c63"
+},
+"assets/den_items/plants_older/plant_06/icon.png": {
+"done": "f4d18c4ea15e30e133b2f342e46b8c7b89c54fbe",
+"from": "8434fab79dfeb841ba078f13368d0dfb3fc6a96c"
+},
+"assets/den_items/plants_older/snake_plant/00.png": {
+"done": "c4ddade117dca71133b95369c1f3a0b21549bfdb",
+"from": "bc6e046f2833220d4f8c7c2ef823f235f2484e54"
+},
+"assets/den_items/plants_older/snake_plant/01.png": {
+"done": "c0131127de63abfddc6dc9c643b29a9303bf6ff2",
+"from": "7b74c6f03d263d8577fc5cfd9d7ba2c840875a15"
+},
+"assets/den_items/plants_older/snake_plant/02.png": {
+"done": "b35b52f1b5dab3d5ba65ae4abaa8d794486cd6fd",
+"from": "7ff9cb532b8b1e1add9117c84c1f8ae0a3b8d09d"
+},
+"assets/den_items/plants_older/snake_plant/03.png": {
+"done": "e2a88a2ae56bf256182e70c2fa3812286da43aa2",
+"from": "a2127ea73e3e12ee1c4f0a51cdc93f95c4085d9a"
+},
+"assets/den_items/plants_older/snake_plant/04.png": {
+"done": "22779a803b0d5a2121d878c395659d49d673ec3b",
+"from": "6c63588b5a65ddb177b2e514fe4c0199ce48fd6f"
+},
+"assets/den_items/plants_older/snake_plant/05.png": {
+"done": "289e647a0888b15b2ef5a1de259ccbca6f600121",
+"from": "24ae52a8069595688a75d219651e343fc1a942a5"
+},
+"assets/den_items/plants_older/snake_plant/06.png": {
+"done": "2dae726c3b69f22e1513c021ffec7105177b1d52",
+"from": "67a5efd82ec28832601fe2f4e6a88260409b925d"
+},
+"assets/den_items/plants_older/snake_plant/icon.png": {
+"done": "906899a714a8f141b0c767e118a5972acf32035e",
+"from": "0e3d875d809f755a1992fcc47e38053fbe74309f"
+},
+"assets/den_items/rug.png": {
+"done": "166c2cedddd9fbe8a2bd5a2005ed184e6839e3f1",
+"from": "4b9fca020906994ec8732cb585e0967e8041f764"
+},
+"assets/den_items/static/couches/coffin_couch.png": {
+"done": "b6d9baf1f94dd9d2e345709d2d45f7f090c7dfcf",
+"from": "47c86b613196d2b2b6c0bea7cf271a4e02ab0e81"
+},
+"assets/den_items/static/couches/granny_couch.png": {
+"done": "cf2098a52a34779b1361d588d436bbbcba0d56a9",
+"from": "2f5731dab74cb105f1facb12ed49155aab79c09a"
+},
+"assets/den_items/static/couches/gray_material_couch.png": {
+"done": "7f01bcdf2e3f695ca0a4469ec9d4e90d4c31a308",
+"from": "1290d739f128e43aa2cac1e3fea7eb980ba38f7f"
+},
+"assets/den_items/static/couches/gray_modern_couch.png": {
+"done": "d94e6b7517b567e37aa302e033f1295b00369406",
+"from": "5b7abf9066044cbffae93f343606e60f7c888314"
+},
+"assets/den_items/static/couches/green_spirit_couch.png": {
+"done": "e10aae548eece30a60286b8519ff83dd31897f75",
+"from": "f5f813305c6384be0f7edbf2a4d00b33f60b7c6c"
+},
+"assets/den_items/static/drop_2026_12_27/acorn_pendant.png": {
+"done": "bdc78057d8b13c4206f498f55cb57da000d11dfe",
+"from": "ecd4c97a7067b19a3a6c190e03e86200cc45177f"
+},
+"assets/den_items/static/drop_2026_12_27/acorn_quilt_hanging.png": {
+"done": "df8fd76c40f093e4edd55c9d5d6346233fffae2b",
+"from": "fee569a99e0304eed00844a652e076e43bb6c006"
+},
+"assets/den_items/static/drop_2026_12_27/acorn_table_lamp.png": {
+"done": "153d06185a4c608c16634a0c452ddbdc0968aedc",
+"from": "a47be58e08daf9a2814c6e171b8b6ecc8cae23ee"
+},
+"assets/den_items/static/drop_2026_12_27/acorn_wall_lamp.png": {
+"done": "05668e595f16256e3497ff8288ea91441bd6e80d",
+"from": "944693ee45e3dbca2ca6a9da744534ebb9d10c28"
+},
+"assets/den_items/static/drop_2026_12_27/acorn_wall_lamp_edge.png": {
+"done": "a3f06a2c6732770b6e47f46e9368dd4d66a82857",
+"from": "86f9e01a8ca1abe2db8531669651071556aa1838"
+},
+"assets/den_items/static/drop_2026_12_27/architect_desk_lamp.png": {
+"done": "a1602a982b32ee1333aa78691b9ac236328a9a0f",
+"from": "37e531805e7d374621f0b953c9c46a704fcf843a"
+},
+"assets/den_items/static/drop_2026_12_27/armillary_sphere.png": {
+"done": "b881d58e779a8fa9f4defdf47fe1bbb696256d63",
+"from": "ee5e83f69f7a87edcc42284ee674465230c0d8d8"
+},
+"assets/den_items/static/drop_2026_12_27/atomic_shelf.png": {
+"done": "661b0aa6253118f207d3c4ae58969003d22088ef",
+"from": "5c19f27651578fb7dad9f11a6c15ea7f877f3fca"
+},
+"assets/den_items/static/drop_2026_12_27/autumn_cushions.png": {
+"done": "ae56247e25ccfda1523d4aa7c96f699f07c86b26",
+"from": "8c24fce13539fce21abf4a8a5ffc6dccb48449b3"
+},
+"assets/den_items/static/drop_2026_12_27/banker_pendant.png": {
+"done": "e3a8e5dbf126ec1bb90aeeaa5e08c83d459d6d6e",
+"from": "3f4d0fb2dea61dfcdb1bdc41a56cf498a0db77ec"
+},
+"assets/den_items/static/drop_2026_12_27/banker_wall_lamp.png": {
+"done": "f08257886c5c9a2f6b9a9ed114c13ef26eb98bf9",
+"from": "ee7808ed6ab735fdd89685c8724a18e4c635d425"
+},
+"assets/den_items/static/drop_2026_12_27/banker_wall_lamp_edge.png": {
+"done": "e22d898118bb6c36b07af6ffb7358243b4eca218",
+"from": "936e03ba90a185f25f14383fc31395a16e7ddfbe"
+},
+"assets/den_items/static/drop_2026_12_27/basket_fern.png": {
+"done": "3473e40a15e434bd7f7f244dd2818c9bee6ab302",
+"from": "debe620b39f46ac6a0736b1e8ae95f70b2a1c36e"
+},
+"assets/den_items/static/drop_2026_12_27/basket_fern_edge.png": {
+"done": "8240709ad8cea857ccccccd18cc93953532323c1",
+"from": "1153e11357a33a099dbcd3aa5927270f7f07f7ef"
+},
+"assets/den_items/static/drop_2026_12_27/bat_orchid.png": {
+"done": "7c6515e8555862cac8f4acc60fa9263c3eb30384",
+"from": "e002cb719fe8477ba1028431907532fcb2d383e3"
+},
+"assets/den_items/static/drop_2026_12_27/bell_tray.png": {
+"done": "dce0d51ad9059d162bd0eab1298d865e3f0b5a45",
+"from": "3607b209d587f4fef2d114ca45f96368aa2d2b0a"
+},
+"assets/den_items/static/drop_2026_12_27/black_rose_urn.png": {
+"done": "663dec9bdd833055a47d6ab9319559b543059b23",
+"from": "b28e95c75033aabeb6cba598ef7f6a18d4390aea"
+},
+"assets/den_items/static/drop_2026_12_27/black_wall_candle.png": {
+"done": "621a42cdeee7abe8cf1411338ed6db5b9c693083",
+"from": "0fb4bf40db76520a1aa8919dddbe4fc5708d52c9"
+},
+"assets/den_items/static/drop_2026_12_27/black_wall_candle_edge.png": {
+"done": "6e6dfa92faaabe8834c7ec598ae98c23393aacde",
+"from": "357f9502b09549d7f52b1029d02936eee33b16b0"
+},
+"assets/den_items/static/drop_2026_12_27/bleeding_heart_teacup.png": {
+"done": "68c39f84ccb75ea68ffe894ca09cc812e23d9698",
+"from": "cce78dfd9e1de6d7f1c9acabd8e6d14fb9ca332f"
+},
+"assets/den_items/static/drop_2026_12_27/board_game_box.png": {
+"done": "afea678c526876baa37d0f4cb4c18f155b56eb69",
+"from": "3d5ee1bb1e41f206939e3b1c1f857280f8e2c343"
+},
+"assets/den_items/static/drop_2026_12_27/bonsai_dome.png": {
+"done": "9461aaa9b0093602d618dc159e32eb8789f93f46",
+"from": "ea4c3cb6e21fa2fba9eeaf95c7b5afc7fa90bd26"
+},
+"assets/den_items/static/drop_2026_12_27/book_stack_cup.png": {
+"done": "466d4d4d9a6c89ccc84b63c50659ef75b440d50c",
+"from": "8e7b4c03399c08ff0351ad24b5b15f5eb0c9b684"
+},
+"assets/den_items/static/drop_2026_12_27/book_table.png": {
+"done": "2f81a924bd91f701ce774f8eef9a0d872f1dedb3",
+"from": "4e5a27a2324bef05882cf631345f8e12e657bb57"
+},
+"assets/den_items/static/drop_2026_12_27/brass_arch_shelf.png": {
+"done": "35394b40ee7ec2a48e9558ffa3a37eba21eac502",
+"from": "c17aed1bfde62aa03ab0450ac3986139684798bc"
+},
+"assets/den_items/static/drop_2026_12_27/brass_compass.png": {
+"done": "2cc40e10fc6033aaf0193b944bd3e9a1547bb3fa",
+"from": "942877909c76cdd1a5267ab0019b0eed4b319fb3"
+},
+"assets/den_items/static/drop_2026_12_27/brass_hourglass.png": {
+"done": "ced18a89186d9452cf6ae2545114f4d5345407bf",
+"from": "48e0597eca36e65f8d71ccf254ed70fcfc54aec0"
+},
+"assets/den_items/static/drop_2026_12_27/brass_side_table.png": {
+"done": "49506483b9c257997e158f6936aad21ead9fe7a0",
+"from": "c74fac6d9bf6c8a52007193154e6c768e8e0b95d"
+},
+"assets/den_items/static/drop_2026_12_27/brass_telescope.png": {
+"done": "fc956cd92d46fffd2fbbfcce9067d03c0cd83d5a",
+"from": "b5c28a5fc637f1d718ea1a942f967e3408d34fd3"
+},
+"assets/den_items/static/drop_2026_12_27/brass_wall_candle.png": {
+"done": "9d8db837c6174179d1e7ed7437618220afdd87e1",
+"from": "1a054554e88ddfe574eb77cf589274a225c59cbf"
+},
+"assets/den_items/static/drop_2026_12_27/brass_wall_candle_edge.png": {
+"done": "e8d6d548039464a78e17a9688217ab0cd702962b",
+"from": "e7dd857d8e04d7628e26f865845bbb7bca286f88"
+},
+"assets/den_items/static/drop_2026_12_27/bread_basket.png": {
+"done": "b485c86a8b60e0e027a057838369779673272799",
+"from": "2d5573037f2a6da6a889c7350ce658d5cf006c5c"
+},
+"assets/den_items/static/drop_2026_12_27/bronze_stag.png": {
+"done": "ec89e9252e1de27b8b62dec40f2fa4e21e290ebf",
+"from": "c05a6a15f9b0da1a2e1e8d3148c97fa9fe2ea726"
+},
+"assets/den_items/static/drop_2026_12_27/candelabra.png": {
+"done": "45e12035349faba8daf7761c58446f72f54ab76c",
+"from": "5081b2e6c8b6de25ffbca6c6d221e5bc3508371d"
+},
+"assets/den_items/static/drop_2026_12_27/candle_post_lantern.png": {
+"done": "9a86a005a3cc99200d6019e12dc832edda1e23d7",
+"from": "f1c00e337bb200d73b1008ca304f673c5a494148"
+},
+"assets/den_items/static/drop_2026_12_27/cane_coffee_table.png": {
+"done": "872d5fb35d27b59b5a9becab56c9b10a4d0e720a",
+"from": "719662eff9bcda7ece746353b65c840f27b91e35"
+},
+"assets/den_items/static/drop_2026_12_27/cane_nightstand.png": {
+"done": "f0730259f06dfc1ebdc77cafd9f8fb47371509a8",
+"from": "729df9a099b6be164d47a8f13a535c552c8cb3ac"
+},
+"assets/den_items/static/drop_2026_12_27/carved_coffee_table.png": {
+"done": "cf1e8015de547a2e89763a98b555afcc6e1e1786",
+"from": "a0b274895b20667b2dcaaab1cf1a51e4850f005a"
+},
+"assets/den_items/static/drop_2026_12_27/cat_match_holder.png": {
+"done": "1decffb0f8e5e8186aeb05cfc00af9c3d8f91372",
+"from": "0aa9c78b3e09d17dee0d9dd969d9dba74aaef914"
+},
+"assets/den_items/static/drop_2026_12_27/cauldron_fondue.png": {
+"done": "8bbba417980c85e0171320ed5e39d509b982af01",
+"from": "1c555aab0df8871f8585c3dbca9f0dbb8bada637"
+},
+"assets/den_items/static/drop_2026_12_27/celestial_coffee_table.png": {
+"done": "c65c986be832124afe1245796b96371bcb27ed59",
+"from": "b177b0b54bb9ac461d41c013d996988a9dc1ef13"
+},
+"assets/den_items/static/drop_2026_12_27/celestial_shelf.png": {
+"done": "0f5258c578d2396af7c072b1951976deda7c7dc7",
+"from": "bb5629fb5972c77bb9d589e1fa0ec5b7f9ae831c"
+},
+"assets/den_items/static/drop_2026_12_27/cheese_board.png": {
+"done": "b5cc915bde27121e46ed5273425383d58b304c7f",
+"from": "d139d39bb76c3046aaf73b572a91013058b14913"
+},
+"assets/den_items/static/drop_2026_12_27/cheese_fondue.png": {
+"done": "754edde27ecb5546294363db505e5e67698bad79",
+"from": "8bf0dfa5d87f7c69ccf6308c547252ddb194c9bf"
+},
+"assets/den_items/static/drop_2026_12_27/chocolate_fondue.png": {
+"done": "a2df139f6cc61286ed27f22b4742e174496e1e6d",
+"from": "58436f09e7780904e9a8336a7ab28f6313a086d3"
+},
+"assets/den_items/static/drop_2026_12_27/clay_knot.png": {
+"done": "e71e7da139865e6e493ea36438b7939b16e492d5",
+"from": "46639c4c34b707daa6d5261de54e210f07baa96b"
+},
+"assets/den_items/static/drop_2026_12_27/coffee_tray.png": {
+"done": "4c1f2f4231ba0c128132a05131b5f4a47d340559",
+"from": "d7c75946cc9f6f4c76d19b2959df47383c141457"
+},
+"assets/den_items/static/drop_2026_12_27/copper_fondue.png": {
+"done": "f984ebbf905d65d5a06a7deeb55ad02de3eb7cee",
+"from": "324796c589a8f5fc9835f7694610a0f00e4ebadc"
+},
+"assets/den_items/static/drop_2026_12_27/copper_kettle.png": {
+"done": "417f86a42a3cb61d994bc47e23f00c90361553ec",
+"from": "5e06b2b80e736698227b2c192a11bae446c97970"
+},
+"assets/den_items/static/drop_2026_12_27/corked_terrarium.png": {
+"done": "56bfb90a92425e4eda5468bb7bb464e1ccc2410c",
+"from": "6441cb1cf9a5cd0efc5bc6f1ec1082464fbd9b84"
+},
+"assets/den_items/static/drop_2026_12_27/cottage_dresser.png": {
+"done": "5d69a7bc94f417be4e88f33ce237ec2550353cff",
+"from": "3ee313f0a477c0ecc880c4e4cb71e1222e37e2a0"
+},
+"assets/den_items/static/drop_2026_12_27/cream_fondue.png": {
+"done": "8fcdafe3e596e9b285a83e888a6726fd2994c3ec",
+"from": "b7e7662b8cc00762546bcdb3ee83244cdd4b203c"
+},
+"assets/den_items/static/drop_2026_12_27/cream_record_player.png": {
+"done": "9c210e600c440a0fc2e96c7c1576837f4afc579b",
+"from": "e4822577b912c5598151fc48d31aed4620f01300"
+},
+"assets/den_items/static/drop_2026_12_27/crescent_pendant.png": {
+"done": "806165953fc651d5fcabf2f12cdc688a1c79b545",
+"from": "cf508a79e4041364cf8d72250ed54638acc73839"
+},
+"assets/den_items/static/drop_2026_12_27/crescent_shelf.png": {
+"done": "62a66b478bd121b157eb0e1ccc13749fdfc7c1fc",
+"from": "3c881a5ab771e9070af80ae8fb28aa192fde4a17"
+},
+"assets/den_items/static/drop_2026_12_27/crescent_table_lamp.png": {
+"done": "dce25813997762cd108d40efde78fdc1988b26d0",
+"from": "6702e193a23cd78ad8da539d8ab7f7912091b756"
+},
+"assets/den_items/static/drop_2026_12_27/crescent_wall_lamp.png": {
+"done": "96abbbb03b2afec1d1f6d0e1e4e23c8ace08aa94",
+"from": "84d7965fc675db450b34364b24fd57b130e4f8a7"
+},
+"assets/den_items/static/drop_2026_12_27/crescent_wall_lamp_edge.png": {
+"done": "ee47bdd69c5d741551adb7fbf23d7c30c2794d73",
+"from": "2a68eff9dce4c2fffd795dbf24e762a5efdecf18"
+},
+"assets/den_items/static/drop_2026_12_27/crystal_tray.png": {
+"done": "816e1e1d6cc79b8607c8e2bdc80ce951244cb29c",
+"from": "c208c4b926ac49a7dfc8baadab61814498b92225"
+},
+"assets/den_items/static/drop_2026_12_27/cube_shelf.png": {
+"done": "acb4b11efa4160cd66d10848c72d8b444bb3eed0",
+"from": "ef0d1e5c59c6d1b627ba78c48d7e9cbbd9339fab"
+},
+"assets/den_items/static/drop_2026_12_27/desk_globe.png": {
+"done": "877c7b64a9de0369c8203edd22967988b46a85ce",
+"from": "0df7c3ff63baeaac0f4e9a84fc93a8cd2d67325b"
+},
+"assets/den_items/static/drop_2026_12_27/dipped_mug.png": {
+"done": "bd0460fce5fc83d38178001e5419ba29daa28777",
+"from": "1556cb0edab7ad6fb9d90894e45d6d34c1d88da8"
+},
+"assets/den_items/static/drop_2026_12_27/dome_pendant.png": {
+"done": "9abaef5362e3861d887afd10d6b9b5c575457fa7",
+"from": "36827940c8553044df2e864eb36763153538e9cf"
+},
+"assets/den_items/static/drop_2026_12_27/dome_tray.png": {
+"done": "82f2752d05f60ef3ced1ea593ccb2a6e353660cf",
+"from": "e0e423b61e2137b728c3b31135a1de27fe72a75c"
+},
+"assets/den_items/static/drop_2026_12_27/dragonfly_floor_lamp.png": {
+"done": "574f4d7edcf65efb5b8671f8456a536950da9283",
+"from": "95efb3385054c280712871fcdc144d11f52672da"
+},
+"assets/den_items/static/drop_2026_12_27/dragonfly_wall_lamp.png": {
+"done": "b261c1c6cfb7d8a7e8d4b248434d3da3343dc86e",
+"from": "a78982c59d96d325b7cf5a8fbbc7ed245ae5cc5f"
+},
+"assets/den_items/static/drop_2026_12_27/dragonfly_wall_lamp_edge.png": {
+"done": "26bd0fb422c45c24d2ccd6190edfe6668b44fd2d",
+"from": "78ec8c2e13191216f68b71c584081ce81a721f4c"
+},
+"assets/den_items/static/drop_2026_12_27/drawer_coffee_table.png": {
+"done": "3e1a52dbb697584f3199bc9db33ea96d95222848",
+"from": "5ca05ff5877ad5ca66f9c2e2ab5acb40906b0ab0"
+},
+"assets/den_items/static/drop_2026_12_27/driftwood_coffee_table.png": {
+"done": "bb451d0b260cb0e68e6d33a7f34e921835a5a33a",
+"from": "2e10e7b4d6a7c4f1d903da9ed72c3af4e3b4b9d3"
+},
+"assets/den_items/static/drop_2026_12_27/drying_herbs.png": {
+"done": "5b620b907b23f6d1fcfa34f0495c42edc4a25955",
+"from": "25554362c3d757c6e8a147268565b844a077a9b5"
+},
+"assets/den_items/static/drop_2026_12_27/elephant_tray.png": {
+"done": "16e464ac614096f014d15d57dc0634373d2e679a",
+"from": "97aa5c01476638cfe83291fd536af29c03a26889"
+},
+"assets/den_items/static/drop_2026_12_27/enamel_mug.png": {
+"done": "a98cd716f0657038b7dfad76a2007498076aa8ed",
+"from": "3ec1a3a87aa06a1af07d9cc6a7249e4b813f439b"
+},
+"assets/den_items/static/drop_2026_12_27/eucalyptus_jug.png": {
+"done": "7b949441af4cf740a5abb80323142be8c6b098f0",
+"from": "b354a1d58e92db6cb9c6ccdf9e7e54bfd394fd98"
+},
+"assets/den_items/static/drop_2026_12_27/farmhouse_coffee_table.png": {
+"done": "84ec3a80481e5a9adc9a1a87d4f4ac6432e30394",
+"from": "28c42a1baee7db6cd389629e2f41d7b24da2ae25"
+},
+"assets/den_items/static/drop_2026_12_27/farmhouse_side_table.png": {
+"done": "ec06ee00c2bb76592501db29d1dde9e1b8bf7e14",
+"from": "241a24906bae1a0d22e8cc10cc0f7430041f3f08"
+},
+"assets/den_items/static/drop_2026_12_27/fish_bowl.png": {
+"done": "beb5f03db2c4267dd5aebfea1a1e5c9192851247",
+"from": "32ff083c262222a61202edce9536f42a415af14a"
+},
+"assets/den_items/static/drop_2026_12_27/floral_fondue.png": {
+"done": "18654e3619052f2aae94570679e0837b5cb98dc4",
+"from": "b073a98823663af7418cb9acea3eb4186248ed38"
+},
+"assets/den_items/static/drop_2026_12_27/fringed_floor_lamp.png": {
+"done": "d8392cf5bc1971a8f2314c488771997ac89e52f8",
+"from": "18a0e4fdc2dc3dbe57d086b48721c0a09df39794"
+},
+"assets/den_items/static/drop_2026_12_27/fringed_wall_lamp.png": {
+"done": "d79316ebbbd39b2e2ea1f5632d22ea16099350c4",
+"from": "d37a8601f76bcfd112bfa0499ac6eb775cad6e60"
+},
+"assets/den_items/static/drop_2026_12_27/fringed_wall_lamp_edge.png": {
+"done": "1de63f9b638aaaa651ca2817cf43b612c5ad72f0",
+"from": "13e5c33ec7df957815f5bddea3fff9ee8f2176ef"
+},
+"assets/den_items/static/drop_2026_12_27/gadget_board.png": {
+"done": "3254933ca4636a55d13c57c56f4393f22e94de15",
+"from": "032cd9c18350fb1f37884d2f6f84ea2b39006cb9"
+},
+"assets/den_items/static/drop_2026_12_27/game_controller.png": {
+"done": "683ce9b3be6485c0a506ec776f43892a1de7dddd",
+"from": "badf0efab43fc733760ba511e663ae6c6e4971d7"
+},
+"assets/den_items/static/drop_2026_12_27/garden_muse.png": {
+"done": "722b6350feef224b2930c1494463e7d792adc018",
+"from": "051c9abbc66d1cada8e1aa868a20eea0140b6e6b"
+},
+"assets/den_items/static/drop_2026_12_27/gargoyle_alocasia.png": {
+"done": "8b4a2f705f0c72b3a0f69a9e049d3606cb408ebf",
+"from": "872e662567eca246a27e3a595d803530548f01b2"
+},
+"assets/den_items/static/drop_2026_12_27/ginger_jar.png": {
+"done": "c4febf5771d40d6fb7d562a00a9f8c7e8795698e",
+"from": "c04ed310b487b56c86ccdc24438527c22b27d2e5"
+},
+"assets/den_items/static/drop_2026_12_27/ginger_jar_lamp.png": {
+"done": "9df7fafe9206baa8f45269a623c511b95036de11",
+"from": "9e93cd6a610b7e473a557576159da27648a34fd1"
+},
+"assets/den_items/static/drop_2026_12_27/ginger_jar_pendant.png": {
+"done": "5e63088886f084305593a0c62dae203266e7fcad",
+"from": "411f855af93f7e4126acf46be16c67c6cf249e60"
+},
+"assets/den_items/static/drop_2026_12_27/glass_bird_tray.png": {
+"done": "6d651e896070c48ee1cf6c3a002dfea5408d6826",
+"from": "af6a0e07cc152326601a71e8a6868c391c7e1922"
+},
+"assets/den_items/static/drop_2026_12_27/glass_oil_lamp.png": {
+"done": "05735e9d33387c30c8dab66c5f5f6e1d973d9ff6",
+"from": "f4715709fce0ab60e62c03e519c47b96a159cfae"
+},
+"assets/den_items/static/drop_2026_12_27/globe_cluster_pendant.png": {
+"done": "fa85823cbddbe6822ee66e4a8827a8a5890dced1",
+"from": "d1b7f2f2891b7e5ee13b6dfc4b57869d82b6657e"
+},
+"assets/den_items/static/drop_2026_12_27/globe_pendant.png": {
+"done": "ed7503cac48e993fa6582be60f594abe1dc3ed5f",
+"from": "70e41d1049239c750d656c130385da0cdb772696"
+},
+"assets/den_items/static/drop_2026_12_27/globe_table_lamp.png": {
+"done": "de89c6e881e3e7d6ea132e01b14c8a4846dd0281",
+"from": "62e9525bd23f2181aa5065e27d9881d5fb9a4d22"
+},
+"assets/den_items/static/drop_2026_12_27/globe_wall_lamp.png": {
+"done": "aac81d9ff92ecef95cb2263f3fa95ffc5a212e7b",
+"from": "e1b7184c4fa5652295d6ea3083a39722c28c9fd4"
+},
+"assets/den_items/static/drop_2026_12_27/globe_wall_lamp_edge.png": {
+"done": "c855cd548e27a5983a9b8530db4d288d4c3f41b8",
+"from": "eeff1c9904ca82e151e12eeb6068ded9e8defd65"
+},
+"assets/den_items/static/drop_2026_12_27/golden_cat.png": {
+"done": "a9be0044be5c493bf64eaea3b153e31402c56a28",
+"from": "5f8d3496e22bfb320d096787769a7d8a43e8647c"
+},
+"assets/den_items/static/drop_2026_12_27/gothic_bookcase.png": {
+"done": "5b125207da6151f6dbff74f1caa56f26eb3c416d",
+"from": "b653b6640849b346f9bdbc24e3dd0898fa657bf6"
+},
+"assets/den_items/static/drop_2026_12_27/gothic_cage_terrarium.png": {
+"done": "e91b09b7d4ef9b6da3f74b8fb6a0dc0cc1fc98a2",
+"from": "c6fe43cbad7fcbfbe4e2fdd65b63e19464f07471"
+},
+"assets/den_items/static/drop_2026_12_27/gothic_cage_terrarium_edge.png": {
+"done": "3df0284460fa0f9077e46d37804d8fc4a074c29f",
+"from": "41d06195a06a59a48e7c88de77769cd320fbe01b"
+},
+"assets/den_items/static/drop_2026_12_27/gothic_coffee_table.png": {
+"done": "ba9814ebadf14cff7e07f92a0f9aa60335237425",
+"from": "64eed8535c186ddee6cf749d1383adfca320be71"
+},
+"assets/den_items/static/drop_2026_12_27/gothic_pendant.png": {
+"done": "7e9b5bcd2e5d08454ac82e95bb4e10289c735d1d",
+"from": "c50db31164c10026129922ffdb5b64cb73b3af2e"
+},
+"assets/den_items/static/drop_2026_12_27/gothic_shelf.png": {
+"done": "a3f9f4b07538b33f403173e808349244b60f1b1a",
+"from": "277bd9257aa217ebb79ca1fe216e47acd9aedf60"
+},
+"assets/den_items/static/drop_2026_12_27/gothic_side_table.png": {
+"done": "d202a52174680432842f7644f76db0c5ccfb9a72",
+"from": "49119d848a2a3ad2b18f505c11e01ff4b2baa8fa"
+},
+"assets/den_items/static/drop_2026_12_27/gothic_wall_lantern.png": {
+"done": "4dc003b3a3f996daf739bed118d8c08047ad5d2f",
+"from": "5433a266f4b59b02a64ff11cd13edded1283c586"
+},
+"assets/den_items/static/drop_2026_12_27/gothic_wall_lantern_edge.png": {
+"done": "9bb1b6d44ac4ba05c17b214a3466d8ed617f5b7f",
+"from": "cce238837b2736ee7d9bc1b7de1bde76fae03450"
+},
+"assets/den_items/static/drop_2026_12_27/great_wave_scroll.png": {
+"done": "1130b127a27d5cc7ad4764b8ec968a55f19cb8b9",
+"from": "64426ebae2bf1c64d10b9457b4dd07355a7ce891"
+},
+"assets/den_items/static/drop_2026_12_27/green_latte.png": {
+"done": "39bef7d6cc11bc56191f72b8d0ee8c0d130747c4",
+"from": "f94b67135af4c20e3286560d810107c7d476ada4"
+},
+"assets/den_items/static/drop_2026_12_27/greenhouse_cabinet.png": {
+"done": "88a916668590eb416ed2eada2f6c738075b086b7",
+"from": "fbb52b0a0a8e69c0455be814bf2b4caadba2bd79"
+},
+"assets/den_items/static/drop_2026_12_27/handheld_console.png": {
+"done": "eb3ed14739fe10d8e204ca39413585fd16c0ed7e",
+"from": "60a1c43a303e9fcb1b8a97d5d0f72b3875aff863"
+},
+"assets/den_items/static/drop_2026_12_27/hanging_fuchsia.png": {
+"done": "c0c334faf8307ac6904be5ebac6f6f8aa0bb31f4",
+"from": "4442136067831c7d1168e094c1b5733ef462e751"
+},
+"assets/den_items/static/drop_2026_12_27/hanging_fuchsia_edge.png": {
+"done": "b254eed0edaae93b28cd5ab0f8baea3be450a47e",
+"from": "07d1c63d4a1b698a6bafa43ab3aab84596e1dbe2"
+},
+"assets/den_items/static/drop_2026_12_27/headphones.png": {
+"done": "a64e9de9b958457d17d0bc552e71c1af52373deb",
+"from": "f14f5b90363107c0e2d0dc0abb8f5334f817955f"
+},
+"assets/den_items/static/drop_2026_12_27/herb_box.png": {
+"done": "fecd0b0fc0997c8e2aedff02703aec3a4ecd2d5a",
+"from": "be08ef70e9b61b4688bdc146bac002391e12cfb4"
+},
+"assets/den_items/static/drop_2026_12_27/herb_box_edge.png": {
+"done": "2e9b4db89724f4930d64c11d6e06235cf74117de",
+"from": "c3670b6509680b72b759aedfff7d90d811b67787"
+},
+"assets/den_items/static/drop_2026_12_27/honeycomb_shelf.png": {
+"done": "feeac3fc4fd2ad78cec5854d8a402ac0675be347",
+"from": "9128528915d4465b5f90ff0f13aabe9da0d975a0"
+},
+"assets/den_items/static/drop_2026_12_27/incense_and_amethyst.png": {
+"done": "30983ca82984fe4ec25cc5ffc3aba9cffe3ed1dd",
+"from": "f8ab6c392449980daf433069b61c7d2e85e1d34b"
+},
+"assets/den_items/static/drop_2026_12_27/incense_bowl.png": {
+"done": "4520f6de9b47b1bbaa2506da1d5689eac428d2f1",
+"from": "684fd93ee5996bc2dbd492502c050a286fdaabe6"
+},
+"assets/den_items/static/drop_2026_12_27/industrial_bookcase.png": {
+"done": "9963ab5b08b1f48497c6cdced18bb2fa86f30c8e",
+"from": "efe9ff162d1b7efb5538ff6478cf066b1d7bb859"
+},
+"assets/den_items/static/drop_2026_12_27/industrial_coffee_table.png": {
+"done": "7de10381268fcf43e76a079ab89d713e7b4d2763",
+"from": "a1770d9c1af047b4f0efd4567e1ed54d631309ff"
+},
+"assets/den_items/static/drop_2026_12_27/ivy_swing_shelf.png": {
+"done": "0f4ea4eb663dd82d7c34327bfe0fe58a0c1b694b",
+"from": "8e13cf46610509d80f0c56dec1e5136e3b8062b4"
+},
+"assets/den_items/static/drop_2026_12_27/jar_of_lights.png": {
+"done": "1a9b11df2b15d082737fad8315cfdee348b30134",
+"from": "b2657b101281ab253fc1e248e2a057407ca83376"
+},
+"assets/den_items/static/drop_2026_12_27/jumper_mug.png": {
+"done": "6ad998b8854916f49362facb8b081d8ff71430af",
+"from": "4c3bda5a757047ce6f824e88a1140b5b5cb84c23"
+},
+"assets/den_items/static/drop_2026_12_27/kidney_coffee_table.png": {
+"done": "b478f0c4b6c45667a6915ba88a6855f4c713346e",
+"from": "03aad4a736cae23b9f60248557e784e53b80f58d"
+},
+"assets/den_items/static/drop_2026_12_27/knitting_basket.png": {
+"done": "08d9b51acd48076bbb2ede46202ab9195868050f",
+"from": "49de111a225a8f5b9ad85ad19576ab95544fad4b"
+},
+"assets/den_items/static/drop_2026_12_27/kokeshi_dolls.png": {
+"done": "fe43245cae38d867127f80e1fecdb0d256d391ad",
+"from": "a52965473fc2d7911e3dc890c35b98da0a9e0c02"
+},
+"assets/den_items/static/drop_2026_12_27/leaf_floor_lamp.png": {
+"done": "614d90a29146a14da74aec6d27193395744a2fc1",
+"from": "87920e944a8dffd9199d2c777a1a01cd632b2b1e"
+},
+"assets/den_items/static/drop_2026_12_27/leaf_pendant.png": {
+"done": "8718a1e49578aefce14fadf4fe2d99fe09e0619c",
+"from": "2cc1cf93d56e97077cfd66e88b22b05363533a6a"
+},
+"assets/den_items/static/drop_2026_12_27/leaf_wall_lamp.png": {
+"done": "dac816b96b4d3fa3424857b4254970870d486b1c",
+"from": "26fc3cf65922b14749d99b05caf3850c016c44c3"
+},
+"assets/den_items/static/drop_2026_12_27/leaf_wall_lamp_edge.png": {
+"done": "de20545ffac9beba6c590187f2ce211a62f08c9a",
+"from": "697909f55fc22bb083994bce10e2391f05a6df70"
+},
+"assets/den_items/static/drop_2026_12_27/leather_books.png": {
+"done": "ebf0c2dc0afe5be0b635b80cd6fd50fe5b2db560",
+"from": "4770890fbd14fe5e79fcdff8a3040aa7f3839514"
+},
+"assets/den_items/static/drop_2026_12_27/ledge_shelf.png": {
+"done": "52b41251c50980c6affba5713711a14c73bb3338",
+"from": "c5e8ffbcbafa673ed9150d688622a542582d7abb"
+},
+"assets/den_items/static/drop_2026_12_27/library_bookcase.png": {
+"done": "cf84d2d821bcd96f257312cbde795f4a7142e4c6",
+"from": "5731c53b0fb89d99f89eb95e06729ccb60f475af"
+},
+"assets/den_items/static/drop_2026_12_27/little_treasure_chest.png": {
+"done": "2814d7ec0e4f3d2e20224ad9e9d9b112013781cd",
+"from": "fa6e78bfad1a4ebb1f069c9d4ad9b0f19fafebdc"
+},
+"assets/den_items/static/drop_2026_12_27/log_coffee_table.png": {
+"done": "7d2acecd450a35a2634f77470d009ac23e87da23",
+"from": "d8b2e70be323da168db9c82e2d2a37eeabf2cf53"
+},
+"assets/den_items/static/drop_2026_12_27/log_stool.png": {
+"done": "d049fac749615fb6d54d5aacb3749a0751e49c49",
+"from": "ba5ecb15cce8328a605e1fd8ae2a63caf1d7c906"
+},
+"assets/den_items/static/drop_2026_12_27/low_bookcase.png": {
+"done": "9d5a052c939ba6450e99d596887b974f0f740343",
+"from": "62537ec7a9b58a5b11381716e88d124faa0a96f8"
+},
+"assets/den_items/static/drop_2026_12_27/macrame_air_plants.png": {
+"done": "2e54d82268413eee7f880bb80e9f9601412b79b7",
+"from": "869fdf51c0f629c0f8dc9b36fa40a7b5d44c5590"
+},
+"assets/den_items/static/drop_2026_12_27/macrame_air_plants_edge.png": {
+"done": "df75baf73f24b45dca4f9d3917a2948f09954dbf",
+"from": "ac02146bf565ab2c3c4b95c054e5b44f7a0adacb"
+},
+"assets/den_items/static/drop_2026_12_27/macrame_shelf.png": {
+"done": "2d987e52441023217eae2f9d95cf17c477201ba7",
+"from": "76f76adceccae307b1706bbbc5979f38ae07a2ff"
+},
+"assets/den_items/static/drop_2026_12_27/magazine_basket.png": {
+"done": "4a28f4e29acfd1e6ae5addc8d29351b25ab080f7",
+"from": "384d1875959a6ee79cbf80a35eb47a56681504b6"
+},
+"assets/den_items/static/drop_2026_12_27/magnifying_glass.png": {
+"done": "851520a2a982128ecb0391b36f96390d962c3489",
+"from": "75b7c49c59e20d7810c8f0baa3bcf590bf6ece50"
+},
+"assets/den_items/static/drop_2026_12_27/mantel_clock.png": {
+"done": "97dcb8ff96471e3a9258e3d7f173f08d266bbcd6",
+"from": "e9cbe20fdc492f915729126b7ffddb30cfba41b0"
+},
+"assets/den_items/static/drop_2026_12_27/marble_bust.png": {
+"done": "aab41a7ddb26d7c01aac57004b2347677e8eecb2",
+"from": "615f27876898cad141e3d765bbfb6402a2a69447"
+},
+"assets/den_items/static/drop_2026_12_27/marble_coffee_table.png": {
+"done": "1437951ac9301f53dea555f42d59259cdae6ec51",
+"from": "bac444f7fe2ab26873216b5ecced482bba6da6a6"
+},
+"assets/den_items/static/drop_2026_12_27/marble_torso.png": {
+"done": "31858579e04bd514f25d16bd40ff1b232a2f5089",
+"from": "8202b896ccf0fc7c4570578da034e0531951fa1d"
+},
+"assets/den_items/static/drop_2026_12_27/marshmallow_cocoa.png": {
+"done": "d73998f7109d9a80a8a3dc3410712b10e6aaee37",
+"from": "96f84eb3261a9edb923a627657a7555c9e5c1a2a"
+},
+"assets/den_items/static/drop_2026_12_27/matcha_set.png": {
+"done": "d66a94f972f80fed2c7e68489585be933bc96dca",
+"from": "a6af2a14a9c7962370baf09447866f243299816f"
+},
+"assets/den_items/static/drop_2026_12_27/metronome.png": {
+"done": "244eb5ad853dfb5398e99a8634a9934e9f10743b",
+"from": "ad6e183e1155eeb5f50112f5da47099534ea8994"
+},
+"assets/den_items/static/drop_2026_12_27/midnight_hanging_plant.png": {
+"done": "1e7914d54216c37a0aeabd3fc005f1267b725877",
+"from": "d8676566124dc90a7a41ffe85bd28e0410515f1b"
+},
+"assets/den_items/static/drop_2026_12_27/miniature_bonsai.png": {
+"done": "377206c0eeea7b424da74f781dd4b91d74c514a6",
+"from": "921c09f5f28d7cb20d41447a5a0eff6efed283d8"
+},
+"assets/den_items/static/drop_2026_12_27/mint_coffee_table.png": {
+"done": "08df212fea49f3789f3002fbbdeba1318807cb53",
+"from": "89870aa5d5bc0d35c67efc35bc89120b849354a1"
+},
+"assets/den_items/static/drop_2026_12_27/mirror_shelf.png": {
+"done": "6c64a63c7b601c17971e841563c9230817b3d0b8",
+"from": "74d312f6acd58c76a915e1c57614b347eee87710"
+},
+"assets/den_items/static/drop_2026_12_27/moon_face.png": {
+"done": "e7e83c69ea472ff514c59bf982f4aeec1cd0a7fd",
+"from": "3ad7a3c18d9fce38ed3f281355febc3994f5fae7"
+},
+"assets/den_items/static/drop_2026_12_27/moroccan_lantern.png": {
+"done": "0a619ed9e3f7128eff2fcf15cdf5910d0619b482",
+"from": "967a15cc8b3ae38ff4eeb898424800b71754ed24"
+},
+"assets/den_items/static/drop_2026_12_27/moroccan_pendant.png": {
+"done": "c870b1d5122f451de9bb8e791f5747cda91e243e",
+"from": "c676e934a67a506114fb80914ee488f3601176c0"
+},
+"assets/den_items/static/drop_2026_12_27/moroccan_wall_lamp.png": {
+"done": "9a61d297f682413e50042d0a67bf75e589360447",
+"from": "b943502cb5be0822ae9d4007442b05484ac804dd"
+},
+"assets/den_items/static/drop_2026_12_27/moroccan_wall_lamp_edge.png": {
+"done": "0a6a4c178cad675b320950590e37fc5ee8fb9011",
+"from": "b6ebfe38d11de08e7d1f8a84afd492c142c70007"
+},
+"assets/den_items/static/drop_2026_12_27/mosaic_table.png": {
+"done": "ced3b3d85daa38bfb26192aa12cab4a1471a14fb",
+"from": "6deae73eecdae368e7c4d0c69484044a279de987"
+},
+"assets/den_items/static/drop_2026_12_27/mug_on_warmer.png": {
+"done": "778d594c5fc63071d058cd355c1fba8b8668f91e",
+"from": "e1808fee7ad9628f0ee008297a3df897158c0dbe"
+},
+"assets/den_items/static/drop_2026_12_27/mushroom_dome.png": {
+"done": "eac7b2b7f2cd49234d7474fb22cec69b2cfb8a41",
+"from": "5c971fb4386de10fd896f268354e6db051ccc913"
+},
+"assets/den_items/static/drop_2026_12_27/mushroom_lamp.png": {
+"done": "7e0073b02d521d2aa2c9c607302fc17aa0884bbe",
+"from": "61d356b386d108cec2b594a2b8227f8e0e56d789"
+},
+"assets/den_items/static/drop_2026_12_27/mushroom_shelf.png": {
+"done": "ebe6c99270a6af46ad7903cb660551f74ddf8a9f",
+"from": "3035c316022bbfd89db65f91b7530f5cea51aceb"
+},
+"assets/den_items/static/drop_2026_12_27/music_box.png": {
+"done": "8eba62f75493fcf0e8c756fc4e3683f3949a624f",
+"from": "3dcabcdafd35a8de5e86ca1596f562b3b4e34e08"
+},
+"assets/den_items/static/drop_2026_12_27/nesting_dolls.png": {
+"done": "241ee86cb92e1f90a3abdf5c398735b30bcfd0e8",
+"from": "c056723638d78aa81aa9e4a1398fe4151c3023a3"
+},
+"assets/den_items/static/drop_2026_12_27/newspaper_basket.png": {
+"done": "59d64122e76b1f528370f57170f106a28fa9d4fe",
+"from": "da399a4eead49997cec37cceef87323bec656f82"
+},
+"assets/den_items/static/drop_2026_12_27/oak_pendant.png": {
+"done": "001456d65c0842d82f0699326aa2e7a62efcd25c",
+"from": "2d5b40195ab548b83e321c978c83582a13e80519"
+},
+"assets/den_items/static/drop_2026_12_27/oak_shelf.png": {
+"done": "65d7f668ea1a776f3a992d5baf86dfb40cac2a12",
+"from": "0e667ca9608d10b73ce69e76e7740359e7e94d8b"
+},
+"assets/den_items/static/drop_2026_12_27/oak_wall_lamp.png": {
+"done": "62c3da99bf4306131aab69dd01de92aac5d5cba2",
+"from": "709088428c99b97aa51a427f56e7c1f6318f5e6f"
+},
+"assets/den_items/static/drop_2026_12_27/oak_wall_lamp_edge.png": {
+"done": "578c8f00ff009bb13bb38e40f0be576bfb9b68bd",
+"from": "5669ef9ee352e5b57429c77156158e36d52ae181"
+},
+"assets/den_items/static/drop_2026_12_27/oil_lamp.png": {
+"done": "5989255f095a4a226bb3eb212bd068e2c32935fd",
+"from": "bf026aec56917f864a286f7880513eda5409c6eb"
+},
+"assets/den_items/static/drop_2026_12_27/old_camera.png": {
+"done": "55cc95caaca00b0ed351dbeb5032ead94f5ebaa8",
+"from": "73e68181b04138ec594aae4f5f3a6fd5d691f44c"
+},
+"assets/den_items/static/drop_2026_12_27/oval_coffee_table.png": {
+"done": "db9d710139249855432de7cdfd2f5ebd7633372c",
+"from": "3804a0c8375928273cb88e6b31b0f421c2b01d64"
+},
+"assets/den_items/static/drop_2026_12_27/owl_tapestry.png": {
+"done": "10eb78c1ddf8a9cb3d8d9ef7bd5476e4b56e3ad2",
+"from": "1248fbb03ab4c2334c547fb6201a57b703df593a"
+},
+"assets/den_items/static/drop_2026_12_27/paint_set.png": {
+"done": "837c961dd706cf09f1f993714664b6c3f28c0c4d",
+"from": "1c52c5b944bc580673b417ba2507eac7fe71854b"
+},
+"assets/den_items/static/drop_2026_12_27/painted_pot_fern.png": {
+"done": "2ddd87ea8908ec27814f15cdde7511420f301694",
+"from": "4e6043ff614d9bf57f63196f80b19a75979c7604"
+},
+"assets/den_items/static/drop_2026_12_27/paper_floor_lamp.png": {
+"done": "dd59788ee2b411a39c5ed379d7b77729428217dd",
+"from": "51752b7e2c3efdec4f727a3cf82e830c07b47640"
+},
+"assets/den_items/static/drop_2026_12_27/paper_pendant.png": {
+"done": "d1453659d7d97825b231becb84ff25954f43bcad",
+"from": "38927d08ce4947aeab5a265446ce7d66cfc034de"
+},
+"assets/den_items/static/drop_2026_12_27/paper_wall_lamp.png": {
+"done": "5bdb70d2ad81fad8d5587af603c7336ec12b6b42",
+"from": "79693e9e5989735063c487e909d7475a5fc1a60c"
+},
+"assets/den_items/static/drop_2026_12_27/paper_wall_lamp_edge.png": {
+"done": "25033b85b16804b0b5d0a56b1a3d410f765c786c",
+"from": "965ef4e28a5207d9e365b2d98db2b760c818ef92"
+},
+"assets/den_items/static/drop_2026_12_27/pedestal_table.png": {
+"done": "ee434b8b73131f98927399421eb6dc379d01b6b9",
+"from": "1c489303e9cd314a3df2f7540a0d22c03b67d51d"
+},
+"assets/den_items/static/drop_2026_12_27/peg_shelf.png": {
+"done": "e5d6ecacda75b9450acccf05070c2716081c0d7c",
+"from": "0a3863d97e42dec1623bc63216322ec637c59243"
+},
+"assets/den_items/static/drop_2026_12_27/pine_dome.png": {
+"done": "889e8a6fffaf9994d8c4fe0bf7acf06c0c1f42e6",
+"from": "d195ec51e36c2d0d8eccd6d20055f47a5474475e"
+},
+"assets/den_items/static/drop_2026_12_27/pink_flower_cactus.png": {
+"done": "b3e123029ff61b5d08b51f8b826502ed16a57b2b",
+"from": "e21a8be5a7c5300574718dd2fe62e95d9c086ada"
+},
+"assets/den_items/static/drop_2026_12_27/pipe_floor_lamp.png": {
+"done": "e723e859d0e763348708dbedfdab3953de793945",
+"from": "8e03730f7f938e55e3cec9b368e39155619611cf"
+},
+"assets/den_items/static/drop_2026_12_27/pipe_pendant.png": {
+"done": "e17743dda2d8afa377ab3d1251f6a2e29fe176da",
+"from": "b3b72c081ce8794aa60262a1799c474ccaed7f03"
+},
+"assets/den_items/static/drop_2026_12_27/pipe_shelf.png": {
+"done": "ae214ccdc4fe4ceae30ff2a43a52a16dfd45b65b",
+"from": "5f76c048a888d9a65343f838bfbcf19f4454c381"
+},
+"assets/den_items/static/drop_2026_12_27/pipe_wall_lamp.png": {
+"done": "b552757e378508e61748dbf91007cd5cb59797e9",
+"from": "f8ec18108474d80a80d010c6db14be4df9dd01ff"
+},
+"assets/den_items/static/drop_2026_12_27/pipe_wall_lamp_edge.png": {
+"done": "df4a686d60e75066154307361c123374da461e5c",
+"from": "955106ff4470c91a23a109dea66ce5a585aecd32"
+},
+"assets/den_items/static/drop_2026_12_27/pipe_wall_lantern.png": {
+"done": "c0483ebce5360bf95fd05a556cf0eaa10aaad801",
+"from": "1fdf2351bb21e20b37260f8c226311f77b2ebb0f"
+},
+"assets/den_items/static/drop_2026_12_27/pipe_wall_lantern_edge.png": {
+"done": "16d26805f3dfd7b9921ee8d38e603572723dd485",
+"from": "2208a29f14778c27797592153dfa2f8c2048e5a3"
+},
+"assets/den_items/static/drop_2026_12_27/pleated_pendant.png": {
+"done": "61a6b8dd3edd8f8bf0edc4e6a13d21c6df493a6c",
+"from": "8af3ae1995ebbe69cdb70dd1dbee47350d77e7ab"
+},
+"assets/den_items/static/drop_2026_12_27/pleated_wall_lamp.png": {
+"done": "c1670e5642c52d4365ea0d7024bea090c6c77271",
+"from": "3f572b0c33a66619ba48d26800580f4da34802d1"
+},
+"assets/den_items/static/drop_2026_12_27/pleated_wall_lamp_edge.png": {
+"done": "b153209b1fb7a318036864f3d4f98d563deb6932",
+"from": "5c8b4810d4d6f0134620c6074fcf96ea6d50f16c"
+},
+"assets/den_items/static/drop_2026_12_27/potion_tray.png": {
+"done": "eceef0439f75d7f8d9238a2c9b73421bf3585b90",
+"from": "7ffc3986db52b114d1f595467d7ae026b593c4b5"
+},
+"assets/den_items/static/drop_2026_12_27/potted_lavender.png": {
+"done": "4523e0ad86d4d2c918176cfe5a6c31f505fe91ce",
+"from": "585aad7a2e32312ac0d907d2633266b6e7c46834"
+},
+"assets/den_items/static/drop_2026_12_27/pressed_fern.png": {
+"done": "986cec6c565a282567d6a7446c2138b763d9330a",
+"from": "5fa9c149021d13e3436236f31b3aaa369089da23"
+},
+"assets/den_items/static/drop_2026_12_27/radio_and_tapes.png": {
+"done": "69f64eb3bf812499733bfd24f8ec12ce7d6ad808",
+"from": "8c228b17eaae8301eca091c4bad0103c7cfe601d"
+},
+"assets/den_items/static/drop_2026_12_27/rattan_coffee_table.png": {
+"done": "b29f86b6023fc81afe7bd17b9fa3987b7c6c5afc",
+"from": "50a393ac42c8053d6240c08e7db712d3d59f9028"
+},
+"assets/den_items/static/drop_2026_12_27/rattan_floor_lamp.png": {
+"done": "e2fd9f78c618c02736a07985b28f06e47f72eeb5",
+"from": "15a1f37f01231e8048dd3b5a685d6346c1f2263d"
+},
+"assets/den_items/static/drop_2026_12_27/rattan_pendant.png": {
+"done": "22a67d00627809af97712dca0611ee176604992b",
+"from": "0eb46798ba430b11b9c58cd831deada6886811d3"
+},
+"assets/den_items/static/drop_2026_12_27/rattan_side_table.png": {
+"done": "7f3d6494aa7dc906ea1000f89af67b3ee2c50ad9",
+"from": "c1889a3a00b5b75d100131a55b01ef5473c98d5e"
+},
+"assets/den_items/static/drop_2026_12_27/rattan_wall_lamp.png": {
+"done": "2a3101c7ceb94b4992d3c45c4d26e0979d45ffaf",
+"from": "e6cab31a647ba14887b1a6e49ef595fe85e09d73"
+},
+"assets/den_items/static/drop_2026_12_27/rattan_wall_lamp_edge.png": {
+"done": "a5d23b95c85f7a2aa38b07fe4dc9a66996cf2f1a",
+"from": "03df236c645a69347db80a4354f3e9e71bb8460d"
+},
+"assets/den_items/static/drop_2026_12_27/reading_arc_lamp.png": {
+"done": "afc911b027a61f47e22ecfec6675885a26b1020c",
+"from": "032591e224bb7a249e35f01d61f5580678ac90a0"
+},
+"assets/den_items/static/drop_2026_12_27/record_cabinet.png": {
+"done": "ab5972426db9795715c2e25abafcf5bba73a27bb",
+"from": "e6397e1c64d0948d3450d44af6d1510b73b63d0d"
+},
+"assets/den_items/static/drop_2026_12_27/record_stack.png": {
+"done": "98321f80f1f33d4fc8d666154df978f3cc56b4b2",
+"from": "769464dabc61d095a50d7a6570d2f371d7beeee2"
+},
+"assets/den_items/static/drop_2026_12_27/red_fondue.png": {
+"done": "9c9f63385319fe78436d53ee396afa56d2f468ca",
+"from": "1e0a7ee57651b905508a63cc89fe84b45d03382e"
+},
+"assets/den_items/static/drop_2026_12_27/red_typewriter.png": {
+"done": "1ee5d2d44b4d517545c88b38efa86bb53401bbc1",
+"from": "2a38e63f8c2b8ff9c3b684486a299aa94c47ab25"
+},
+"assets/den_items/static/drop_2026_12_27/reed_diffuser.png": {
+"done": "b70b11983502c0ef28cbc60a878945c79274a45b",
+"from": "5426df8fc99bef73879258fab62b8c5dc1856366"
+},
+"assets/den_items/static/drop_2026_12_27/retro_bookcase.png": {
+"done": "836ebbbdb2219d741820116403d6587e0942dbfd",
+"from": "008a68df5ac1f4ee467441ad013cded534e0c5c3"
+},
+"assets/den_items/static/drop_2026_12_27/retro_coffee_table.png": {
+"done": "602927c36d023da9f30c4af60b2add4a4f9b1555",
+"from": "0abeb027602cfbdc81460fd9d237ea688371c01d"
+},
+"assets/den_items/static/drop_2026_12_27/retro_nightstand.png": {
+"done": "d11cca6d594c4bed7a89b42d34c3a2e913ce765f",
+"from": "50205f7fdd14c5f5b8d3e2ebdf059129a59e8a11"
+},
+"assets/den_items/static/drop_2026_12_27/rex_begonia.png": {
+"done": "cafcc6c8e6f7c5bf3a4c3c97b8433739da7f3235",
+"from": "b7dac7935320790e8c05305fde441a06c838c869"
+},
+"assets/den_items/static/drop_2026_12_27/ribboned_books.png": {
+"done": "3185fc80e8305b9a8600268e963c6220388e2673",
+"from": "30eb609251e1dbd118ddbaa0e243ec925e29e085"
+},
+"assets/den_items/static/drop_2026_12_27/ring_box.png": {
+"done": "33bc6ff0951bd92c9936a56baa38f1b3067f9436",
+"from": "6a81e1501011862e46d3c3c11f1f1a5a5f544a96"
+},
+"assets/den_items/static/drop_2026_12_27/rose_tapestry.png": {
+"done": "600dcc3880422cc324ba6a323ea6966e2305b80b",
+"from": "6992d5798437490ff99ec981bb10e5c76920df02"
+},
+"assets/den_items/static/drop_2026_12_27/rotary_telephone.png": {
+"done": "32cd6aee74ab9f109dea2310eb8053c72b79c91d",
+"from": "c6614a2bfbcfa95b7957fd0163048935ad46afe4"
+},
+"assets/den_items/static/drop_2026_12_27/salt_lamp.png": {
+"done": "4ea7cfea5037009b635154ce6ae3a771981456c7",
+"from": "2219976fc62ccb7120006912e18c8c9dc41b7788"
+},
+"assets/den_items/static/drop_2026_12_27/salt_pendant.png": {
+"done": "39ca54b5f759b2a457688fc3410aa62f8ef5b952",
+"from": "456dfe2acd593b557c881d55582de7576a6a64f6"
+},
+"assets/den_items/static/drop_2026_12_27/salt_wall_lamp.png": {
+"done": "f627a5fcfd8ba2c0577ac0da357d994c056757fe",
+"from": "85f27ad0b0c16c9ab3beb51c2a7b3e489f4b8e43"
+},
+"assets/den_items/static/drop_2026_12_27/salt_wall_lamp_edge.png": {
+"done": "134f115d8042de92ce5a350fa4006b6a03cf8433",
+"from": "63189706fb48efdbfca8a3e3c5ccc31c062765a5"
+},
+"assets/den_items/static/drop_2026_12_27/sewing_table.png": {
+"done": "2c31eacb1031fd422a5395c2c5d14caa03d62ff1",
+"from": "fa0bcaa253dab2478dd5456a1c00b58e0ae0df2a"
+},
+"assets/den_items/static/drop_2026_12_27/skull_succulents.png": {
+"done": "d9b2a6380959b1b78529eb6d95ab82b8cee70e24",
+"from": "1b54748e51fd43a0e91064a2c93f4051c79c4c33"
+},
+"assets/den_items/static/drop_2026_12_27/sleeping_cat_tray.png": {
+"done": "199199d700db39a4de9c6723110074a490a713c3",
+"from": "53a697cb94ccb68007e1b0229fe3fef05615abf8"
+},
+"assets/den_items/static/drop_2026_12_27/snow_globe.png": {
+"done": "ebe32b29d23dbd881f6e85d51661716b04f86c0e",
+"from": "215f6c7a9110c0915de7a2683c8c0557a0d19f1f"
+},
+"assets/den_items/static/drop_2026_12_27/sofa_table.png": {
+"done": "698d54fb9754896afd531421f621c94667cdcf4c",
+"from": "373c91a4a372ac9bec36fc7f07365c6cc92b6895"
+},
+"assets/den_items/static/drop_2026_12_27/spice_rack.png": {
+"done": "cfbda9d637256fcb752346e40fa69319d81efdd4",
+"from": "e9f03fd2d71470bdfd8493c3940f212554567b7b"
+},
+"assets/den_items/static/drop_2026_12_27/starburst_chandelier.png": {
+"done": "2fb630845e8b458033de72250a4c54ee82c37cf8",
+"from": "4a7946720049efe266d7e2d00a8cfa83e0ec645c"
+},
+"assets/den_items/static/drop_2026_12_27/starburst_floor_lamp.png": {
+"done": "530a322384f6c0b323b7819a6c6a76add40a117b",
+"from": "ca773bdd8ab11d90565821198c7f7f5b82c3b5f3"
+},
+"assets/den_items/static/drop_2026_12_27/starburst_wall_lamp.png": {
+"done": "1f846e0d5e5230d93c0c7c96f0ae9c42177637b1",
+"from": "61d17cf4a774e105a7bcbdc81cc1be45d90a6719"
+},
+"assets/den_items/static/drop_2026_12_27/starburst_wall_lamp_edge.png": {
+"done": "1b919d71bff480f109775edc3cfdefaeb3c0100c",
+"from": "caffdb94cd5b107f8a0629af5b5b98f9b572a6fb"
+},
+"assets/den_items/static/drop_2026_12_27/stone_buddha.png": {
+"done": "257ba383468f46c20131061661b2234ca77f4b5a",
+"from": "0a81bbd51a06384423b7f714362bb0608d710bb1"
+},
+"assets/den_items/static/drop_2026_12_27/stone_fox.png": {
+"done": "e9a377ebecb69810c3bf009af63cd48f532c2d11",
+"from": "93c91cc7d2e84029140c94b2163570ae6e7e7014"
+},
+"assets/den_items/static/drop_2026_12_27/stone_gargoyle.png": {
+"done": "b69186a1d3716ad8d47e5e26ec8a373dd2904859",
+"from": "2d3419f0cb40baf7decc0431724472a01cdc6496"
+},
+"assets/den_items/static/drop_2026_12_27/strap_shelf.png": {
+"done": "e26aa04454b330ac7555e0dd1d0d2c127dd3e11c",
+"from": "5fbfe64878c8d62d947e2a352eaed45bccdd9df4"
+},
+"assets/den_items/static/drop_2026_12_27/straw_hat.png": {
+"done": "e403471a3ba36afd0e965d247ef294853b655ff5",
+"from": "e96154eee935f95f30ff15a4626ff5059ce6d735"
+},
+"assets/den_items/static/drop_2026_12_27/string_of_hearts.png": {
+"done": "04abf719f4a8f554f1376b8d64188402669cc940",
+"from": "6c6daa85979da4729d161e8f8cd7f4bd83323d02"
+},
+"assets/den_items/static/drop_2026_12_27/string_of_hearts_edge.png": {
+"done": "f81260272ab6ca6f0e58116e0dbce40376dae50b",
+"from": "6899f27b013109ffde056055f439ec4c337c9cbe"
+},
+"assets/den_items/static/drop_2026_12_27/string_of_pearls.png": {
+"done": "2904b4e42f038031ef551dd296367de688b219c0",
+"from": "b9e408fa6bf30f798f2fb79e2183b9309b2b8497"
+},
+"assets/den_items/static/drop_2026_12_27/string_of_pearls_edge.png": {
+"done": "c4d528fa75570f1d1f2daab114f7312f769c3b71",
+"from": "8d96d1573748d08f97b1ee14ac7ff1db4f970307"
+},
+"assets/den_items/static/drop_2026_12_27/striped_succulent.png": {
+"done": "0dc241d785338b92ceefccf3e187a97a063540fb",
+"from": "2a5e75b3524b1f6b5e1adb98a2bb1762dd4b1edd"
+},
+"assets/den_items/static/drop_2026_12_27/succulent_trough.png": {
+"done": "325f8bee89ef2f2aef4bcc7a0fa27bdb5ba012a4",
+"from": "232d65bbf9652aeb8c136730c964da46f94e1360"
+},
+"assets/den_items/static/drop_2026_12_27/sun_mandala_hanging.png": {
+"done": "71c159200a511af1b4f73bf5e4845392e25e57ad",
+"from": "6e9189fbf5616c2b017ecb8e8c93be83f22c3e39"
+},
+"assets/den_items/static/drop_2026_12_27/sunset_tapestry.png": {
+"done": "58e2f41ad6ac8bbc1ec3ed5f3c0106b4e26d556f",
+"from": "4d44adf09d0137a4dcdfa2d6b780046ac02cf042"
+},
+"assets/den_items/static/drop_2026_12_27/sword_display.png": {
+"done": "5aa92a3b2d00e0487661b942aff2417cc1e779cf",
+"from": "36054bbdbba9f40f3cf897ef894dceae95cddc78"
+},
+"assets/den_items/static/drop_2026_12_27/tea_and_biscuits.png": {
+"done": "dc770650718d9432b2a1838630bc41a985df9cfe",
+"from": "4ccec72923b3acf6df96867968a422370b3029d3"
+},
+"assets/den_items/static/drop_2026_12_27/tea_tray.png": {
+"done": "84b933862c69e85d680999483ce6c0655973f6e5",
+"from": "02f7b4ee520598af3ec9c76e03b6a15e43a0fcd7"
+},
+"assets/den_items/static/drop_2026_12_27/teal_fondue.png": {
+"done": "4f7f5665ec1ae0bc4f77466f7e98722078016b6c",
+"from": "5c9ba52e4597812b852a09da8b762e07ba97bc40"
+},
+"assets/den_items/static/drop_2026_12_27/teal_pot_bonsai.png": {
+"done": "d03158857ed6709f12fb1ecbd143fa2804de1270",
+"from": "a8cfd0bc6857b7d0aab60d827c05b1b229d568fb"
+},
+"assets/den_items/static/drop_2026_12_27/teapot_and_cup.png": {
+"done": "de1478a4332b3601bdc12efaa8a1a4422a1964c8",
+"from": "41cf2f0dd641f4aeb24934fd98b2f94e633e5278"
+},
+"assets/den_items/static/drop_2026_12_27/terracotta_pendant.png": {
+"done": "71771339bc96b3ca572cf2b80a0f425feafad3b5",
+"from": "d6d6c3f422c3a560b952221c888c6b7427eebfd1"
+},
+"assets/den_items/static/drop_2026_12_27/terracotta_wall_lamp.png": {
+"done": "1b85c5b0a3397a92d3b3152c6ef1b500ab8ac707",
+"from": "9f263d45d33538f3d74560eb446ba19c66137213"
+},
+"assets/den_items/static/drop_2026_12_27/terracotta_wall_lamp_edge.png": {
+"done": "73ace9ce9c46aa1c45d2d470581869d585732760",
+"from": "b799b4e21a49e366fd973589bbc51194d5b37c4c"
+},
+"assets/den_items/static/drop_2026_12_27/tiffany_pendant.png": {
+"done": "84f5991a1a03669a9e6fecd198dc0dee4cbfab68",
+"from": "33f3a13dbfa0d98c7e04c3167de8844e940337f3"
+},
+"assets/den_items/static/drop_2026_12_27/tiffany_table_lamp.png": {
+"done": "519b39ee16729b4666d6ef033080f3fe443328f3",
+"from": "e00a2d650d9027144a00847eeed8157f2095008f"
+},
+"assets/den_items/static/drop_2026_12_27/torii_shelf.png": {
+"done": "4a8492627a6d380868f9b7df9069aebdd062ea1c",
+"from": "cb3a0b393db52833c7007dca525b8d3240893862"
+},
+"assets/den_items/static/drop_2026_12_27/trailing_pothos.png": {
+"done": "6108ccbffbe49430e055534b7232869914d872b1",
+"from": "321d8175f6f57115ae2b5f3707f0c5f169700f20"
+},
+"assets/den_items/static/drop_2026_12_27/trinket_dish.png": {
+"done": "3c772b3bfe13e012a5e4251f6c480eaa0479c2de",
+"from": "56a3ec1774fe4ed68b16a125bb5e11c79e8e72a9"
+},
+"assets/den_items/static/drop_2026_12_27/trunk_table.png": {
+"done": "5e305f2e6a1be467465be6707bc20f61da9a390f",
+"from": "736d295e7d178bbcfc4cff1349dd09105b54db0c"
+},
+"assets/den_items/static/drop_2026_12_27/tufted_ottoman.png": {
+"done": "b781becb55a11fc3f19ffca4657d8e544b8cdc46",
+"from": "c46ebbfabf74259ce0c64836e4bdc4c74dacd861"
+},
+"assets/den_items/static/drop_2026_12_27/two_espressos.png": {
+"done": "fff796a3ba348183685c7cfc3431724df4f1c64f",
+"from": "56ec0752a86b7965ebea98574a6f7c56ff5d5e62"
+},
+"assets/den_items/static/drop_2026_12_27/velvet_pendant.png": {
+"done": "a1b2f885eaf36e7337a26d90ada93687d8ed9c34",
+"from": "9e656cb67b1a26dcab15dd459f88fe600b63b082"
+},
+"assets/den_items/static/drop_2026_12_27/walnut_coffee_table.png": {
+"done": "4f261344d46d02d80987298861b0c067c4deefa8",
+"from": "7584737f9803388c052676cf8d5cecf824641934"
+},
+"assets/den_items/static/drop_2026_12_27/wax_warmer.png": {
+"done": "00dd238774fe19ec29f3556d2d138a3440addd68",
+"from": "627a7ff37b896848ba121352864a440c6d7c20be"
+},
+"assets/den_items/static/drop_2026_12_27/wooden_hourglass.png": {
+"done": "ff89ca71119981b726c1069a953e74ca2ccdfa67",
+"from": "115f797b262bb61f0c09e4fd1b17cf9480c2f495"
+},
+"assets/den_items/static/drop_2026_12_27/wooden_owl.png": {
+"done": "0b84c926d6046307ba32291e7790d5784d9073a5",
+"from": "5a641bb693283a4051fe7b14e0e1fddf68a3b274"
+},
+"assets/den_items/static/drop_2026_12_27/zen_garden.png": {
+"done": "ef4c47eb57c27d2fd358241e4e5b550490d926ed",
+"from": "be677dc00b13a969867f8a379c7103b3da80d1fe"
+},
+"assets/den_items/static/finds_2026_12_09/antique_globe.png": {
+"done": "bdfa6bf78027c82c08138c36525ee04a32ef5aaa",
+"from": "6f6bf6e22969e75e27b022eb6a2149130159608d"
+},
+"assets/den_items/static/finds_2026_12_09/candle_tray.png": {
+"done": "2f3987b85dafce7db7afb2b2d95d03cd7d291af5",
+"from": "812c9fb3c66eaf80aa8e8d7ddb6a88e325188d68"
+},
+"assets/den_items/static/finds_2026_12_09/cat_tree.png": {
+"done": "11a0fb44b0e4c1ebdcc5f5041f8a9613c26fc956",
+"from": "5cad952fbb5de4a3a014e1f95ab38c564657f697"
+},
+"assets/den_items/static/finds_2026_12_09/cosy_armchair.png": {
+"done": "fa7af82ad0ce5e8d991a73be99525f4f6c9ddd1e",
+"from": "36161845ccafa389e864f9e10675131a089fb1c5"
+},
+"assets/den_items/static/finds_2026_12_09/cosy_bookshelf.png": {
+"done": "6510614f7ec55cc6a5793b5d7b2447f1bc36da89",
+"from": "d8cf216a2bd00c381df0389415a7fb6888ff6e3a"
+},
+"assets/den_items/static/finds_2026_12_09/floor_lamp.png": {
+"done": "e04dd0d31ab1033e047ad3de27865b047bc36fab",
+"from": "be62d0e9bd70d89d331c2143b679c714e67a5e5f"
+},
+"assets/den_items/static/finds_2026_12_09/fox_bed.png": {
+"done": "2e8afbee9c5e701a01de6f3edd8c2fc466342c82",
+"from": "d9e22083081970c7b7d2af9c8a4b17f115ccca75"
+},
+"assets/den_items/static/finds_2026_12_09/pendulum_clock.png": {
+"done": "61bd9b9931e39668efba4942fb2acd6489e47258",
+"from": "0694e13925b3f423c31bf08121976f841e25e19f"
+},
+"assets/den_items/static/finds_2026_12_09/record_player.png": {
+"done": "3249fa4fedf82993afac17ff08a15e8a167926ca",
+"from": "9bddbef6e720bab549a00fe38d6eaf4e0e867d77"
+},
+"assets/den_items/static/finds_2026_12_09/tea_table.png": {
+"done": "6ad87bd37f08b5c4d706c6ebf06141347cf9d4bb",
+"from": "29d99d6a1ba749a5aa68e77b94c9c41060677bdd"
+},
+"assets/den_items/static/finds_2026_12_09/toy_chest.png": {
+"done": "b69484179fe9af395c96e64f05e7a0f3b9768be0",
+"from": "e198283bd45947d18904f14580e8e5d80b7c8b64"
+},
+"assets/den_items/static/finds_2026_12_09/upright_piano.png": {
+"done": "f65210267025fd2cd0f34252beee918dbb85f6f5",
+"from": "9285e0834726ba1eb14793feb0b588cf64e4ec38"
+},
+"assets/den_items/static/finds_2026_12_09/writing_desk.png": {
+"done": "44a7770e9b953fbb15c17527171805c167eedbf1",
+"from": "fcfa440fd361c185d8c69a0dacb11a71a337a0b0"
+},
+"assets/den_items/static/paintings_large/african_abstract_painting.png": {
+"done": "075051933fd6f30c8bf84f4aa2bd32e112b873bd",
+"from": "b3254eb4629416602c61384c77f506c3b0649167"
+},
+"assets/den_items/static/paintings_large/couple_painting.png": {
+"done": "8237ab0367eb980f2e77dd9f7be04bcaea86ba23",
+"from": "9a51ebe9cc670c9fe8ecbf55b1877894dfe73532"
+},
+"assets/den_items/static/paintings_large/egyptian_painting.png": {
+"done": "2a452bb829cca843854fa1a48deee6367e997b22",
+"from": "989bb320aaf204fa6f4dae09994b381b28f2fc62"
+},
+"assets/den_items/static/paintings_large/farmlife_painting.png": {
+"done": "443b81ba84b789c2f6addf5b5f8e1cd1dfe3d96b",
+"from": "3eafd52870f0f05b4be92c7d56e150ae9366fc36"
+},
+"assets/den_items/static/paintings_large/minimalistic_painting_abstract.png": {
+"done": "d18a38e06fc069eb7b33fa119a6f2167b45b647b",
+"from": "55847717df2038ae69062bd5ccf8d345038fad23"
+},
+"assets/den_items/static/paintings_large/minimalistic_painting_bird.png": {
+"done": "dd28f703bd86ea0c48dbd28e194886fac7c5ebd7",
+"from": "fb87910b97b595cde1fee1ee56b5fab335def9d2"
+},
+"assets/den_items/static/paintings_large/minimalistic_painting_botanical.png": {
+"done": "57e3c8a9d13d61507bb77970fd1e285ef357d99a",
+"from": "cef72f89f677e1c585f03026a7d24dc5aa2ed067"
+},
+"assets/den_items/static/paintings_large/minimalistic_painting_cat.png": {
+"done": "64a453baa0ba26dda19d23031573a6bf8c4c9e82",
+"from": "c0f6f4b1ba770d9768ee6ef74cce9c760b0fb7ae"
+},
+"assets/den_items/static/paintings_large/minimalistic_painting_fox_01.png": {
+"done": "533b0bf315d94c8f651d2fd7a4436b13062ce3c9",
+"from": "0041b12ae21defa909b9af21cc46fc76d1e211ce"
+},
+"assets/den_items/static/paintings_large/minimalistic_painting_fox_02.png": {
+"done": "db23fe5f18036582e89bea10c81e0c60ee99a5e7",
+"from": "2fdc9adda37e2b9570dd7af6cb44e626ac053634"
+},
+"assets/den_items/static/paintings_large/minimalistic_painting_geometric_face.png": {
+"done": "e922399e74cd07c3491e6a7725caa6ba31d885c4",
+"from": "bd7096e6526bb90875a629217e30a55bd8ee148f"
+},
+"assets/den_items/static/paintings_large/minimalistic_painting_geometric_interplay.png": {
+"done": "fb41fc1e8c151518010f75dc253cb9327ef8f658",
+"from": "c36ecb251c43e5c63ad68652be65eba42dfd6860"
+},
+"assets/den_items/static/paintings_large/minimalistic_painting_hand.png": {
+"done": "f15864ff25cdab70852965c5bb1b3d0ece8f0333",
+"from": "967c65f4f0253b3135df668e7fe752ae309085c0"
+},
+"assets/den_items/static/paintings_large/minimalistic_painting_landscape.png": {
+"done": "b9e688ffd8f71b69122c72b3890e13470cf57645",
+"from": "e4a7d894f8579ad7b6ade643ff86454581242a39"
+},
+"assets/den_items/static/paintings_large/minimalistic_painting_pair.png": {
+"done": "1849526458953ec0ce3cecb6a879058fdd1bb114",
+"from": "1002b0d9297560096dd2de2ae614c2703686b374"
+},
+"assets/den_items/static/paintings_large/minimalistic_painting_posed_profile.png": {
+"done": "ab2c0a6123a9b28b77e3afa0c0de3633cbb1f0d7",
+"from": "a1652bda6a5b10a73c8ac23c89d30f3b207f3476"
+},
+"assets/den_items/static/paintings_large/minimalistic_painting_pottery.png": {
+"done": "5a0ee8d9c7bbc6400887fb6e432e94860fe6a04e",
+"from": "e4399d6f946616e16285c36aa04d782737dce942"
+},
+"assets/den_items/static/paintings_large/minimalistic_painting_profile.png": {
+"done": "2fa73b17031fbc51d9dd375e8794e17992763c9b",
+"from": "c9e4ae350c4714e80d0995aed6ad7078ecac1d00"
+},
+"assets/den_items/static/paintings_large/minimalistic_painting_rock_pile.png": {
+"done": "19ab2a849efd6764c55cc9ed31c51ae2b751fa93",
+"from": "ec9affaf4d88f43049b1860edad4deef9df7fb81"
+},
+"assets/den_items/static/paintings_large/plant_painting_minimalistic.png": {
+"done": "a3165e26246c95ed560f73241171c84e27b21c77",
+"from": "7d22e292df12ee378ae964d4f2a3d27fae5949e7"
+},
+"assets/den_items/static/paintings_large/pop_art_vibrant_woman_painting.png": {
+"done": "50afc98c230265a9e1a65247a1106a687d6fa0dd",
+"from": "503b4f9b3082ee301343c5930f03e8104876838d"
+},
+"assets/den_items/static/paintings_large/realism_painting_landscape.png": {
+"done": "34d6896aff4873b917418abc0c57abb6da440362",
+"from": "17da019bc1a6cbb13d8b3256bc906e803d001831"
+},
+"assets/den_items/static/paintings_large/realism_plant_painting.png": {
+"done": "07f7d0a6008ed035c3625ea315b398c900f9a839",
+"from": "964a30a8d650be54086e9ee3bab2cd858539d177"
+},
+"assets/den_items/static/paintings_large/vibrant_abstract_painting_brush_strokes.png": {
+"done": "e00623ecef6e405e90adc8d38c069be9790842f3",
+"from": "2f531b61c58525e285db77205a94254429409843"
+},
+"assets/den_items/static/paintings_small/abstract_black_and_white.png": {
+"done": "b9633564e5b8788f5160aec76f3a9fa702c19472",
+"from": "5d946e80b3016761a8acdb56f65b061af9d7e8b1"
+},
+"assets/den_items/static/paintings_small/abstract_brush_strokes_painting.png": {
+"done": "c4b7fd708a797734bf73f5d6ca1ed4c226c9bf53",
+"from": "973a73c45f82448616698998d4090142ccbf4c3a"
+},
+"assets/den_items/static/paintings_small/abstract_coastal_painting.png": {
+"done": "4272ef311741c46909a0bfd701ca5e8a93ce6ed4",
+"from": "8c156240361f1f001f8663433f12c0bc8de17454"
+},
+"assets/den_items/static/paintings_small/abstract_expressionist.png": {
+"done": "4b6f1496ee978c5887057f0dcb80d5fca216cdd5",
+"from": "c9a2e1781af630bf9fd1cb403e5c14771862da47"
+},
+"assets/den_items/static/paintings_small/abstract_flowing_lines.png": {
+"done": "bc1b91c2bbf083e5c589b499e1f86458831b92b4",
+"from": "8521a260ded2a829f31b432fb20a214a9c7fc067"
+},
+"assets/den_items/static/paintings_small/abstract_paint_splatter.png": {
+"done": "a6354d3c231732d036a02abbf433e01e08ca903c",
+"from": "716a412ad5a548dfad0ba1b02a51f43a6fb06c52"
+},
+"assets/den_items/static/paintings_small/abstract_puzzle_forms.png": {
+"done": "8c7ed9afd68137ce917261ae4402dd09fedaee97",
+"from": "0756d539d3bb1264ada43903b1cbc4a0b8118667"
+},
+"assets/den_items/static/paintings_small/abstract_shapes.png": {
+"done": "cd12fb829217ef5077f4f525c34123ddc6a9fada",
+"from": "218448d55105120879fc76327f41844ebf017eef"
+},
+"assets/den_items/static/paintings_small/abstract_textured_board.png": {
+"done": "9ee4c011e65d84ccf14c340cbe10280f13f6700f",
+"from": "223472fc9590f47cbb474ad698a97ba0f2e19f62"
+},
+"assets/den_items/static/paintings_small/abstract_watercolour.png": {
+"done": "258a25d20ae6e04e84b101813c7ecf85cbc15e66",
+"from": "d45366cd761a3c3122be541803c328426f99c20c"
+},
+"assets/den_items/static/paintings_small/bohemian_dot_art.png": {
+"done": "f6dcdcf4126a03aacf2e0ce5385a5ca62c28b595",
+"from": "296d3eb92eab08de3b87c28240522b83bbc12095"
+},
+"assets/den_items/static/paintings_small/bohemian_painting.png": {
+"done": "f85ce81a7cbce1d4d1e83bbf3becce46edc6ebfa",
+"from": "996604802c96063cd3cc9d4c8f8485973e8ce44d"
+},
+"assets/den_items/static/plants/barrel_cactus.png": {
+"done": "e926e4c9c32de40e6a5a726a04364dcc92267c6c",
+"from": "9d9d02b8d2ecc5915d48c2ca9084ee602878ec8a"
+},
+"assets/den_items/static/plants_2026_12_22/boston_fern.png": {
+"done": "8e11e05756021434adb005d7253166498cf733fe",
+"from": "62b32bf21c0ee08eab6f47fff0adbc2592d05e36"
+},
+"assets/den_items/static/plants_2026_12_22/monstera_deliciosa.png": {
+"done": "56d1969e0ada40f8b21690885e990993177f5db7",
+"from": "36c79552a00396cf3d408acb4902b68490717cec"
+},
+"assets/den_items/static/plants_2026_12_22/snake_plant_laurentii.png": {
+"done": "1869e54e084dcd6c1bd90e6250f04f2da70fa26f",
+"from": "8217265f0a11b9a3eac082ba7dec50ac8232905f"
+},
+"assets/den_items/static/plants_2026_12_25/bird_of_paradise.png": {
+"done": "414e1efa566d061f4549519344bd31c4bb465ddd",
+"from": "9450a7855a06fa9af289e5daf0cda47d0dc8dc8e"
+},
+"assets/den_items/static/plants_2026_12_25/bonsai.png": {
+"done": "2addd94557014f5cde2a9f54d4a007731f1b8886",
+"from": "47d65a20b63377409e027672a77809de74cf04b4"
+},
+"assets/den_items/static/plants_2026_12_25/chinese_money_plant.png": {
+"done": "556650c9fe787a4d79c808ea3bf5e10fdb0e55c9",
+"from": "73f5a1470237e02a58be6d243f56b8926683da8b"
+},
+"assets/den_items/static/plants_2026_12_25/hanging_pothos.png": {
+"done": "bcef96138415718685dea59c0721bfa31af91c36",
+"from": "3e590d242b05a0143e59e5c852032ab174e16ff7"
+},
+"assets/den_items/static/plants_2026_12_25/lavender_pot.png": {
+"done": "9bd6bf467ff61a770cca66cfffafd08c992a2e34",
+"from": "2a5acd0cd5a97ccede04ab6b80ea845b8f2902df"
+},
+"assets/den_items/static/plants_2026_12_25/olive_tree.png": {
+"done": "ef1e584a21d4c4ff34f2e90c1c9f120df3f9c630",
+"from": "6ddcf9e94f71ac2dac6f9428efd4eae65a497efa"
+},
+"assets/den_items/static/plants_2026_12_25/peace_lily.png": {
+"done": "5ba135bacbecda9311811fd1b62b6c9b79cf1865",
+"from": "77905fb247741e9f105eb14adc384f1ba8e0d54f"
+},
+"assets/den_items/static/plants_2026_12_25/rubber_plant.png": {
+"done": "f4e549d219f0bfcfc5a7501a8739243655843417",
+"from": "2bc66e2d92db35ce96fb0acde478ba4e5d49fc49"
+},
+"assets/den_items/static/plants_2026_12_25/sunflower_pot.png": {
+"done": "b179853a9be4857ddd15828ed73b4423837455be",
+"from": "3b6eff1a4a522b27d3066e9ba17a0faa7440b218"
+},
+"assets/den_items/static/plants_2026_12_25/zz_plant.png": {
+"done": "102df1a6037e4986b2605d0047303f736ecde591",
+"from": "a8388e247e4a7d764474343b95e5ccf8cdd6a74d"
+},
+"assets/den_items/static/posters/punk_burn_it_down_poster.png": {
+"done": "066cbdae287ad7bccac92bd458c03457f1920d6a",
+"from": "970db8dff1713930c02513f6445a5e4d7bdcd6d9"
+},
+"assets/den_items/static/posters/punk_mosh_pit_poster.png": {
+"done": "437be735383696dc40e716c39373ddb77e6708a7",
+"from": "533090593963a48d670f0a64669b783233507ecd"
+},
+"assets/den_items/static/posters/punk_poster_death_ray.png": {
+"done": "75f4836bb30aa2925490297005cfb4d8f7a2fb11",
+"from": "128d226b8220fb7eadd7e2f4652b085f9cdc59dd"
+},
+"assets/den_items/static/posters/punk_poster_sledge_hammer.png": {
+"done": "33c84d9f9ee8f6502147be772d24ad64a5b63b2f",
+"from": "a70d221597c9554b5349fc3f8768e9eabf4d1e59"
+},
+"assets/den_items/static/posters/punk_punk_poster.png": {
+"done": "bcc1cfcdc7fd90193319bfeec50795d27746d5a0",
+"from": "e7d26d2fcfe3417caa0981ab1d128d8db692cae9"
+},
+"assets/den_items/static/posters/punk_riot_grrrl_poster.png": {
+"done": "68eca3cc7453795347ea8233d33888ca0f3aa2d9",
+"from": "1c75ae1e97a29ab51baed0064ddff45c159f5146"
+},
+"assets/den_items/static/posters/punk_skull_poster_skull_krusher.png": {
+"done": "59e25ff23750d263cf086188b9dc4676868f1dac",
+"from": "ae06f38913137fedb9f3643667a2e77752b46bf5"
+},
+"assets/den_items/static/posters/the_spikes_poster.png": {
+"done": "f4639af483d26e5435e21210bd3f02f333d02746",
+"from": "0875c15aebe002d82b4ae41913822cf7c752bf5b"
+},
+"assets/den_items/static/posters/total_anarchy_punk_poster.png": {
+"done": "5fda72981279973548bc604f4b3aeff3912ebc0c",
+"from": "0082999dcc922ee2a19254ced834849c5ee69a07"
+},
+"assets/den_items/static/rugs/celestial_moon_stars_rug.png": {
+"done": "640ee6f1d88659c8adbb60bbd939db1300c38fd3",
+"from": "5e48af7fd2756703ba9da5003e585d024092ae95"
+},
+"assets/den_items/static/rugs/classic_warm_braided_rug.png": {
+"done": "97cda9f661ab7002b6cc1e8769cceeba12c21b7c",
+"from": "c4d3c73701b82a3496a14e89d8b6a98fbf13b726"
+},
+"assets/den_items/static/rugs/dark_academia_gothic_rug.png": {
+"done": "b6f743033f65978194dd08feeb56c7f2c0074665",
+"from": "790a567b93a535c21b92a883cb798f56974853a5"
+},
+"assets/den_items/static/rugs/fox_rug.png": {
+"done": "5444eadf48b5e1a96393c5ee603710b2adba628e",
+"from": "3800bbee6a5bda56cb2e2c022963506d947b01f7"
+},
+"assets/den_items/static/rugs/modern_minimalist_woven_rug.png": {
+"done": "a561bbb598b194e2fe7259c43dbb89642259aec6",
+"from": "fcfb4dae9fe1f40bd42b84843b342441220a8b25"
+},
+"assets/den_items/static/rugs_2026_12_25/cream_botanical_rug.png": {
+"done": "1334eae811586966b8421699e90d279c95eec943",
+"from": "b3da8b795acfb8e4f9f06eb53cc71e9195fa96e3"
+},
+"assets/den_items/static/rugs_2026_12_25/cream_floral_rug.png": {
+"done": "ad317dec3e06574c55e5612971ae97b0d42ebebb",
+"from": "fb09fc0b576b8f629bb33d969f12f08e8169b0be"
+},
+"assets/den_items/static/rugs_2026_12_25/kilim_stripes_rug.png": {
+"done": "11fabb9254ad35d243036d5a84a48d6b9214291b",
+"from": "4e99a2be361fad67cd0acced9954869e60d8d930"
+},
+"assets/den_items/static/rugs_2026_12_25/moroccan_border_rug.png": {
+"done": "8902e44ffe8514bac79b6ec8bd882a06f4e18d6e",
+"from": "dc37d072211297bf6d354c96f1f660a1d787372d"
+},
+"assets/den_items/static/rugs_2026_12_25/moroccan_diamond_rug.png": {
+"done": "21810e8dfd61db744ce9bf07c66da86a1561082b",
+"from": "f5a792bce815f74a1c771616b9ecd2a63e4a02d7"
+},
+"assets/den_items/static/rugs_2026_12_25/plum_moth_rug.png": {
+"done": "b08e083fd43d64ec0202f6207eb5473f3e305116",
+"from": "12abaebd26e57a87d6ad5b0eecf8f0533026d9b8"
+},
+"assets/den_items/static/rugs_2026_12_25/plum_vine_rug.png": {
+"done": "23f943bef5683a5dd203714e369d6792ff17b4b1",
+"from": "d4cf1091399d2af63e31173a66bb9ae6c7192f45"
+},
+"assets/den_items/static/rugs_2026_12_25/round_jute_rug.png": {
+"done": "dd4c3aa7254aafea5db93e8301001985f064344c",
+"from": "462e484e10f7bbeb913bfe3cf144a0ccd52ec290"
+},
+"assets/den_items/static/rugs_2026_12_25/sage_checker_rug.png": {
+"done": "4f493ee913ea9e4ab7ee25f97f9f6db25dc6c1d9",
+"from": "18dd9c5f7c461b20f34df1bd9bd532a64f94d1ba"
+},
+"assets/den_items/static/rugs_large/blue_persian_rug.png": {
+"done": "ecda81d70758c77f86fd12518074e6eac023018b",
+"from": "ccaaed886134f5615e356370529d2a44efffb0df"
+},
+"assets/den_items/static/rugs_large/fluffy_white_cloud_rug.png": {
+"done": "514a3ef20225e3aa187f53fa78cf9837a28fa9a6",
+"from": "32ee7e8d7edd3cdb5619706f7e86dbc74fc934b0"
+},
+"assets/den_items/static/rugs_large/modern_black_and_white_splattered_rug.png": {
+"done": "11bbe62367acdce0c7650991ff0ff29ec5a81b42",
+"from": "2544a5a0bcfa514180d55452f31416ab3c939fc6"
+},
+"assets/den_items/static/rugs_large/modern_rug.png": {
+"done": "07c019f4f8193f56efd5731e11297e31f65b8a46",
+"from": "39a63b9dd69bab125ac68fccc338e8fbcf3773d9"
+},
+"assets/den_items/static/rugs_large/pastel_splattered_rug.png": {
+"done": "10603dc10ac9952a9db789eaed6537910f4e835a",
+"from": "904f2d27631fb3e47262869886c9751b45351691"
+},
+"assets/den_items/static/rugs_large/persian_rug_green.png": {
+"done": "243a4fe5237de98942613cd9a927640479d8a74c",
+"from": "217f3fe8cbc4c31c6fab26585fa9c5b7a1f8a288"
+},
+"assets/den_items/static/rugs_large/persian_rug_green_02.png": {
+"done": "12e122b99c9cebda3986421c1aad0eed15003f79",
+"from": "7c1ff438778cafd1479a750858ab229d5a02028b"
+},
+"assets/den_items/static/rugs_large/persian_rug_vinatge.png": {
+"done": "c34c3a480bb0c32a8826ef035bc89633d3efcf40",
+"from": "fe397d4174f8002d7806260b97473ec1d1d8bc51"
+},
+"assets/den_items/static/rugs_large/splattered_rug.png": {
+"done": "026c6c4a2e04d539dce1bb26d061841fde6c1e5a",
+"from": "e3c793fffd74844f2908f63ec28547b167776881"
+},
+"assets/den_items/static/rugs_mandala/mandala_rug_fringed_cream.png": {
+"done": "d187d90b8a741d67b0e1e2182961cc918172d647",
+"from": "f9f6377535cef831f3fc2cd71dd7865d53b30d44"
+},
+"assets/den_items/static/rugs_mandala/mandala_rug_fringed_woven.png": {
+"done": "59ee58ee40dc723d61549266254c3c1ed43cdfcc",
+"from": "d375f3ec4908d20367844f81a40b79075a728f02"
+},
+"assets/den_items/static/rugs_mandala/mandala_rug_hide.png": {
+"done": "d1babf50c0bb32ab641045e6fc2ef83369d97cbd",
+"from": "a4bce8f0b2ec919085d756300b4d4c4d7c67e356"
+},
+"assets/den_items/static/rugs_mandala/mandala_rug_oval.png": {
+"done": "a03013be33fa974eb3d6b6e4ebdd1b1ed0576881",
+"from": "d4d3e4e3d639cf1ae811b588a8979d87666fcde0"
+},
+"assets/den_items/static/rugs_mandala/mandala_rug_round_braided.png": {
+"done": "5aa39c7dd6fb8579d73f822850a5b5baba3d3225",
+"from": "1276dcd4700bd72712bba4110263379d02403120"
+},
+"assets/den_items/static/rugs_mandala/mandala_rug_runner.png": {
+"done": "2a2fc2025927d9f92e8b1b448cfc8354073e5b5e",
+"from": "802bc3b4d4ad5923180d2525d10f87a33321f000"
+},
+"assets/den_items/static/rugs_mandala/mandala_rug_rust.png": {
+"done": "a5313ad60bc28ae6f5e0eeb2adc2a0f896a0a5c1",
+"from": "9b2c4b7b15df040b794619171b16554e6179da6a"
+},
+"assets/den_items/static/rugs_mandala/mandala_rug_small.png": {
+"done": "69bc81e3f919be118626330125eb1cff3dfd2b2a",
+"from": "335061da288b7b84ff0cff8a5aed29ea6dc365b4"
+},
+"assets/den_items/static/rugs_mandala/mandala_rug_woven_border.png": {
+"done": "8fd434b3626d983441444cab4cf452c33d6ed275",
+"from": "dfcba9955e7f817dbecce0cebc79d63776dd6eb6"
+},
+"assets/den_items/static/tapestries/dark_boho_moth_crystal_mandala_tapestry.png": {
+"done": "0f58c1b52d4dbd42693d9096c0015dd5217ca942",
+"from": "6ae5b4c66a4952527840cb9b6ce1cf2003810991"
+},
+"assets/den_items/static/tapestries/dreamcatcher_feathers_mandala_tapestry.png": {
+"done": "253e44ebbcf8c73882297cdd68a86d1d0da2ad9d",
+"from": "c388bf4a381517bcce442effba7384cc0dba9d3c"
+},
+"assets/den_items/static/tapestries/warm_lotus_mandala_tapestry.png": {
+"done": "15ef38eb1104edfc158c562d1520fdfa6d2cb71e",
+"from": "dc97b7f4dd15fbf34dc83c48251a513f4981a6f5"
+},
+"assets/den_items/static/wall_2026_12_25/lantern_wall_lamp.png": {
+"done": "111c2893535a0249229deded9eddc8d8eddf8a44",
+"from": "475df696791d645f6e7d12c020f2bc7f9804857f"
+},
+"assets/den_items/static/wall_2026_12_25/lantern_wall_lamp_front.png": {
+"done": "878da3f2d4a0d7392585ca6ab70fae23e53cca15",
+"from": "5fa9383305508314ec8594fc2abff4e32a6fbf32"
+},
+"assets/den_items/static/wall_2026_12_25/moon_wall_lamp.png": {
+"done": "a968368bd6ef73a91e16ad7f694674bd55a9f6dd",
+"from": "a651c208fed40caf8d98428d9bc9ac36b5d2bc72"
+},
+"assets/den_items/static/wall_2026_12_25/moon_wall_lamp_front.png": {
+"done": "3847ee43c67f27de6fe469dd9a6b0d892e92e61e",
+"from": "8007c068f347eb1434980ca0280d2c17fbfdc268"
+},
+"assets/den_items/static/wall_2026_12_25/plank_shelf.png": {
+"done": "5aed93d03b6ed8ad69c2d8116e5981f482647d22",
+"from": "d92b93e73cbfc60564e68b92ef16c4b64df27bfa"
+},
+"assets/den_items/static/wall_2026_12_25/plank_shelf_edge.png": {
+"done": "d95d7eefbd9016e42c579cb2a03101a2da6433d1",
+"from": "ba543832f8072eaf0a5c0da0a9e123fc9c33f553"
+},
+"assets/den_items/static/wall_2026_12_25/scalloped_shelf.png": {
+"done": "572104a0d601dc514718909b45c581d482542a57",
+"from": "3982f074bdd5d654a665f070a3bf2d0b7942b5e5"
+},
+"assets/den_items/static/wall_2026_12_25/scalloped_shelf_edge.png": {
+"done": "f7db2dd8dbaedee69daf25fc1b91390abf2b0f7d",
+"from": "5ddab2803469dd5765a75e7693816716010e4fcf"
+},
+"assets/den_items/static/wall_2026_12_25/tulip_wall_lamp.png": {
+"done": "ee96751716992d9a9effecce09deea4cb6eb7463",
+"from": "cfcbc3f2b944c468900e21fec785ed6ae125c49a"
+},
+"assets/den_items/static/wall_2026_12_25/tulip_wall_lamp_front.png": {
+"done": "debda0e605050cbecd8cc6ecdd4f6ef5d8374445",
+"from": "36409fe38c4c933b0ee66b3c991d588a46e89e73"
+},
+"assets/den_items/static/wall_2026_12_25/walnut_shelf.png": {
+"done": "e7adb7c0c7e0d9a92954171c4918b533d3a41ee1",
+"from": "9f0e5a6575f6b48a34f56c5073a5a76df3070785"
+},
+"assets/den_items/static/wall_2026_12_25/walnut_shelf_edge.png": {
+"done": "f3bbba3d3b4026387346812ad437786e879a72cb",
+"from": "3fdc4e4d9822e335fbad3e1fd0f28a981ea530aa"
+},
+"assets/den_items/static/windows/arched_window.png": {
+"done": "994c152447a0874264b2285b945e8b35a55413d3",
+"from": "c635e3d3bf9960ad29d1f9aa7c5b3a5447052c90"
+},
+"assets/den_items/static/windows/arched_window_edge.png": {
+"done": "a3f564fb81db3f411a9b6bfbec786665fa3eb29b",
+"from": "dd9923057035c6ff594548a27cfcf2afd7b5a28d"
+},
+"assets/den_items/static/windows/arched_window_icon.png": {
+"done": "62e4ffd88c0e1095f22747067ec6e444742f7416",
+"from": "e832f2c28cda0938660522927b2922a0558b74c3"
+},
+"assets/den_items/static/windows/round_window.png": {
+"done": "bf6e11959836d0f953bbb83a8123787dd33b076c",
+"from": "66ccb740f3e58c052f92064fc6627e94cad46b0c"
+},
+"assets/den_items/static/windows/round_window_edge.png": {
+"done": "17f62434285ef5db88dc2425a0239fa45b2d36f9",
+"from": "7a4163148652734d013fda2bfce07b1bb6d56e0d"
+},
+"assets/den_items/static/windows/round_window_icon.png": {
+"done": "7e01a634ed87df029508b05e7e6f49a0f11f6914",
+"from": "a89ca97d0484ff609db4d3e88441357a292193d1"
+},
+"assets/den_items/static/windows/sash_window.png": {
+"done": "64ea676e5a565729ccf8f9eab2109181c19c4e6c",
+"from": "5be751b769182234fee47556ae133f5c854196c2"
+},
+"assets/den_items/static/windows/sash_window_edge.png": {
+"done": "077584772e256947e11d561118433a58755be5e5",
+"from": "f76fc907a253926fd925f79a3140734ba8f71555"
+},
+"assets/den_items/static/windows/sash_window_icon.png": {
+"done": "dadc0ccc549fc0e173eac71596c07fee00bb4f38",
+"from": "39fe568711abab6e4f9a308ae337b52d9ed321ce"
+},
+"assets/den_items/static/windows_2026_12_22/bay_window_seat.png": {
+"done": "f75785b0e571dbb9b608be3313a8208951293782",
+"from": "3b318fa02c609932422c9532ebdad52c3693978e"
+},
+"assets/den_items/static/windows_2026_12_22/bay_window_seat_edge.png": {
+"done": "50086f0dee4f100050455908cdd363a5d6a4e340",
+"from": "bbdfdaa2372f3a1d3dac1c2ca2b8546fb603557d"
+},
+"assets/den_items/static/windows_2026_12_22/bay_window_seat_icon.png": {
+"done": "2d279f2b86ca9f0628cb47df32f311c699db6a0c",
+"from": "32d33b371ff6fbd2f7f9a1cedfb6c44f067bb253"
+},
+"assets/den_items/static/windows_2026_12_22/classic_arched_window.png": {
+"done": "9d9241cd58fe960bcc65d10749dff15937d81a27",
+"from": "286f44c3f58337a99713dd8025a7129fc57cb2d6"
+},
+"assets/den_items/static/windows_2026_12_22/classic_arched_window_edge.png": {
+"done": "31086b87699f7010a2e5afd202386535d975cac5",
+"from": "e6310c0bf1890f7af5778f2327c16bba5f084c76"
+},
+"assets/den_items/static/windows_2026_12_22/classic_arched_window_icon.png": {
+"done": "03e9be99fd3315c0dd4429ad6eb63bd6dc2a8c35",
+"from": "e7741e5020d1e3b1164fff337e6460d40c096faa"
+},
+"assets/den_items/static/windows_2026_12_22/gothic_dormer_window.png": {
+"done": "5751b0e7be8a9f37ef3577559926313a84848411",
+"from": "a9b18f54d71cdfd71c9aa1eeeee15fe2d83b1e91"
+},
+"assets/den_items/static/windows_2026_12_22/gothic_dormer_window_edge.png": {
+"done": "1d9edcfc353b856fec02ec9af369a7cb6fe497dd",
+"from": "974afc9899217063425e67a76c7628a2d617303c"
+},
+"assets/den_items/static/windows_2026_12_22/gothic_dormer_window_icon.png": {
+"done": "cb7c6fffb4f855b328e0bbfcade8e576b3be13b0",
+"from": "e88f3204dc261ce215e01f677d24d6d79176b04f"
+},
+"assets/den_items/static/windows_2026_12_22/modern_window.png": {
+"done": "8f90f972b8b1eb5ff3a99974950d071ac5840b19",
+"from": "e83af39bfbd4ae04022637b5cc1a042a2cc7e7ae"
+},
+"assets/den_items/static/windows_2026_12_22/modern_window_edge.png": {
+"done": "0211ccbc667430df6a355628afcb336998e381d3",
+"from": "06bd72d06120ff61695684be2ec26fe4431a14cd"
+},
+"assets/den_items/static/windows_2026_12_22/modern_window_icon.png": {
+"done": "be24b6f2bb9aa300d00742c66313911590c238e3",
+"from": "455dc1f2d51dd7612766813d4b3437ff781efc45"
+},
+"assets/den_items/static/windows_2026_12_22/planter_window.png": {
+"done": "5cdb1e834d7a954620bf9b4c406f2b7dd3cbb9fa",
+"from": "77eee35ccecfdb381bb26d3ddfbcec0a7ba84ab8"
+},
+"assets/den_items/static/windows_2026_12_22/planter_window_edge.png": {
+"done": "c7b1835dfa0bb26071ffad22aec08c07725c467d",
+"from": "50a8d745ce267c4d612b5c5fb2005d203f425ff4"
+},
+"assets/den_items/static/windows_2026_12_22/planter_window_icon.png": {
+"done": "fd32ef7bdee455b15d3113ff113a6e252c7baac9",
+"from": "4b13fae10c568bc555fc3fc2eb8403132357cb79"
+},
+"assets/den_items/static/windows_2026_12_22/porthole_window.png": {
+"done": "9f26ae08dc8484b6500d09de68b107cd40166683",
+"from": "19a39084ed931b68e8edd8f023c987ffa1bc27ac"
+},
+"assets/den_items/static/windows_2026_12_22/porthole_window_edge.png": {
+"done": "41d99ef99c1ea7d80a40a5bdf76428f80798d139",
+"from": "8f929208dd27f260522d2d5a47e3e02c417210c9"
+},
+"assets/den_items/static/windows_2026_12_22/porthole_window_icon.png": {
+"done": "6395a25784dc6faba5636a3437859b93d5a22055",
+"from": "9f7ff3edd1ac0ec8dc9d04a4eb1073d4a41cf7e2"
+},
+"assets/den_items/static/windows_2026_12_22/shoji_window.png": {
+"done": "6559c45c123de3108657e93bcba26c082cc95701",
+"from": "d7b0f3c350b2c97e380fc4008f4fcb291e10d985"
+},
+"assets/den_items/static/windows_2026_12_22/shoji_window_edge.png": {
+"done": "687c47a601b38f72ddee31b84c070235701aabd2",
+"from": "ce67d315bdb4b907bcbed676a074af7f82a3ce67"
+},
+"assets/den_items/static/windows_2026_12_22/shoji_window_icon.png": {
+"done": "c1cac2a23ec4e25177df405666ce593bc835aae0",
+"from": "48dd5be3469994fa490d6a836b8cfe064a240cc8"
+},
+"assets/den_items/static/windows_2026_12_22/stained_glass_window.png": {
+"done": "b7face3620f9276c3c33f751c6c7b1223f44578a",
+"from": "d3b4a8233d2489532dca4385c56099392f5b661b"
+},
+"assets/den_items/static/windows_2026_12_22/stained_glass_window_edge.png": {
+"done": "57fdaa9ea34057c20521aca665af4d9c80930e5b",
+"from": "cadb31235a0fb4dba975844b6500a49a4ebbcf42"
+},
+"assets/den_items/static/windows_2026_12_22/stained_glass_window_icon.png": {
+"done": "b7face3620f9276c3c33f751c6c7b1223f44578a",
+"from": "d3b4a8233d2489532dca4385c56099392f5b661b"
+},
+"assets/den_items/static/windows_2026_12_22/triangle_dormer_window.png": {
+"done": "17410f4a103894aaa8987627803ad57000a5e47a",
+"from": "5284211063211883dc3105682938939c27e8f9b3"
+},
+"assets/den_items/static/windows_2026_12_22/triangle_dormer_window_edge.png": {
+"done": "396357463f58177cffc71931f7441a11990c9c6f",
+"from": "56303314de3529d8d16e71a8678f1084e995390c"
+},
+"assets/den_items/static/windows_2026_12_22/triangle_dormer_window_icon.png": {
+"done": "db5792af6cc78e7f68e2e5ff98051ada7c629554",
+"from": "8f246db322f5f6b97c1821459edfb2312c0ab06e"
+},
+"assets/den_items/static/windows_2026_12_22/victorian_sash_window.png": {
+"done": "82cc9b1eddbca6ad744607ae9920c8007d9b8f2e",
+"from": "2d659ed6f29956ab8463630cbdd10c5d1c434b3b"
+},
+"assets/den_items/static/windows_2026_12_22/victorian_sash_window_edge.png": {
+"done": "6f24c86ad3daaaf35ff51ae813b158bbc7f434c1",
+"from": "a10ecd030bd70ce981ef589529c064aeb9c387f7"
+},
+"assets/den_items/static/windows_2026_12_22/victorian_sash_window_icon.png": {
+"done": "fa1bc098dbd004e63637c69f32b7108f3a3c9f4a",
+"from": "8b3a55c2fe136c36a33d987d789452431fe0cd5f"
+},
+"assets/den_items/wool/basket-front.png": {
+"done": "1c1ea81eee683efea41789a8b43ff838e2efd8c9",
+"from": "8a90891cb83c2e86f72ab723f08b4d81cc35c905"
+},
+"assets/den_items/wool/blue-wool.png": {
+"done": "dccc84b84d462ca3b1cc9685a8bfd9dcfbe0c2ea",
+"from": "4a9f1b9ea4962dfddf6b82a3969702de3bf33f0d"
+},
+"assets/den_items/wool/empty-wool-basket.png": {
+"done": "1a6802291a0d6f05913e58d82e6d3bb7ff3ac118",
+"from": "842b1a0ad3dc53723b7d8900bc785400b127bca3"
+},
+"assets/den_items/wool/green-wool.png": {
+"done": "5acfc5d35690781a103575dc36880c6553dd89c0",
+"from": "82f5e1ddc938429ce72411816cc4cfa40ada248a"
+},
+"assets/den_items/wool/icon.png": {
+"done": "3a8e174f374bd5614a651cdf881f8a54207bc3e1",
+"from": "91c6e931419b3a45c7fb77cdf04dad2d3df1b733"
+},
+"assets/den_items/wool/red-wool.png": {
+"done": "349e601ef893941dd25ab936de9d21f801973f7e",
+"from": "16bcd1195c4954fa18e32ac737c031f16dc4517f"
+},
+"assets/den_items/wool/white-wool.png": {
+"done": "b399e7a106b75d94dc7b3d3c56bedf94bdbe2a11",
+"from": "ff48b14965c868954fc718f91c6e4e3c45a17229"
+}
+}
